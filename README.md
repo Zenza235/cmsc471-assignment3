@@ -12,4 +12,4 @@ The thought was to implement a balance between Author-driven storytelling at the
 
 The code features three async functions — `getData`, `loadState`, and `init` — primarily for data loading. loadState awaits `getData(stateCode)` so that both chart instances (#vis for scroll, #vis2 for click) are constructed only after the CSV has been fetched, cleaned, and reduced via the PCA. The two visualizations share the same loaded dataset but maintain independent view states through a shared `currentVis = { scroll, click }` object; each has its own `update(view)` method. init awaits loadState so navigation isn't usable until the first state has rendered. While `async` and `await` do not pause the main thread like for the PCA, it instead runs synchronously inside getData. This choice was to avoid lag or missing data for these larger datasets.
 
-More on the implementation on our Assignment description.
+More on the implementation on our [Assignment description](<cmsc471-assignment3/Assignment 3 Description.pdf>).
