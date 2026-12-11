@@ -2,7 +2,7 @@
 // https://theory.stanford.edu/~tim/s15/l/l8.pdf
 // Main PCA Refrence: https://www.geeksforgeeks.org/data-analysis/principal-component-analysis-pca/
 
-const STATE_LIST = ["MD"];
+const STATE_LIST = ["MD", "AL", "AZ", "MN", "MS", "OK", "SC", "SD", "TX", "WY"];
 
 const STATE_ID = {
     "AL": "01", "AK": "02", "AZ": "04", "AR": "05", "CA": "06", "CO": "08", "CT": "09", "DE": "10", "FL": "12", "GA": "13",
@@ -37,24 +37,32 @@ function pcaTopK(X, k = 2) {
     for (let i = 0; i < m; i++) {
         for (let j = 0; j < m; j++) C[i][j] /= (n - 1);
     }
-
-    // GeeksforGeeks Step 3: Find Principal Components
-    // numeric.eig computes all eigenvalues and eigenvectors
-    const eig = numeric.eig(C);
-
-    // Extract eigenvalues and eigenvectors
-    const values = eig.lambda.x;
-    const vectors = eig.E.x;
-
-    // Sort eigenvalues in descending order
-    const indices = Array.from(Array(values.length).keys())
-        .sort((a, b) => values[b] - values[a]);
-
+    
+    // two-component iterative solve
     const components = [];
-    for (let i = 0; i < k; i++) {
-        const idx = indices[i];
-        // Extract the eigenvector column for the top k eigenvalues
-        components.push(vectors.map(row => row[idx]));
+    for (let component = 0; component < Math.min(k, m); component++) {
+        let vector = Array.from({ length: m }, (_, i) => Math.sin((i + 1) * (component + 1)));
+        const orthogonalize = candidate => {
+            for (const previous of components) {
+                const projection = numeric.dot(candidate, previous);
+                for (let i = 0; i < m; i++) candidate[i] -= projection * previous[i];
+            }
+            const magnitude = Math.hypot(...candidate);
+            if (magnitude > 0) {
+                for (let i = 0; i < m; i++) candidate[i] /= magnitude;
+            }
+            return magnitude;
+        };
+        orthogonalize(vector);
+        for (let iteration = 0; iteration < 1000; iteration++) {
+            const next = numeric.dot(C, vector);
+            if (orthogonalize(next) < 1e-12) break;
+
+            const alignment = Math.abs(numeric.dot(vector, next));
+            vector = next;
+            if (1 - alignment < 1e-10) break;
+        }
+        components.push(vector);
     }
 
     // GeeksforGeeks Step 4: Project Data (Scores = X * Components)
