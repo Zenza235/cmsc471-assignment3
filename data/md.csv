@@ -1,0 +1,2200 @@
+county,office,district,party,candidate,votes,early_voting,mail,provisional,election_day
+Allegany,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,7139,1275,1924,463,3477
+Allegany,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,13859,2160,1312,245,10142
+Allegany,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,364,43,67,31,223
+Allegany,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,499,70,100,35,294
+Allegany,Governor / Lt. Governor,,,Other Write-Ins,22,2,6,2,12
+Allegany,Comptroller,,DEM,Brooke Elizabeth Lierman,7916,1377,2037,501,4001
+Allegany,Comptroller,,REP,Sonya Dunn,13407,2098,1301,249,9759
+Allegany,Comptroller,,,Other Write-Ins,11,1,2,1,7
+Allegany,Attorney General,,DEM,Anthony G. Brown,7968,1372,2070,522,4004
+Allegany,Attorney General,,REP,"James B. Rutledge, III",13658,2149,1313,249,9947
+Allegany,Attorney General,,,Other Write-Ins,12,1,2,0,9
+Allegany,U.S. Congress,06,DEM,April McClain Delaney,7708,1384,2045,338,3941
+Allegany,U.S. Congress,06,REP,Robin Ficker,13249,2067,1263,218,9701
+Allegany,U.S. Congress,06,GRN,Moshe Y. Landman,548,76,93,35,344
+Allegany,U.S. Congress,06,,Other Write-Ins,27,0,9,2,16
+Allegany,State Senator,01,DEM,Ashley Emerick,7682,1357,1954,335,4036
+Allegany,State Senator,01,REP,Mike McKay,13894,2187,1452,235,10020
+Allegany,State Senator,01,,Other Write-Ins,37,6,3,0,28
+Allegany,House of Delegates,01A,DEM,Jason M. Jobe,1307,177,307,52,771
+Allegany,House of Delegates,01A,REP,Dan Duggan,2956,251,279,37,2389
+Allegany,House of Delegates,01A,,Other Write-Ins,16,0,1,0,15
+Allegany,House of Delegates,01B,DEM,Rhiannon C. Brown,6198,1151,1603,243,3201
+Allegany,House of Delegates,01B,REP,Jason C. Buckel,8789,1561,979,139,6110
+Allegany,House of Delegates,01B,,Other Write-Ins,12,1,0,0,11
+Allegany,House of Delegates,01C,DEM,Seth Funk,427,95,99,19,214
+Allegany,House of Delegates,01C,REP,Terry Baker,1761,297,123,24,1317
+Allegany,House of Delegates,01C,,Other Write-Ins,1,0,1,0,0
+Allegany,County Commissioner,,DEM,Chelsea Boor,9060,1528,1934,323,5275
+Allegany,County Commissioner,,DEM,Carol Taccino,5574,1015,1554,225,2780
+Allegany,County Commissioner,,REP,Bill Atkinson,11314,1879,1266,206,7963
+Allegany,County Commissioner,,REP,"Creade Brodie, Jr.",9852,1653,1108,172,6919
+Allegany,County Commissioner,,REP,Dave Caporale,13148,2166,1550,230,9202
+Allegany,County Commissioner,,UNA,Kit Pepper Lescallette,6663,1146,1310,188,4019
+Allegany,County Commissioner,,,Other Write-Ins,142,22,27,2,91
+Allegany,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,15450,2541,2321,480,10108
+Allegany,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,3045,465,312,147,2121
+Allegany,State's Attorney,,REP,James F. Elliott,17250,2766,2095,380,12009
+Allegany,State's Attorney,,,Other Write-Ins,356,62,70,17,207
+Allegany,Clerk Circuit Court,,REP,Dawne Lindsey,17965,2883,2336,405,12341
+Allegany,Clerk Circuit Court,,,Other Write-Ins,284,46,54,13,171
+Allegany,Register of Wills,,REP,Mary Beth Pirolozzi,18038,2908,2362,401,12367
+Allegany,Register of Wills,,,Other Write-Ins,249,42,48,13,146
+Allegany,Judge Orphans' Court,,REP,Edward C. Crossland,12522,2104,1576,242,8600
+Allegany,Judge Orphans' Court,,REP,Craig Robertson,15165,2452,1851,283,10579
+Allegany,Judge Orphans' Court,,REP,Penny Lyn Walker,12670,2170,1586,274,8640
+Allegany,Judge Orphans' Court,,,Other Write-Ins,388,69,92,16,211
+Allegany,Sheriff,,REP,David R. Morgan,17460,2776,2181,385,12118
+Allegany,Sheriff,,DEM,Juliana Marie Hong,76,21,9,1,45
+Allegany,Sheriff,,,Other Write-Ins,336,52,65,16,203
+Allegany,Board of Education,,NON,Linda Alderman Widmyer,8914,1512,1295,211,5896
+Allegany,Board of Education,,NON,David A. Bohn,8514,1406,1035,151,5922
+Allegany,Board of Education,,NON,Lori D. Lepley,10772,1862,1569,271,7070
+Allegany,Board of Education,,NON,Steven Jay Moon,6117,997,1044,174,3902
+Allegany,Board of Education,,NON,Caren Phillips Kurtz,6443,1114,1111,168,4050
+Allegany,Board of Education,,NON,Gary Taylor,4082,584,595,102,2801
+Allegany,Board of Education,,,Other Write-Ins,158,19,15,1,123
+Allegany,Mayor of Cumberland,,NON,Raymond Morriss,2803,664,496,47,1596
+Allegany,Mayor of Cumberland,,NON,Darrell Lee Powell,2059,415,519,59,1066
+Allegany,Cumberland Council,,NON,"James Leo Furstenberg, III",2974,659,513,44,1758
+Allegany,Cumberland Council,,NON,Joe George,2453,600,456,48,1349
+Allegany,Cumberland Council,,NON,Brandon Timothy Scarlett,923,191,213,20,499
+Allegany,Cumberland Council,,NON,Gregory Elias Triantafillides,630,146,124,21,339
+Allegany,Cumberland Council,,NON,William Valois,790,205,181,16,388
+Allegany,Ballot Question 1,,,Yes,13406,2123,2307,570,8406
+Allegany,Ballot Question 1,,,No,6675,1134,730,134,4677
+Allegany,Ballot Question 2,,,Yes,10787,1740,2101,478,6468
+Allegany,Ballot Question 2,,,No,9272,1523,912,235,6602
+Allegany,Ballot Question 3,,,Yes,8209,1344,1822,472,4571
+Allegany,Ballot Question 3,,,No,12734,2056,1243,249,9186
+Anne Arundel,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,132005,36619,38671,5665,51050
+Anne Arundel,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,90520,23960,12109,2293,52158
+Anne Arundel,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,5106,991,1258,249,2608
+Anne Arundel,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,4425,1024,897,205,2299
+Anne Arundel,Governor / Lt. Governor,,,Other Write-Ins,932,219,266,23,424
+Anne Arundel,Comptroller,,DEM,Brooke Elizabeth Lierman,141007,38608,40641,6022,55736
+Anne Arundel,Comptroller,,REP,Sonya Dunn,89018,23695,11944,2245,51134
+Anne Arundel,Comptroller,,,Other Write-Ins,212,42,33,14,123
+Anne Arundel,Attorney General,,DEM,Anthony G. Brown,142602,38802,41269,6139,56392
+Anne Arundel,Attorney General,,REP,"James B. Rutledge, III",89696,23870,12113,2254,51459
+Anne Arundel,Attorney General,,,Other Write-Ins,259,53,47,12,147
+Anne Arundel,U.S. Congress,03,DEM,Sarah Elfreth,101779,26493,29813,4116,41357
+Anne Arundel,U.S. Congress,03,REP,Berney Flowers,62727,16246,7985,1551,36945
+Anne Arundel,U.S. Congress,03,REP,Robert L. Coffman,12,3,0,1,8
+Anne Arundel,U.S. Congress,03,,Other Write-Ins,303,64,75,14,150
+Anne Arundel,U.S. Congress,05,DEM,Adrian Boafo,42856,12606,12288,1650,16312
+Anne Arundel,U.S. Congress,05,REP,Chris Chaffee,23811,7116,3264,533,12898
+Anne Arundel,U.S. Congress,05,OTH,Mildred Marie Hall,23,6,8,0,9
+Anne Arundel,U.S. Congress,05,,Other Write-Ins,301,86,88,18,109
+Anne Arundel,State Senator,12,DEM,Clarence Lam,9087,2112,1888,368,4719
+Anne Arundel,State Senator,12,,Other Write-Ins,609,130,48,14,417
+Anne Arundel,State Senator,21,DEM,Jim Rosapepe,7323,2264,2129,213,2717
+Anne Arundel,State Senator,21,REP,Lee Havis,2401,710,435,39,1217
+Anne Arundel,State Senator,21,,Other Write-Ins,9,4,1,0,4
+Anne Arundel,State Senator,30,DEM,Shaneka T. Henson,31776,8953,10668,1189,10966
+Anne Arundel,State Senator,30,REP,Jessica Haire,22043,6099,3687,510,11747
+Anne Arundel,State Senator,30,,Other Write-Ins,114,32,34,5,43
+Anne Arundel,State Senator,31,DEM,Brent Mulrooney,24783,6697,7217,872,9997
+Anne Arundel,State Senator,31,REP,Nicholaus Kipke,29612,8479,3533,613,16987
+Anne Arundel,State Senator,31,,Other Write-Ins,56,15,7,1,33
+Anne Arundel,State Senator,32,DEM,Mark S. Chang,30932,8244,7184,1370,14134
+Anne Arundel,State Senator,32,REP,Justin Gallucci,11040,2578,1561,278,6623
+Anne Arundel,State Senator,32,,Other Write-Ins,55,16,10,4,25
+Anne Arundel,State Senator,33,DEM,Dawn D. Gile,37066,10360,11238,1235,14233
+Anne Arundel,State Senator,33,REP,Amy Leahy,20972,5327,2935,503,12207
+Anne Arundel,State Senator,33,,Other Write-Ins,73,10,8,4,51
+Anne Arundel,House of Delegates,12B,DEM,Gary Simmons,7937,1873,1761,348,3955
+Anne Arundel,House of Delegates,12B,REP,Blair L. Brannock,4359,955,563,84,2757
+Anne Arundel,House of Delegates,12B,REP,Timothy McGarrahan,2,0,0,0,2
+Anne Arundel,House of Delegates,12B,,Other Write-Ins,21,5,4,1,11
+Anne Arundel,House of Delegates,21,DEM,Ben Barnes,7158,2245,2047,201,2665
+Anne Arundel,House of Delegates,21,DEM,Mary A. Lehman,6753,2178,1972,183,2420
+Anne Arundel,House of Delegates,21,DEM,Joseline A. Peña-Melnyk,6609,2126,1953,173,2357
+Anne Arundel,House of Delegates,21,,Other Write-Ins,299,95,46,6,152
+Anne Arundel,House of Delegates,30A,DEM,Dylan Behler,23274,6366,7709,862,8337
+Anne Arundel,House of Delegates,30A,DEM,Dana Jones,22843,6301,7593,814,8135
+Anne Arundel,House of Delegates,30A,,Other Write-Ins,1252,339,176,32,705
+Anne Arundel,House of Delegates,30B,DEM,Matt Johnston,9043,2746,2980,288,3029
+Anne Arundel,House of Delegates,30B,REP,Seth Howard,9701,3161,1139,152,5249
+Anne Arundel,House of Delegates,30B,,Other Write-Ins,11,2,1,1,7
+Anne Arundel,House of Delegates,31,DEM,Joan Barone Cole,24435,6603,7324,841,9667
+Anne Arundel,House of Delegates,31,DEM,Heidi Buchanan Schmidt,24662,6658,7316,830,9858
+Anne Arundel,House of Delegates,31,DEM,Ryan Kelly Shaban,23002,6284,6929,778,9011
+Anne Arundel,House of Delegates,31,REP,LaToya Marie Caldwell-Nkongolo,24927,7424,2851,499,14153
+Anne Arundel,House of Delegates,31,REP,Brian A. Chisholm,27474,7998,3309,548,15619
+Anne Arundel,House of Delegates,31,REP,Mike Jacobs,26354,7754,3035,531,15034
+Anne Arundel,House of Delegates,31,,Other Write-Ins,158,44,17,8,89
+Anne Arundel,House of Delegates,32,DEM,J. Sandy Bartlett,28629,7770,6843,1252,12764
+Anne Arundel,House of Delegates,32,DEM,Spencer F. Dixon,27057,7416,6594,1175,11872
+Anne Arundel,House of Delegates,32,DEM,Mike Rogers,27731,7625,6645,1184,12277
+Anne Arundel,House of Delegates,32,REP,Colin McEvers,10621,2535,1527,261,6298
+Anne Arundel,House of Delegates,32,REP,Mary Phelps,11052,2654,1650,254,6494
+Anne Arundel,House of Delegates,32,REP,"Marcus Damon Snipes, Jr.",9789,2398,1408,233,5750
+Anne Arundel,House of Delegates,32,,Other Write-Ins,115,23,29,2,61
+Anne Arundel,House of Delegates,33A,DEM,Andrew C. Pruski,13377,3900,3248,562,5667
+Anne Arundel,House of Delegates,33A,,Other Write-Ins,526,123,62,21,320
+Anne Arundel,House of Delegates,33B,DEM,Chuck Cook,11623,3105,3974,324,4220
+Anne Arundel,House of Delegates,33B,REP,"Stuart M. Schmidt, Jr.",9534,2481,1481,196,5376
+Anne Arundel,House of Delegates,33B,,Other Write-Ins,24,6,4,0,14
+Anne Arundel,House of Delegates,33C,DEM,Heather A. Bagnall,12594,3456,3967,359,4812
+Anne Arundel,House of Delegates,33C,REP,Kristin M. Norris,7822,1960,1004,159,4699
+Anne Arundel,House of Delegates,33C,,Other Write-Ins,26,7,5,2,12
+Anne Arundel,County Executive,,DEM,Allison M. Pickard,141041,38522,40630,5811,56078
+Anne Arundel,County Executive,,REP,Dave Crawford,89948,23990,12410,2205,51343
+Anne Arundel,County Executive,,,Other Write-Ins,294,69,76,12,137
+Anne Arundel,County Council,001,DEM,Kelly M. Smith,18697,5122,4471,793,8311
+Anne Arundel,County Council,001,REP,Justin Sherlock,9039,1981,1281,195,5582
+Anne Arundel,County Council,001,,Other Write-Ins,21,7,5,1,8
+Anne Arundel,County Council,002,DEM,Catelyn Middlebrooks,16640,4073,4096,717,7754
+Anne Arundel,County Council,002,REP,Cory Malinowski,9967,2300,1328,235,6104
+Anne Arundel,County Council,002,,Other Write-Ins,27,2,7,1,17
+Anne Arundel,County Council,003,DEM,Rebecca Baucom,14554,4097,3980,581,5896
+Anne Arundel,County Council,003,REP,Nathan Volke,19645,5962,2150,410,11123
+Anne Arundel,County Council,003,,Other Write-Ins,33,8,3,3,19
+Anne Arundel,County Council,004,DEM,Julie Hummer,23836,6996,5884,999,9957
+Anne Arundel,County Council,004,REP,Thomas Dale Wieland,6236,1567,1074,170,3425
+Anne Arundel,County Council,004,,Other Write-Ins,52,14,16,2,20
+Anne Arundel,County Council,005,DEM,Natalie Ogilvie,20180,5461,6609,596,7514
+Anne Arundel,County Council,005,REP,Amanda Fiedler,19109,4987,3187,386,10549
+Anne Arundel,County Council,005,,Other Write-Ins,35,9,4,1,21
+Anne Arundel,County Council,006,DEM,Gavin Buckley,23176,5915,7962,882,8417
+Anne Arundel,County Council,006,REP,George Gallagher,12520,2791,2430,366,6933
+Anne Arundel,County Council,006,,Other Write-Ins,151,36,73,1,41
+Anne Arundel,County Council,007,DEM,Spencer Jones,18198,5508,5919,545,6226
+Anne Arundel,County Council,007,REP,Dawn Pulliam,17855,5632,2401,328,9494
+Anne Arundel,County Council,007,,Other Write-Ins,28,10,0,0,18
+Anne Arundel,Judge Circuit Court,Anne Arundel County Circuit Court 05,JUD,Elizabeth Adams,119041,33677,25344,3989,56031
+Anne Arundel,Judge Circuit Court,Anne Arundel County Circuit Court 05,JUD,Sidney A. Butcher,107413,29814,26619,3552,47428
+Anne Arundel,Judge Circuit Court,Anne Arundel County Circuit Court 05,JUD,Ginina A. Jackson-Stevenson,100277,29380,27511,3555,39831
+Anne Arundel,Judge Circuit Court,Anne Arundel County Circuit Court 05,,Other Write-Ins,2346,537,284,66,1459
+Anne Arundel,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,155418,43392,38850,5422,67754
+Anne Arundel,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,39849,10920,5205,1568,22156
+Anne Arundel,State's Attorney,,DEM,Anne Colt Leitess,167595,45418,43402,6461,72314
+Anne Arundel,State's Attorney,,,Other Write-Ins,9086,2350,944,201,5591
+Anne Arundel,Clerk Circuit Court,,DEM,MK Fowler,139429,38294,40234,5729,55172
+Anne Arundel,Clerk Circuit Court,,REP,Douglas Finbar Graham,86345,23373,11290,2112,49570
+Anne Arundel,Clerk Circuit Court,,,Other Write-Ins,178,38,36,5,99
+Anne Arundel,Register of Wills,,DEM,Jasmine M. Jackson,138910,38251,39811,5682,55166
+Anne Arundel,Register of Wills,,REP,Jason D. Lambert,86633,23363,11680,2133,49457
+Anne Arundel,Register of Wills,,,Other Write-Ins,176,34,38,5,99
+Anne Arundel,Judge Orphans' Court,,DEM,Loni Moyer,123579,34867,35821,4970,47921
+Anne Arundel,Judge Orphans' Court,,DEM,Matt O'Connell,121424,34143,35833,4806,46642
+Anne Arundel,Judge Orphans' Court,,DEM,Stacey Scott,128340,35846,37415,5131,49948
+Anne Arundel,Judge Orphans' Court,,REP,Maureen Carr-York,83103,22810,12984,1931,45378
+Anne Arundel,Judge Orphans' Court,,REP,Tony McConkey,78557,21493,10763,1870,44431
+Anne Arundel,Judge Orphans' Court,,REP,Alan Rzepkowski,75578,21233,10714,1682,41949
+Anne Arundel,Judge Orphans' Court,,,Other Write-Ins,490,99,92,20,279
+Anne Arundel,Sheriff,,DEM,Everett Sesker,134433,37199,38463,5555,53216
+Anne Arundel,Sheriff,,REP,Jim Fredericks,91477,24357,12913,2281,51926
+Anne Arundel,Sheriff,,,Other Write-Ins,241,53,51,10,127
+Anne Arundel,Ballot Question 1,,,Yes,157643,41913,39762,6259,69709
+Anne Arundel,Ballot Question 1,,,No,61280,17804,9450,1540,32486
+Anne Arundel,Ballot Question 2,,,Yes,137524,37311,36887,5372,57954
+Anne Arundel,Ballot Question 2,,,No,80909,22198,12475,2377,43859
+Anne Arundel,Ballot Question 3,,,Yes,120933,33159,32938,5233,49603
+Anne Arundel,Ballot Question 3,,,No,103394,27950,16463,2783,56198
+Anne Arundel,Ballot Question A,,,Yes,153854,41600,38569,5607,68078
+Anne Arundel,Ballot Question A,,,No,61731,17209,10310,1788,32424
+Anne Arundel,Ballot Question B,,,Yes,109034,29852,25844,4056,49282
+Anne Arundel,Ballot Question B,,,No,97692,27171,19855,3015,47651
+Anne Arundel,Ballot Question C,,,Yes,153383,41919,37246,5473,68745
+Anne Arundel,Ballot Question C,,,No,57941,16045,10144,1777,29975
+Baltimore City,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,144773,29025,32962,12301,70485
+Baltimore City,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,15363,2245,2843,851,9424
+Baltimore City,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,5699,727,1172,523,3277
+Baltimore City,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,5207,956,895,484,2872
+Baltimore City,Governor / Lt. Governor,,,Other Write-Ins,428,74,104,27,223
+Baltimore City,Comptroller,,DEM,Brooke Elizabeth Lierman,153773,30534,34787,12908,75544
+Baltimore City,Comptroller,,REP,Sonya Dunn,14936,2100,2603,950,9283
+Baltimore City,Comptroller,,,Other Write-Ins,258,38,53,24,143
+Baltimore City,Attorney General,,DEM,Anthony G. Brown,157196,31074,35663,13325,77134
+Baltimore City,Attorney General,,REP,"James B. Rutledge, III",13955,1895,2455,833,8772
+Baltimore City,Attorney General,,,Other Write-Ins,262,39,56,21,146
+Baltimore City,U.S. Congress,02,DEM,"John ""Johnny O"" Olszewski, Jr.",11556,1554,4007,492,5503
+Baltimore City,U.S. Congress,02,REP,Dave Wallace,1278,107,275,35,861
+Baltimore City,U.S. Congress,02,,Other Write-Ins,56,7,22,1,26
+Baltimore City,U.S. Congress,07,DEM,Kweisi Mfume,143297,29331,31574,11288,71104
+Baltimore City,U.S. Congress,07,REP,Scott M. Collier,12415,1762,2126,709,7818
+Baltimore City,U.S. Congress,07,,Other Write-Ins,718,130,192,52,344
+Baltimore City,State Senator,40,DEM,Antonio Hayes,27661,4824,5867,1986,14984
+Baltimore City,State Senator,40,WCP,Alan Rebar,3284,373,639,246,2026
+Baltimore City,State Senator,40,,Other Write-Ins,110,18,20,5,67
+Baltimore City,State Senator,41,DEM,Malcolm P. Ruff,35113,8581,8906,1930,15696
+Baltimore City,State Senator,41,,Other Write-Ins,561,110,108,18,325
+Baltimore City,State Senator,43,DEM,Mary Washington,25888,5739,6593,1675,11881
+Baltimore City,State Senator,43,,Other Write-Ins,205,28,38,15,124
+Baltimore City,State Senator,45,DEM,Cory V. McCray,31912,7050,6272,1839,16751
+Baltimore City,State Senator,45,,Other Write-Ins,310,71,39,12,188
+Baltimore City,State Senator,46,DEM,Bill Ferguson,30475,4528,6631,2386,16930
+Baltimore City,State Senator,46,REP,Emmanuel Digman,4065,430,575,194,2866
+Baltimore City,State Senator,46,,Other Write-Ins,222,39,58,10,115
+Baltimore City,House of Delegates,40,DEM,Marlon D. Amprey,24731,4459,5390,1704,13178
+Baltimore City,House of Delegates,40,DEM,Tiffany Welch,24790,4470,5314,1679,13327
+Baltimore City,House of Delegates,40,DEM,Melissa Wells,23641,4308,5271,1538,12524
+Baltimore City,House of Delegates,40,,Other Write-Ins,435,68,82,24,261
+Baltimore City,House of Delegates,41,DEM,"S. I. ""Sandy"" Rosenberg",31067,7774,8353,1549,13391
+Baltimore City,House of Delegates,41,DEM,Sean A. Stinnett,28668,7238,7708,1405,12317
+Baltimore City,House of Delegates,41,DEM,Ryan Turner,28652,7274,7732,1424,12222
+Baltimore City,House of Delegates,41,,Other Write-Ins,585,110,88,22,365
+Baltimore City,House of Delegates,43A,DEM,Regina T. Boyce,23873,5425,6135,1502,10811
+Baltimore City,House of Delegates,43A,DEM,Elizabeth Embry,19888,4586,5695,1091,8516
+Baltimore City,House of Delegates,43A,,Other Write-Ins,229,36,30,19,144
+Baltimore City,House of Delegates,45,DEM,Jackie Addison,26908,6169,5606,1461,13672
+Baltimore City,House of Delegates,45,DEM,Chanel A. Branch,25861,6053,5322,1406,13080
+Baltimore City,House of Delegates,45,DEM,Caylin Young,24652,5766,5231,1268,12387
+Baltimore City,House of Delegates,45,GRN,Renaud De'Aundre Brown,4566,887,893,200,2586
+Baltimore City,House of Delegates,45,,Other Write-Ins,408,104,64,16,224
+Baltimore City,House of Delegates,46,DEM,Luke Clippinger,27806,4267,6277,2008,15254
+Baltimore City,House of Delegates,46,DEM,Mark Edelson,26899,4164,6073,1918,14744
+Baltimore City,House of Delegates,46,DEM,Robbyn Lewis,27248,4212,6089,1997,14950
+Baltimore City,House of Delegates,46,REP,Jeremy L. Amason,5147,562,840,270,3475
+Baltimore City,House of Delegates,46,,Other Write-Ins,255,47,38,12,158
+Baltimore City,Judge Circuit Court,Baltimore City Circuit Court 08,JUD,Catherine Chen,106813,22896,24525,7006,52386
+Baltimore City,Judge Circuit Court,Baltimore City Circuit Court 08,JUD,Lawrence P. Fletcher-Hill,99316,21788,22573,6371,48584
+Baltimore City,Judge Circuit Court,Baltimore City Circuit Court 08,JUD,Kimberly C. McBride,110942,24081,24992,7385,54484
+Baltimore City,Judge Circuit Court,Baltimore City Circuit Court 08,JUD,Piper Faith McKeithen,93893,20587,22450,5708,45148
+Baltimore City,Judge Circuit Court,Baltimore City Circuit Court 08,JUD,Hope Tipton,99324,21636,23350,6271,48067
+Baltimore City,Judge Circuit Court,Baltimore City Circuit Court 08,JUD,Levi S. Zaslow,88897,19476,21498,5271,42652
+Baltimore City,Judge Circuit Court,Baltimore City Circuit Court 08,,Other Write-Ins,2603,399,455,192,1557
+Baltimore City,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,122351,25410,27975,8386,60580
+Baltimore City,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,21371,3940,2702,2059,12670
+Baltimore City,State's Attorney,,DEM,Ivan J. Bates,155952,31165,34703,11622,78462
+Baltimore City,State's Attorney,,,Other Write-Ins,1598,278,242,115,963
+Baltimore City,Clerk Circuit Court,,DEM,Xavier A. Conaway,148408,30066,32042,11362,74938
+Baltimore City,Clerk Circuit Court,,,Other Write-Ins,1597,236,280,94,987
+Baltimore City,Register of Wills,,DEM,Belinda K. Conaway,146551,29811,32532,11226,72982
+Baltimore City,Register of Wills,,REP,Andy Zipay,14799,2057,2889,770,9083
+Baltimore City,Register of Wills,,,Other Write-Ins,568,103,139,25,301
+Baltimore City,Judge Orphans' Court,,DEM,"Charles ""Chuck"" Bernstein",123778,25989,27931,8739,61119
+Baltimore City,Judge Orphans' Court,,DEM,Lewyn Scott Garrett,119050,25518,27034,8180,58318
+Baltimore City,Judge Orphans' Court,,DEM,Michele E. Loewenthal,122603,25808,27862,8561,60372
+Baltimore City,Judge Orphans' Court,,,Other Write-Ins,1435,217,211,109,898
+Baltimore City,Sheriff,,DEM,Sabrina Tapp-Harper,147056,29978,31772,11181,74125
+Baltimore City,Sheriff,,,Other Write-Ins,1779,278,386,89,1026
+Baltimore City,Board of Ed at Large,,NON,Jamar Day,55203,11767,12426,3941,27069
+Baltimore City,Board of Ed at Large,,NON,Ashley Ash Esposito,69550,12974,17192,4419,34965
+Baltimore City,Board of Ed at Large,,NON,Domonique A. Flowers,64137,13918,12609,4772,32838
+Baltimore City,Board of Ed at Large,,NON,Kwame Jamal Kenyatta-Bey,53142,12800,10424,3829,26089
+Baltimore City,Board of Ed at Large,,,Other Write-Ins,1148,185,204,62,697
+Baltimore City,Ballot Question 1,,,Yes,139225,27319,29587,11948,70371
+Baltimore City,Ballot Question 1,,,No,21251,3925,4929,1255,11142
+Baltimore City,Ballot Question 2,,,Yes,129123,25676,28763,10749,63935
+Baltimore City,Ballot Question 2,,,No,33735,6044,6605,2737,18349
+Baltimore City,Ballot Question 3,,,Yes,130696,26010,27859,11224,65603
+Baltimore City,Ballot Question 3,,,No,35789,6471,7925,2485,18908
+Baltimore City,Ballot Question A,,,Yes,141250,27989,31425,11073,70763
+Baltimore City,Ballot Question A,,,No,25697,4569,5572,1316,14240
+Baltimore City,Ballot Question B,,,Yes,143607,28518,31188,11118,72783
+Baltimore City,Ballot Question B,,,No,21645,3895,5008,1104,11638
+Baltimore City,Ballot Question C,,,Yes,136355,27140,29852,10602,68761
+Baltimore City,Ballot Question C,,,No,27458,5017,5982,1517,14942
+Baltimore City,Ballot Question D,,,Yes,139989,27741,30889,10758,70601
+Baltimore City,Ballot Question D,,,No,24138,4433,5067,1399,13239
+Baltimore City,Ballot Question E,,,Yes,100708,19399,21268,7737,52304
+Baltimore City,Ballot Question E,,,No,57264,11896,13056,3817,28495
+Baltimore City,Ballot Question F,,,Yes,102615,19752,21539,8358,52966
+Baltimore City,Ballot Question F,,,No,55294,11493,12751,3283,27767
+Baltimore City,Ballot Question G,,,Yes,119764,23308,26532,9029,60895
+Baltimore City,Ballot Question G,,,No,37024,7709,7331,2450,19534
+Baltimore City,Ballot Question H,,,Yes,122856,23737,26705,9507,62907
+Baltimore City,Ballot Question H,,,No,35852,7605,7658,2072,18517
+Baltimore City,Ballot Question I,,,Yes,116043,22422,22928,9769,60924
+Baltimore City,Ballot Question I,,,No,47218,9531,12666,2212,22809
+Baltimore County,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,187096,48745,49862,9184,79305
+Baltimore County,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,102461,25657,16002,2422,58380
+Baltimore County,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,7133,1377,1729,324,3703
+Baltimore County,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,6898,1526,1370,332,3670
+Baltimore County,Governor / Lt. Governor,,,Other Write-Ins,993,178,302,29,484
+Baltimore County,Comptroller,,DEM,Brooke Elizabeth Lierman,204008,52351,54076,9800,87781
+Baltimore County,Comptroller,,REP,Sonya Dunn,95891,24253,14279,2245,55114
+Baltimore County,Comptroller,,,Other Write-Ins,286,55,47,10,174
+Baltimore County,Attorney General,,DEM,Anthony G. Brown,205804,52519,54785,9904,88596
+Baltimore County,Attorney General,,REP,"James B. Rutledge, III",98859,25214,14980,2287,56378
+Baltimore County,Attorney General,,,Other Write-Ins,349,70,81,12,186
+Baltimore County,U.S. Congress,01,DEM,Dan Schwartz,12315,3549,3676,377,4713
+Baltimore County,U.S. Congress,01,REP,Andy Harris,14318,4457,1997,197,7667
+Baltimore County,U.S. Congress,01,UNA,Edward Shlikas,4,1,0,0,3
+Baltimore County,U.S. Congress,01,,Other Write-Ins,36,9,11,1,15
+Baltimore County,U.S. Congress,02,DEM,"John ""Johnny O"" Olszewski, Jr.",150753,37266,42184,6089,65214
+Baltimore County,U.S. Congress,02,REP,Dave Wallace,62722,15334,10278,1428,35682
+Baltimore County,U.S. Congress,02,,Other Write-Ins,471,86,140,16,229
+Baltimore County,U.S. Congress,07,DEM,Kweisi Mfume,43687,12154,9944,1767,19822
+Baltimore County,U.S. Congress,07,REP,Scott M. Collier,19403,4957,2031,410,12005
+Baltimore County,U.S. Congress,07,,Other Write-Ins,144,46,28,7,63
+Baltimore County,State Senator,06,DEM,Justin Holliday,16453,3596,3118,762,8977
+Baltimore County,State Senator,06,REP,Johnny Ray Salling,18068,4667,1727,364,11310
+Baltimore County,State Senator,06,,Other Write-Ins,73,26,6,5,36
+Baltimore County,State Senator,07,DEM,Bill Geibler,16567,4356,4691,575,6945
+Baltimore County,State Senator,07,REP,J. B. Jennings,18836,5720,2950,319,9847
+Baltimore County,State Senator,07,,Other Write-Ins,30,7,6,1,16
+Baltimore County,State Senator,08,DEM,Carl Jackson,28135,6422,6211,1128,14374
+Baltimore County,State Senator,08,REP,Yahu Blackwell,11321,2979,1594,209,6539
+Baltimore County,State Senator,08,,Other Write-Ins,71,15,18,2,36
+Baltimore County,State Senator,10,DEM,Ben Brooks,40046,12940,9175,1386,16545
+Baltimore County,State Senator,10,,Other Write-Ins,790,182,88,11,509
+Baltimore County,State Senator,11,DEM,Shelly L. Hettleman,37812,8812,12304,1367,15329
+Baltimore County,State Senator,11,REP,Jim Simpson,11668,2434,2488,323,6423
+Baltimore County,State Senator,11,,Other Write-Ins,52,10,11,4,27
+Baltimore County,State Senator,42,DEM,Stephanie Popescu,19344,4218,6641,650,7835
+Baltimore County,State Senator,42,REP,Kevin Ford,17176,4040,2847,316,9973
+Baltimore County,State Senator,42,,Other Write-Ins,37,5,11,0,21
+Baltimore County,State Senator,43,DEM,Mary Washington,11442,2486,3427,550,4979
+Baltimore County,State Senator,43,,Other Write-Ins,252,62,41,4,145
+Baltimore County,State Senator,44,DEM,"Charles E. Sydnor, III",36505,10431,8368,1406,16300
+Baltimore County,State Senator,44,,Other Write-Ins,903,224,79,22,578
+Baltimore County,House of Delegates,06,DEM,Artus W. Huffman,13566,3060,2758,601,7147
+Baltimore County,House of Delegates,06,DEM,Megan Ann Mioduszewski,14247,3286,2880,625,7456
+Baltimore County,House of Delegates,06,DEM,Rayneika Robinson,13460,2993,2690,603,7174
+Baltimore County,House of Delegates,06,REP,Robin L. Grammer,16014,4323,1618,305,9768
+Baltimore County,House of Delegates,06,REP,Bob Long,17041,4524,1674,328,10515
+Baltimore County,House of Delegates,06,REP,Ric Metzgar,16217,4293,1665,299,9960
+Baltimore County,House of Delegates,06,,Other Write-Ins,133,37,11,6,79
+Baltimore County,House of Delegates,07A,DEM,Ly Xinzhen Brown,13820,3742,4141,489,5448
+Baltimore County,House of Delegates,07A,DEM,Satish Chapagain,14078,3871,4028,483,5696
+Baltimore County,House of Delegates,07A,REP,Ryan Nawrocki,18685,5618,3107,307,9653
+Baltimore County,House of Delegates,07A,REP,Kathy Szeliga,18284,5583,3183,283,9235
+Baltimore County,House of Delegates,07A,,Other Write-Ins,70,30,9,4,27
+Baltimore County,House of Delegates,08,DEM,Nick Allen,25028,5798,5779,955,12496
+Baltimore County,House of Delegates,08,DEM,Harry Bhandari,24609,5738,5678,928,12265
+Baltimore County,House of Delegates,08,DEM,Kim L. Ross,24412,5743,5672,952,12045
+Baltimore County,House of Delegates,08,REP,Brian A. Campbell,11523,3022,1752,219,6530
+Baltimore County,House of Delegates,08,REP,Glen Geelhaar,10535,2836,1678,190,5831
+Baltimore County,House of Delegates,08,REP,Steven J. Riemer,10469,2824,1639,202,5804
+Baltimore County,House of Delegates,08,,Other Write-Ins,148,28,34,3,83
+Baltimore County,House of Delegates,10,DEM,Robin Harvey,35913,11859,8620,1203,14231
+Baltimore County,House of Delegates,10,DEM,N. Scott Phillips,32238,10903,8148,1028,12159
+Baltimore County,House of Delegates,10,DEM,Jennifer White Holland,33519,11245,8401,1072,12801
+Baltimore County,House of Delegates,10,,Other Write-Ins,1089,260,141,14,674
+Baltimore County,House of Delegates,11A,DEM,Cheryl E. Pasteur,12838,3860,3069,444,5465
+Baltimore County,House of Delegates,11A,,Other Write-Ins,187,43,27,6,111
+Baltimore County,House of Delegates,11B,DEM,Jon S. Cardin,24250,4865,9101,847,9437
+Baltimore County,House of Delegates,11B,DEM,Dana Stein,22147,4504,8375,763,8505
+Baltimore County,House of Delegates,11B,REP,John C. Gordon,10322,2063,2363,276,5620
+Baltimore County,House of Delegates,11B,,Other Write-Ins,173,42,34,11,86
+Baltimore County,House of Delegates,42A,DEM,Jyoti Mohan,9361,2083,3463,284,3531
+Baltimore County,House of Delegates,42A,REP,"Charles Edward Murphy, III",11555,2706,1748,179,6922
+Baltimore County,House of Delegates,42A,,Other Write-Ins,40,7,11,1,21
+Baltimore County,House of Delegates,42B,DEM,Michele Guyton,10203,2179,3240,344,4440
+Baltimore County,House of Delegates,42B,REP,Jeffry K. McDonald,5191,1265,990,117,2819
+Baltimore County,House of Delegates,42B,,Other Write-Ins,15,3,4,0,8
+Baltimore County,House of Delegates,43B,DEM,Cathi Forbes,11677,2537,3508,552,5080
+Baltimore County,House of Delegates,43B,,Other Write-Ins,184,52,20,3,109
+Baltimore County,House of Delegates,44A,DEM,Eric Ebersole,8505,1781,2280,324,4120
+Baltimore County,House of Delegates,44A,REP,Chuck Linton,3737,792,541,70,2334
+Baltimore County,House of Delegates,44A,,Other Write-Ins,20,8,3,1,8
+Baltimore County,House of Delegates,44B,DEM,Aletheia McCaskill,23261,7601,5579,801,9280
+Baltimore County,House of Delegates,44B,DEM,Sheila Ruth,22405,7307,5441,775,8882
+Baltimore County,House of Delegates,44B,REP,Domonic Martin,5482,1557,751,146,3028
+Baltimore County,House of Delegates,44B,,Other Write-Ins,177,60,19,4,94
+Baltimore County,County Executive,,DEM,Julian Jones,195358,50370,51323,8277,85388
+Baltimore County,County Executive,,REP,Patrick V. Dyer,103887,26492,17060,2308,58027
+Baltimore County,County Executive,,UNA,Rob Daniels,572,183,127,10,252
+Baltimore County,County Executive,,,Other Write-Ins,796,147,268,39,342
+Baltimore County,County Council,001,DEM,Paul Dongarra,19028,4858,5256,702,8212
+Baltimore County,County Council,001,REP,Rheagan Kindle,6615,1683,868,168,3896
+Baltimore County,County Council,001,UNA,"Joseph D. ""Joe"" Hooe",4002,1122,719,102,2059
+Baltimore County,County Council,001,,Other Write-Ins,41,11,13,1,16
+Baltimore County,County Council,002,DEM,Ruben Amaya,26376,8407,5654,1038,11277
+Baltimore County,County Council,002,REP,James Amos,4888,1270,753,124,2741
+Baltimore County,County Council,002,,Other Write-Ins,52,11,12,2,27
+Baltimore County,County Council,003,DEM,Makeda Scott,27945,9145,6860,919,11021
+Baltimore County,County Council,003,REP,Chike Anyanwu,4239,1130,789,106,2214
+Baltimore County,County Council,003,,Other Write-Ins,49,7,11,2,29
+Baltimore County,County Council,004,DEM,Karson B. Kamenetz,29571,7265,9162,1029,12115
+Baltimore County,County Council,004,REP,Gary Schuman,5815,1023,1399,182,3211
+Baltimore County,County Council,004,,Other Write-Ins,53,12,16,5,20
+Baltimore County,County Council,005,DEM,Shawn McIntosh,21539,4652,7584,721,8582
+Baltimore County,County Council,005,REP,Nino Mangione,19349,4516,3251,380,11202
+Baltimore County,County Council,005,UNA,Cory Shaffer,2660,445,736,57,1422
+Baltimore County,County Council,005,,Other Write-Ins,37,6,7,2,22
+Baltimore County,County Council,006,DEM,"Michael ""Mike"" P. Ertel",24956,4996,6691,1124,12145
+Baltimore County,County Council,006,REP,Christine L. Vondersmith,7691,1599,1356,171,4565
+Baltimore County,County Council,006,,Other Write-Ins,40,3,7,0,30
+Baltimore County,County Council,007,DEM,"Caridad ""Cari"" Santiago",16489,4203,4517,614,7155
+Baltimore County,County Council,007,REP,David Marks,22469,6725,4684,375,10685
+Baltimore County,County Council,007,,Other Write-Ins,33,8,7,1,17
+Baltimore County,County Council,008,DEM,Sharonda Dillard-Huffman,14595,3661,2777,675,7482
+Baltimore County,County Council,008,REP,Josh Sines,15694,4216,1885,323,9270
+Baltimore County,County Council,008,,Other Write-Ins,25,4,4,3,14
+Baltimore County,County Council,009,DEM,Arkia A. Wade,12230,2838,2482,521,6389
+Baltimore County,County Council,009,REP,Tim Fazenbaker,12037,3171,1145,245,7476
+Baltimore County,County Council,009,UNA,Donna Eve Radtke Sekora,1766,392,239,58,1077
+Baltimore County,County Council,009,UNA,A. Scott Pappas,0,0,0,0,0
+Baltimore County,County Council,009,,Other Write-Ins,51,9,6,1,35
+Baltimore County,Judge Circuit Court,Baltimore County Circuit Court 03,JUD,Jan Marshall Alexander,169906,47585,42300,5725,74296
+Baltimore County,Judge Circuit Court,Baltimore County Circuit Court 03,JUD,Sherrie R. Bailey,182954,50665,43474,6528,82287
+Baltimore County,Judge Circuit Court,Baltimore County Circuit Court 03,JUD,Evelyn Lombardo Cusson,167520,46679,41690,5747,73404
+Baltimore County,Judge Circuit Court,Baltimore County Circuit Court 03,JUD,Ralph Sapia,147333,41390,37357,4663,63923
+Baltimore County,Judge Circuit Court,Baltimore County Circuit Court 03,JUD,"Thomas R. Tompsett, Jr.",150665,42260,37271,4747,66387
+Baltimore County,Judge Circuit Court,Baltimore County Circuit Court 03,,Other Write-Ins,5358,1254,764,160,3180
+Baltimore County,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,203209,53913,49993,7478,91825
+Baltimore County,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,46160,11969,5736,1866,26589
+Baltimore County,State's Attorney,,DEM,Sarah R. David,228550,58418,56736,9585,103811
+Baltimore County,State's Attorney,,,Other Write-Ins,7939,2054,904,141,4840
+Baltimore County,Clerk Circuit Court,,DEM,Julie Ensor,204639,53113,54050,8500,88976
+Baltimore County,Clerk Circuit Court,,REP,Christina Mulligan,90599,23321,13200,2053,52025
+Baltimore County,Clerk Circuit Court,,,Other Write-Ins,246,41,50,10,145
+Baltimore County,Register of Wills,,DEM,Alexis Burrell-Rohde,196456,51302,51770,8289,85095
+Baltimore County,Register of Wills,,REP,Nicole Schroeder,95320,24481,14406,2140,54293
+Baltimore County,Register of Wills,,,Other Write-Ins,254,35,58,9,152
+Baltimore County,Judge Orphans' Court,,DEM,Michelle Arvin-Greer,198114,53021,50035,7643,87415
+Baltimore County,Judge Orphans' Court,,DEM,Andrew G. Bailey,180959,49481,46803,6494,78181
+Baltimore County,Judge Orphans' Court,,DEM,Juliet Fisher,185771,50664,48224,6694,80189
+Baltimore County,Judge Orphans' Court,,,Other Write-Ins,5844,1505,559,125,3655
+Baltimore County,Sheriff,,DEM,Clyde E. Boatwright,194282,51010,51148,8224,83900
+Baltimore County,Sheriff,,REP,Michael F. Burke,96864,24626,14836,2212,55190
+Baltimore County,Sheriff,,UNA,Dana R. Robinson,97,32,16,2,47
+Baltimore County,Sheriff,,,Other Write-Ins,355,54,74,11,216
+Baltimore County,Board of Education,001,NON,Candice Logan-Washington,15937,4462,3570,627,7278
+Baltimore County,Board of Education,001,NON,Lisa A. Mack,14472,3935,2946,511,7080
+Baltimore County,Board of Education,001,,Other Write-Ins,285,72,32,11,170
+Baltimore County,Board of Education,002,NON,Jane E. Lichter,32889,8380,9320,1164,14025
+Baltimore County,Board of Education,002,,Other Write-Ins,409,108,74,11,216
+Baltimore County,Board of Education,003,NON,Maggie Litz Domanowski,17180,4222,4036,424,8498
+Baltimore County,Board of Education,003,NON,Kelli Slattery McClelland,21349,5032,5976,543,9798
+Baltimore County,Board of Education,003,,Other Write-Ins,343,81,48,6,208
+Baltimore County,Board of Education,004,NON,Brenda Hatcher-Savoy,33431,11384,7404,1007,13636
+Baltimore County,Board of Education,004,,Other Write-Ins,419,100,68,7,244
+Baltimore County,Board of Education,005,NON,Julie C. Henn,29504,8459,6168,857,14020
+Baltimore County,Board of Education,005,,Other Write-Ins,641,187,74,14,366
+Baltimore County,Board of Education,006,NON,Darren M. Badillo,10178,2294,1840,391,5653
+Baltimore County,Board of Education,006,NON,Christina Pumphrey,20893,4454,5326,757,10356
+Baltimore County,Board of Education,006,,Other Write-Ins,254,51,35,9,159
+Baltimore County,Board of Education,007,NON,Rod McMillion,10664,2465,1483,308,6408
+Baltimore County,Board of Education,007,NON,Stacy L. McNish,13628,3112,2049,528,7939
+Baltimore County,Board of Education,007,,Other Write-Ins,345,77,27,6,235
+Baltimore County,Ballot Question 1,,,Yes,207878,52710,49676,9287,96205
+Baltimore County,Ballot Question 1,,,No,71292,19523,12816,1769,37184
+Baltimore County,Ballot Question 2,,,Yes,190827,49233,47679,8484,85431
+Baltimore County,Ballot Question 2,,,No,94437,24450,16509,2969,50509
+Baltimore County,Ballot Question 3,,,Yes,174165,44964,44053,8363,76785
+Baltimore County,Ballot Question 3,,,No,120680,31221,20975,3336,65148
+Baltimore County,Ballot Question A,,,Yes,206131,53672,49126,7443,95890
+Baltimore County,Ballot Question A,,,No,76558,19737,14952,2397,39472
+Baltimore County,Ballot Question B,,,Yes,233681,59639,54146,8709,111187
+Baltimore County,Ballot Question B,,,No,50807,14138,10170,1182,25317
+Baltimore County,Ballot Question C,,,Yes,200141,51931,48115,7291,92804
+Baltimore County,Ballot Question C,,,No,77218,20712,14684,2264,39558
+Baltimore County,Ballot Question D,,,Yes,169164,43904,41197,6727,77336
+Baltimore County,Ballot Question D,,,No,108820,28730,21875,2919,55296
+Baltimore County,Ballot Question E,,,Yes,188242,48336,45603,7338,86965
+Baltimore County,Ballot Question E,,,No,92168,24610,18005,2442,47111
+Baltimore County,Ballot Question F,,,Yes,196372,50921,51733,7383,86335
+Baltimore County,Ballot Question F,,,No,89553,23139,13611,2561,50242
+Baltimore County,Ballot Question G,,,Yes,193321,50426,48120,7744,87031
+Baltimore County,Ballot Question G,,,No,94870,24028,17505,2333,51004
+Baltimore County,Ballot Question H,,,Yes,212277,55177,53161,7949,95990
+Baltimore County,Ballot Question H,,,No,71144,18635,10790,1861,39858
+Baltimore County,Ballot Question I,,,Yes,219480,56418,53155,8298,101609
+Baltimore County,Ballot Question I,,,No,64992,17614,10895,1565,34918
+Baltimore County,Ballot Question J,,,Yes,207575,53626,49872,8048,96029
+Baltimore County,Ballot Question J,,,No,76471,20224,14142,1812,40293
+Baltimore County,Ballot Question K,,,Yes,201799,52042,49325,7575,92857
+Baltimore County,Ballot Question K,,,No,79770,21251,14149,2172,42198
+Baltimore County,Ballot Question L,,,Yes,215850,55453,54245,8360,97792
+Baltimore County,Ballot Question L,,,No,72387,18970,11700,1721,39996
+Baltimore County,Ballot Question M,,,Yes,219280,56063,54367,8353,100497
+Baltimore County,Ballot Question M,,,No,69212,18480,11452,1716,37564
+Baltimore County,Ballot Question N,,,Yes,186562,48564,47520,7116,83362
+Baltimore County,Ballot Question N,,,No,88790,22928,15279,2446,48137
+Calvert,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,17408,5625,5299,444,6040
+Calvert,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,20722,7204,2325,368,10825
+Calvert,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,849,231,209,31,378
+Calvert,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,778,205,163,24,386
+Calvert,Governor / Lt. Governor,,,Other Write-Ins,96,30,18,3,45
+Calvert,Comptroller,,DEM,Brooke Elizabeth Lierman,19053,6040,5654,496,6863
+Calvert,Comptroller,,REP,Sonya Dunn,19956,7058,2182,359,10357
+Calvert,Comptroller,,,Other Write-Ins,27,3,7,1,16
+Calvert,Attorney General,,DEM,Anthony G. Brown,19502,6162,5774,513,7053
+Calvert,Attorney General,,REP,"James B. Rutledge, III",20348,7156,2257,372,10563
+Calvert,Attorney General,,,Other Write-Ins,33,7,8,1,17
+Calvert,U.S. Congress,05,DEM,Adrian Boafo,18985,6002,5632,487,6864
+Calvert,U.S. Congress,05,REP,Chris Chaffee,20607,7255,2308,369,10675
+Calvert,U.S. Congress,05,OTH,Mildred Marie Hall,16,5,7,0,4
+Calvert,U.S. Congress,05,,Other Write-Ins,123,31,44,5,43
+Calvert,State Senator,27,DEM,Kevin M. Harris,14895,4735,4360,387,5413
+Calvert,State Senator,27,REP,Al Larsen,16198,5742,1802,270,8384
+Calvert,State Senator,27,,Other Write-Ins,31,7,7,1,16
+Calvert,State Senator,29,DEM,Chuck Borges,4461,1406,1313,119,1623
+Calvert,State Senator,29,REP,Jack Bailey,4056,1387,472,65,2132
+Calvert,State Senator,29,,Other Write-Ins,7,2,1,0,4
+Calvert,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",5591,1804,1591,157,2039
+Calvert,House of Delegates,27B,REP,Dan L. Thomas,5580,2160,687,101,2632
+Calvert,House of Delegates,27B,,Other Write-Ins,23,3,12,0,8
+Calvert,House of Delegates,27C,DEM,Jennifer M. Davidson,9011,2849,2695,201,3266
+Calvert,House of Delegates,27C,REP,Mark N. Fisher,10852,3642,1199,153,5858
+Calvert,House of Delegates,27C,,Other Write-Ins,20,6,3,1,10
+Calvert,House of Delegates,29C,DEM,Shaara Watts,4292,1365,1260,105,1562
+Calvert,House of Delegates,29C,REP,Todd B. Morgan,4154,1420,497,74,2163
+Calvert,House of Delegates,29C,,Other Write-Ins,6,1,1,0,4
+Calvert,County Commissioner At Large,,DEM,Judy Pedersen,16322,5218,5155,401,5548
+Calvert,County Commissioner At Large,,DEM,Antoine S. White,16098,5171,4856,392,5679
+Calvert,County Commissioner At Large,,REP,Jason Scaggs,15881,5682,1722,279,8198
+Calvert,County Commissioner At Large,,REP,Patti Stueckler,17303,6228,2072,284,8719
+Calvert,County Commissioner At Large,,UNA,Steve Jones,5904,1863,1032,108,2901
+Calvert,County Commissioner At Large,,,Other Write-Ins,109,35,22,1,51
+Calvert,County Commissioner,001,DEM,Ethan Cox,19328,6104,5535,498,7191
+Calvert,County Commissioner,001,REP,Mike Hart,20306,7154,2430,362,10360
+Calvert,County Commissioner,001,,Other Write-Ins,65,13,12,2,38
+Calvert,County Commissioner,002,REP,Kenneth B. Lee,25769,8812,3580,509,12868
+Calvert,County Commissioner,002,,Other Write-Ins,1367,445,388,23,511
+Calvert,County Commissioner,003,DEM,Michael Bennett,19619,6233,5660,496,7230
+Calvert,County Commissioner,003,REP,Catherine M. Grasso,19771,6951,2244,358,10218
+Calvert,County Commissioner,003,,Other Write-Ins,48,13,10,1,24
+Calvert,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,27010,9127,5535,567,11781
+Calvert,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,5687,1933,680,130,2944
+Calvert,Treasurer,,REP,Amanda N. Dolina,26519,9041,3826,516,13136
+Calvert,Treasurer,,,Other Write-Ins,1130,403,283,22,422
+Calvert,State's Attorney,,REP,Bob Harvey,26645,9080,3884,511,13170
+Calvert,State's Attorney,,,Other Write-Ins,1089,378,270,26,415
+Calvert,Clerk Circuit Court,,REP,Jourdan Sturdivant,26149,8945,3709,497,12998
+Calvert,Clerk Circuit Court,,,Other Write-Ins,982,346,252,22,362
+Calvert,Register of Wills,,DEM,Margaret H. Phipps,23101,7509,6184,523,8885
+Calvert,Register of Wills,,REP,Mark S. Lynch,16112,5646,1703,305,8458
+Calvert,Register of Wills,,,Other Write-Ins,23,6,6,1,10
+Calvert,Judge Orphans' Court,,DEM,Rick Piereck,21178,6845,5804,507,8022
+Calvert,Judge Orphans' Court,,REP,Leslie M. Downs,20452,7236,2870,344,10002
+Calvert,Judge Orphans' Court,,REP,Ted LeBlanc,19080,6836,2712,327,9205
+Calvert,Judge Orphans' Court,,,Other Write-Ins,733,234,200,19,280
+Calvert,Sheriff,,REP,Ricky Cox,27639,9418,4137,534,13550
+Calvert,Sheriff,,,Other Write-Ins,1093,367,290,21,415
+Calvert,Board of Ed at Large,,NON,Dona Cox Ostenso,14953,4812,3981,345,5815
+Calvert,Board of Ed at Large,,NON,Lisa Grenis,15902,5748,2165,267,7722
+Calvert,Board of Ed at Large,,NON,Anne Jones,14686,4804,3919,328,5635
+Calvert,Board of Ed at Large,,NON,Jana Post,14695,5394,1906,234,7161
+Calvert,Board of Ed at Large,,,Other Write-Ins,374,104,74,9,187
+Calvert,Ballot Question 1,,,Yes,23386,7344,5729,574,9739
+Calvert,Ballot Question 1,,,No,13383,4938,1579,218,6648
+Calvert,Ballot Question 2,,,Yes,19920,6425,5196,494,7805
+Calvert,Ballot Question 2,,,No,17731,6251,2203,328,8949
+Calvert,Ballot Question 3,,,Yes,17749,5674,4816,483,6776
+Calvert,Ballot Question 3,,,No,20921,7312,2702,359,10548
+Caroline,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,3427,1023,742,84,1578
+Caroline,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,7882,1945,525,105,5307
+Caroline,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,207,40,25,6,136
+Caroline,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,255,61,33,7,154
+Caroline,Governor / Lt. Governor,,,Other Write-Ins,25,8,4,0,13
+Caroline,Comptroller,,DEM,Brooke Elizabeth Lierman,4014,1155,819,96,1944
+Caroline,Comptroller,,REP,Sonya Dunn,7493,1867,468,92,5066
+Caroline,Comptroller,,,Other Write-Ins,11,4,2,0,5
+Caroline,Attorney General,,DEM,Anthony G. Brown,4064,1141,847,106,1970
+Caroline,Attorney General,,REP,"James B. Rutledge, III",7583,1901,470,99,5113
+Caroline,Attorney General,,,Other Write-Ins,8,3,0,0,5
+Caroline,U.S. Congress,01,DEM,Dan Schwartz,4291,1209,845,98,2139
+Caroline,U.S. Congress,01,REP,Andy Harris,7460,1860,491,107,5002
+Caroline,U.S. Congress,01,UNA,Edward Shlikas,3,0,0,0,3
+Caroline,U.S. Congress,01,,Other Write-Ins,14,1,2,0,11
+Caroline,State Senator,36,DEM,Nivek Johnson,1234,328,241,34,631
+Caroline,State Senator,36,REP,Steve Hershey,3028,682,196,40,2110
+Caroline,State Senator,36,,Other Write-Ins,3,1,0,0,2
+Caroline,State Senator,37,DEM,Katie G. Clendaniel,2469,718,534,59,1158
+Caroline,State Senator,37,REP,Johnny Mautz,4959,1333,341,59,3226
+Caroline,State Senator,37,,Other Write-Ins,6,0,1,0,5
+Caroline,House of Delegates,36,DEM,Nevin Crouse (Caroline County),1351,346,253,35,717
+Caroline,House of Delegates,36,DEM,Michelle Ravert (Cecil County),884,249,194,22,419
+Caroline,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),1033,287,217,28,501
+Caroline,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),2408,562,151,36,1659
+Caroline,House of Delegates,36,REP,Jeff Ghrist (Caroline County),2990,682,196,42,2070
+Caroline,House of Delegates,36,REP,Jay A. Jacobs (Kent County),2309,542,147,32,1588
+Caroline,House of Delegates,36,,Other Write-Ins,6,0,1,0,5
+Caroline,House of Delegates,37B,DEM,Edmund J. Barrett,2152,643,478,52,979
+Caroline,House of Delegates,37B,DEM,Michele W. Johnson,2339,708,478,51,1102
+Caroline,House of Delegates,37B,REP,Chris Adams,4247,1175,306,46,2720
+Caroline,House of Delegates,37B,REP,Tom Hutchinson,4470,1246,311,53,2860
+Caroline,House of Delegates,37B,,Other Write-Ins,11,2,2,0,7
+Caroline,County Commissioner,,DEM,Savannah Winston,4285,1227,827,99,2132
+Caroline,County Commissioner,,REP,J. Travis Breeding,7603,2004,600,101,4898
+Caroline,County Commissioner,,REP,Michael A. Mann,6788,1855,498,83,4352
+Caroline,County Commissioner,,REP,Larry C. Porter,6975,1870,581,91,4433
+Caroline,County Commissioner,,,Other Write-Ins,154,48,22,2,82
+Caroline,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,8044,2155,897,117,4875
+Caroline,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,2054,500,120,42,1392
+Caroline,State's Attorney,,REP,Joel J. Todd,9361,2352,778,129,6102
+Caroline,State's Attorney,,,Other Write-Ins,221,61,29,1,130
+Caroline,Clerk Circuit Court,,REP,Peggy A. Gallagher,9376,2331,802,134,6109
+Caroline,Clerk Circuit Court,,,Other Write-Ins,324,113,37,3,171
+Caroline,Register of Wills,,REP,Linda Dunn,9538,2448,822,138,6130
+Caroline,Register of Wills,,,Other Write-Ins,183,49,21,1,112
+Caroline,Judge Orphans' Court,,REP,Ellery Adams,7200,1935,624,93,4548
+Caroline,Judge Orphans' Court,,REP,Jeff Porter,8164,2159,666,106,5233
+Caroline,Judge Orphans' Court,,REP,Hugh Smith,6587,1814,558,75,4140
+Caroline,Judge Orphans' Court,,,Other Write-Ins,242,81,30,2,129
+Caroline,Sheriff,,REP,Donnie Baker,9251,2375,815,126,5935
+Caroline,Sheriff,,,Other Write-Ins,244,61,21,1,161
+Caroline,Board of Education,003,NON,Jean Hayhurst,960,200,142,16,602
+Caroline,Board of Education,003,NON,Patrick Troy Plutschak,2239,403,191,29,1616
+Caroline,Board of Education,003,,Other Write-Ins,19,1,2,0,16
+Caroline,Ballot Question 1,,,Yes,6606,1700,878,122,3906
+Caroline,Ballot Question 1,,,No,4155,1111,291,49,2704
+Caroline,Ballot Question 2,,,Yes,5431,1447,780,108,3096
+Caroline,Ballot Question 2,,,No,5448,1381,395,73,3599
+Caroline,Ballot Question 3,,,Yes,3483,950,683,83,1767
+Caroline,Ballot Question 3,,,No,8086,2072,563,108,5343
+Carroll,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,26386,6761,7725,1038,10862
+Carroll,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,44749,10929,4448,768,28604
+Carroll,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1648,334,328,79,907
+Carroll,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1331,300,274,43,714
+Carroll,Governor / Lt. Governor,,,Other Write-Ins,241,43,58,6,134
+Carroll,Comptroller,,DEM,Brooke Elizabeth Lierman,29699,7467,8384,1132,12716
+Carroll,Comptroller,,REP,Sonya Dunn,43774,10747,4317,752,27958
+Carroll,Comptroller,,,Other Write-Ins,58,14,10,1,33
+Carroll,Attorney General,,DEM,Anthony G. Brown,29835,7510,8431,1170,12724
+Carroll,Attorney General,,REP,"James B. Rutledge, III",43846,10756,4336,737,28017
+Carroll,Attorney General,,,Other Write-Ins,61,12,10,3,36
+Carroll,U.S. Congress,02,DEM,"John ""Johnny O"" Olszewski, Jr.",27546,7062,7767,1025,11692
+Carroll,U.S. Congress,02,REP,Dave Wallace,37464,9557,3529,617,23761
+Carroll,U.S. Congress,02,,Other Write-Ins,74,14,17,3,40
+Carroll,U.S. Congress,03,DEM,Sarah Elfreth,3782,732,1088,119,1843
+Carroll,U.S. Congress,03,REP,Berney Flowers,5040,951,461,69,3559
+Carroll,U.S. Congress,03,REP,Robert L. Coffman,0,0,0,0,0
+Carroll,U.S. Congress,03,,Other Write-Ins,10,1,2,1,6
+Carroll,State Senator,05,DEM,Gary Foote,22172,5592,6185,831,9564
+Carroll,State Senator,05,REP,Justin Ready,31971,7926,3358,517,20170
+Carroll,State Senator,05,,Other Write-Ins,35,10,4,1,20
+Carroll,State Senator,42,DEM,Stephanie Popescu,6598,1587,1896,218,2897
+Carroll,State Senator,42,REP,Kevin Ford,12491,3069,1252,190,7980
+Carroll,State Senator,42,,Other Write-Ins,16,2,5,1,8
+Carroll,House of Delegates,05,DEM,Dayana Bergman,21111,5426,6016,780,8889
+Carroll,House of Delegates,05,DEM,Alison Rudolph,21847,5571,6152,801,9323
+Carroll,House of Delegates,05,DEM,Courtney Alexa Welch,20209,5242,5683,735,8549
+Carroll,House of Delegates,05,REP,April R. Rose,29868,7547,3148,468,18705
+Carroll,House of Delegates,05,REP,Chris Tomlinson,30037,7531,3093,472,18941
+Carroll,House of Delegates,05,REP,Steve Whisler,28836,7318,2976,418,18124
+Carroll,House of Delegates,05,,Other Write-Ins,149,30,20,5,94
+Carroll,House of Delegates,42C,DEM,Corynne Courpas,6709,1634,1910,217,2948
+Carroll,House of Delegates,42C,REP,Steve Patten,12479,3045,1265,191,7978
+Carroll,House of Delegates,42C,,Other Write-Ins,15,3,2,1,9
+Carroll,County Commissioner,001,DEM,Aaron M. Goldsmith,4626,1073,1390,161,2002
+Carroll,County Commissioner,001,REP,Joe Vigliotti,9775,2147,1001,137,6490
+Carroll,County Commissioner,001,,Other Write-Ins,21,3,4,0,14
+Carroll,County Commissioner,002,REP,Kenneth A. Kiler,11512,2402,1364,173,7573
+Carroll,County Commissioner,002,,Other Write-Ins,541,133,114,15,279
+Carroll,County Commissioner,003,DEM,Dennis E. Frazier,5774,1712,1535,221,2306
+Carroll,County Commissioner,003,REP,Tom Gordon,7240,2300,752,115,4073
+Carroll,County Commissioner,003,,Other Write-Ins,10,1,2,0,7
+Carroll,County Commissioner,004,REP,Michael R. Guerin,10860,2310,1272,190,7088
+Carroll,County Commissioner,004,,Other Write-Ins,462,118,99,14,231
+Carroll,County Commissioner,005,DEM,Megan Foelber,7182,2008,1871,261,3042
+Carroll,County Commissioner,005,REP,Susan W. Krebs,8362,2458,1020,144,4740
+Carroll,County Commissioner,005,,Other Write-Ins,14,4,0,0,10
+Carroll,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,47942,12361,8251,1141,26189
+Carroll,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,12446,3008,1356,273,7809
+Carroll,State's Attorney,,REP,George Psoras,52629,12866,6361,1032,32370
+Carroll,State's Attorney,,,Other Write-Ins,2962,844,589,87,1442
+Carroll,Clerk Circuit Court,,REP,Heather S. DeWees,53937,13282,6679,1035,32941
+Carroll,Clerk Circuit Court,,,Other Write-Ins,2054,542,397,83,1032
+Carroll,Register of Wills,,REP,Paul G. Zimmermann,55111,13656,6949,1057,33449
+Carroll,Register of Wills,,,Other Write-Ins,1597,446,322,65,764
+Carroll,Judge Orphans' Court,,REP,Margaret Peggy Bair,48128,12300,5890,878,29060
+Carroll,Judge Orphans' Court,,REP,LaRue G. Lennon,44868,11620,5492,777,26979
+Carroll,Judge Orphans' Court,,REP,Tina Mawhinney,45272,11727,5491,781,27273
+Carroll,Judge Orphans' Court,,,Other Write-Ins,2489,646,537,113,1193
+Carroll,Sheriff,,DEM,Gail F. Wickless,27074,6836,7359,996,11883
+Carroll,Sheriff,,REP,Jim DeWees,45078,11159,4929,786,28204
+Carroll,Sheriff,,,Other Write-Ins,187,34,37,4,112
+Carroll,Board of Education,,NON,Cleveland Christopher Friday,24074,6391,2613,454,14616
+Carroll,Board of Education,,NON,Marsha B. Herbert,28098,7513,3514,477,16594
+Carroll,Board of Education,,NON,Shannon Hinkhaus,27787,7575,3025,495,16692
+Carroll,Board of Education,,NON,Lisa Maisano,27033,6675,5821,840,13697
+Carroll,Board of Education,,NON,Julie V. Walsh,29251,7159,5712,815,15565
+Carroll,Board of Education,,NON,Sharon Wilhide,28743,7196,6067,815,14665
+Carroll,Board of Education,,,Other Write-Ins,633,156,109,17,351
+Carroll,Ballot Question 1,,,Yes,42070,10160,8938,1315,21657
+Carroll,Ballot Question 1,,,No,27068,7047,2710,452,16859
+Carroll,Ballot Question 2,,,Yes,34403,8697,7890,1090,16726
+Carroll,Ballot Question 2,,,No,34641,8499,3769,656,21717
+Carroll,Ballot Question 3,,,Yes,25981,6471,6820,995,11695
+Carroll,Ballot Question 3,,,No,46217,11508,5033,847,28829
+Cecil,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,12706,3362,3402,379,5563
+Cecil,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,21441,5834,2037,308,13262
+Cecil,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,643,122,104,29,388
+Cecil,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,780,149,148,25,458
+Cecil,Governor / Lt. Governor,,,Other Write-Ins,51,6,18,1,26
+Cecil,Comptroller,,DEM,Brooke Elizabeth Lierman,14140,3656,3624,435,6425
+Cecil,Comptroller,,REP,Sonya Dunn,20774,5658,1958,298,12860
+Cecil,Comptroller,,,Other Write-Ins,19,3,3,1,12
+Cecil,Attorney General,,DEM,Anthony G. Brown,14279,3672,3711,438,6458
+Cecil,Attorney General,,REP,"James B. Rutledge, III",21080,5742,1971,303,13064
+Cecil,Attorney General,,,Other Write-Ins,21,4,2,0,15
+Cecil,U.S. Congress,01,DEM,Dan Schwartz,15242,3911,3819,445,7067
+Cecil,U.S. Congress,01,REP,Andy Harris,20262,5541,1916,291,12514
+Cecil,U.S. Congress,01,UNA,Edward Shlikas,0,0,0,0,0
+Cecil,U.S. Congress,01,,Other Write-Ins,53,12,8,1,32
+Cecil,State Senator,35,DEM,Neil Jennings,6017,1514,1611,177,2715
+Cecil,State Senator,35,REP,Jason C. Gallion,12050,3408,1128,154,7360
+Cecil,State Senator,35,,Other Write-Ins,14,2,3,0,9
+Cecil,State Senator,36,DEM,Nivek Johnson,7624,2029,1871,231,3493
+Cecil,State Senator,36,REP,Steve Hershey,9351,2434,973,120,5824
+Cecil,State Senator,36,,Other Write-Ins,13,3,1,0,9
+Cecil,House of Delegates,35A,DEM,Gregory V. Anderson,391,96,134,8,153
+Cecil,House of Delegates,35A,DEM,"Michael A. Eckels, Jr.",369,91,135,5,138
+Cecil,House of Delegates,35A,REP,Mike Griffith,1386,413,102,9,862
+Cecil,House of Delegates,35A,REP,Teresa Reilly,1186,360,97,10,719
+Cecil,House of Delegates,35A,,Other Write-Ins,2,2,0,0,0
+Cecil,House of Delegates,35B,DEM,Blessing T. Oluwadare,5465,1406,1449,162,2448
+Cecil,House of Delegates,35B,REP,Derek J. Howell,10558,2949,1009,138,6462
+Cecil,House of Delegates,35B,,Other Write-Ins,20,4,5,0,11
+Cecil,House of Delegates,36,DEM,Nevin Crouse (Caroline County),6070,1628,1553,183,2706
+Cecil,House of Delegates,36,DEM,Michelle Ravert (Cecil County),8695,2231,2084,237,4143
+Cecil,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),6112,1626,1582,182,2722
+Cecil,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),7799,2112,782,99,4806
+Cecil,House of Delegates,36,REP,Jeff Ghrist (Caroline County),7580,2055,754,90,4681
+Cecil,House of Delegates,36,REP,Jay A. Jacobs (Kent County),8168,2166,834,105,5063
+Cecil,House of Delegates,36,,Other Write-Ins,32,8,2,0,22
+Cecil,County Council,002,DEM,Jasmin R. Howell,13606,3550,3415,423,6218
+Cecil,County Council,002,REP,Ray Conger,21141,5785,2053,287,13016
+Cecil,County Council,002,,Other Write-Ins,36,6,7,0,23
+Cecil,County Council,003,DEM,Krystal Gorman,13042,3378,3248,405,6011
+Cecil,County Council,003,REP,Al Miller,22033,5964,2353,315,13401
+Cecil,County Council,003,,Other Write-Ins,60,19,3,0,38
+Cecil,County Council,004,REP,"Wayne L. Tome, Sr.",25359,6772,2881,448,15258
+Cecil,County Council,004,,Other Write-Ins,1009,257,169,33,550
+Cecil,Judge Circuit Court,Cecil County Circuit Court 02,JUD,Robert E. Sentman,23940,6496,3375,451,13618
+Cecil,Judge Circuit Court,Cecil County Circuit Court 02,,Other Write-Ins,464,105,59,9,291
+Cecil,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,22068,6154,3495,423,11996
+Cecil,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,5720,1389,593,155,3583
+Cecil,State's Attorney,,REP,James A. Dellmyer,25290,6845,2853,440,15152
+Cecil,State's Attorney,,,Other Write-Ins,806,204,150,28,424
+Cecil,Clerk Circuit Court,,DEM,Jamie Marshall,13057,3380,3285,398,5994
+Cecil,Clerk Circuit Court,,REP,Charlene M. Notarcola,21505,5929,2195,304,13077
+Cecil,Clerk Circuit Court,,,Other Write-Ins,15,3,2,0,10
+Cecil,Register of Wills,,REP,Amanda J. Pierce,25757,6961,3001,442,15353
+Cecil,Register of Wills,,,Other Write-Ins,633,161,115,26,331
+Cecil,Judge Orphans' Court,,DEM,Teresa M. DiFabbio-Crawley,12973,3426,3297,374,5876
+Cecil,Judge Orphans' Court,,DEM,"David M. Schaeffer, Sr.",12081,3217,3125,332,5407
+Cecil,Judge Orphans' Court,,REP,Donna Caudell,17363,4946,1816,247,10354
+Cecil,Judge Orphans' Court,,REP,Carolyn L. Crouch,18779,5404,2053,251,11071
+Cecil,Judge Orphans' Court,,REP,Jackie Gregory,17226,4911,1751,249,10315
+Cecil,Judge Orphans' Court,,,Other Write-Ins,312,99,39,10,164
+Cecil,Sheriff,,REP,"""Todd"" Creek",25785,6983,3036,439,15327
+Cecil,Sheriff,,,Other Write-Ins,1165,284,207,34,640
+Cecil,Board of Education,003,NON,Joe Ferdinando,13085,3295,2137,272,7381
+Cecil,Board of Education,003,NON,"Dominick F. Mannella, Jr.",13055,3750,1486,244,7575
+Cecil,Board of Education,003,,Other Write-Ins,223,50,35,6,132
+Cecil,Board of Education,004,NON,Brian Hampton,10939,2637,2097,223,5982
+Cecil,Board of Education,004,NON,Sheila A. Tome,17015,4961,1982,308,9764
+Cecil,Board of Education,004,,Other Write-Ins,153,30,32,5,86
+Cecil,Board of Education,005,NON,Grant Handley,22388,6113,2918,429,12928
+Cecil,Board of Education,005,,Other Write-Ins,403,87,69,11,236
+Cecil,Ballot Question 1,,,Yes,22009,5548,3995,526,11940
+Cecil,Ballot Question 1,,,No,10961,3259,1187,162,6353
+Cecil,Ballot Question 2,,,Yes,17163,4463,3410,417,8873
+Cecil,Ballot Question 2,,,No,15694,4304,1757,268,9365
+Cecil,Ballot Question 3,,,Yes,13251,3386,3114,372,6379
+Cecil,Ballot Question 3,,,No,20923,5785,2055,324,12759
+Cecil,Ballot Question A,,,Yes,22393,5837,4029,478,12049
+Cecil,Ballot Question A,,,No,9737,2767,987,165,5818
+Charles,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,50882,16998,9455,1984,22445
+Charles,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,16324,4294,1741,323,9966
+Charles,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1319,310,235,52,722
+Charles,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1559,457,194,70,838
+Charles,Governor / Lt. Governor,,,Other Write-Ins,131,44,14,9,64
+Charles,Comptroller,,DEM,Brooke Elizabeth Lierman,53654,17765,9820,2095,23974
+Charles,Comptroller,,REP,Sonya Dunn,15960,4202,1747,316,9695
+Charles,Comptroller,,,Other Write-Ins,55,17,9,3,26
+Charles,Attorney General,,DEM,Anthony G. Brown,54322,17877,9963,2137,24345
+Charles,Attorney General,,REP,"James B. Rutledge, III",15911,4216,1742,310,9643
+Charles,Attorney General,,,Other Write-Ins,53,18,5,3,27
+Charles,U.S. Congress,05,DEM,Adrian Boafo,52843,17458,9645,2027,23713
+Charles,U.S. Congress,05,REP,Chris Chaffee,16454,4370,1816,323,9945
+Charles,U.S. Congress,05,OTH,Mildred Marie Hall,30,0,0,0,30
+Charles,U.S. Congress,05,,Other Write-Ins,364,112,97,7,148
+Charles,State Senator,27,DEM,Kevin M. Harris,8995,2952,1655,264,4124
+Charles,State Senator,27,REP,Al Larsen,2198,595,250,21,1332
+Charles,State Senator,27,,Other Write-Ins,15,6,3,1,5
+Charles,State Senator,28,DEM,C. T. Wilson,48477,15720,8488,1673,22596
+Charles,State Senator,28,,Other Write-Ins,1487,425,103,29,930
+Charles,House of Delegates,27A,DEM,"Darrell C. Odom, Sr.",8916,2943,1656,258,4059
+Charles,House of Delegates,27A,REP,Jim Crawford,2266,602,261,24,1379
+Charles,House of Delegates,27A,,Other Write-Ins,20,10,3,0,7
+Charles,House of Delegates,28,DEM,Abena Affum-McAllister,39436,13529,7417,1370,17120
+Charles,House of Delegates,28,DEM,Debra Davis,40475,13649,7576,1392,17858
+Charles,House of Delegates,28,DEM,Edith J. Patterson,38127,12997,7287,1284,16559
+Charles,House of Delegates,28,REP,James Emerson Ashburn,13050,3565,1460,235,7790
+Charles,House of Delegates,28,REP,"Winfield W. Clark, Jr.",12338,3420,1495,216,7207
+Charles,House of Delegates,28,,Other Write-Ins,578,191,60,12,315
+Charles,Pres County Commission,,DEM,Amanda Stewart,53994,17810,9808,1982,24394
+Charles,Pres County Commission,,REP,Joe Crawford,14966,3982,1656,285,9043
+Charles,Pres County Commission,,,Other Write-Ins,183,73,28,4,78
+Charles,County Commissioner,001,DEM,"Gilbert ""BJ"" Bowling",12056,3571,2671,274,5540
+Charles,County Commissioner,001,REP,"Walton ""Walt"" Merchant",6339,1557,611,91,4080
+Charles,County Commissioner,001,,Other Write-Ins,45,18,8,0,19
+Charles,County Commissioner,002,DEM,Brandon A. Paulin,14294,4813,2627,431,6423
+Charles,County Commissioner,002,REP,Eric Reed,3635,1022,426,67,2120
+Charles,County Commissioner,002,DEM,Claytron A. Hall,7,2,0,0,5
+Charles,County Commissioner,002,,Other Write-Ins,43,12,16,1,14
+Charles,County Commissioner,003,DEM,McKayla Wilkes,14658,5217,2587,452,6402
+Charles,County Commissioner,003,REP,Julian D. Clark,2068,625,300,20,1123
+Charles,County Commissioner,003,,Other Write-Ins,26,10,4,0,12
+Charles,County Commissioner,004,DEM,"Ralph E. Patterson, II",12216,3928,1860,432,5996
+Charles,County Commissioner,004,GRN,Artiium Arbyummi,569,139,119,15,296
+Charles,County Commissioner,004,UNA,Eric Vrem,2956,946,316,71,1623
+Charles,County Commissioner,004,,Other Write-Ins,57,23,9,2,23
+Charles,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,52536,17167,9236,1813,24320
+Charles,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,10673,3127,990,399,6157
+Charles,State's Attorney,,DEM,"Anthony ""Tony"" Covington",59561,19243,10297,2104,27917
+Charles,State's Attorney,,,Other Write-Ins,1271,303,83,15,870
+Charles,Clerk Circuit Court,,DEM,Lisa E. Yates,60070,19375,10405,2107,28183
+Charles,Clerk Circuit Court,,,Other Write-Ins,1004,241,59,10,694
+Charles,Register of Wills,,DEM,Loraine Davies Hennessy,55714,18437,10140,2007,25130
+Charles,Register of Wills,,REP,Latisha Shorter,13475,3497,1348,269,8361
+Charles,Register of Wills,,,Other Write-Ins,73,23,11,2,37
+Charles,Judge Orphans' Court,,DEM,Darlene M. Breck,48813,16553,9141,1678,21441
+Charles,Judge Orphans' Court,,DEM,Tisha R. Tyler,48088,16254,8876,1710,21248
+Charles,Judge Orphans' Court,,DEM,Russell Yates,46486,15877,8814,1571,20224
+Charles,Judge Orphans' Court,,REP,Angela Parker,16947,4604,1909,314,10120
+Charles,Judge Orphans' Court,,,Other Write-Ins,584,155,53,9,367
+Charles,Sheriff,,DEM,Troy Berry,61445,19817,10455,2113,29060
+Charles,Sheriff,,,Other Write-Ins,916,210,72,9,625
+Charles,Board of Education,001,NON,Shawna Marks,6506,1930,1316,155,3105
+Charles,Board of Education,001,NON,Bernadette Smith,6941,2113,1132,143,3553
+Charles,Board of Education,001,NON,Samichie K. Thomas,4004,1244,975,85,1700
+Charles,Board of Education,001,NON,Henry Thompson,5842,1538,825,96,3383
+Charles,Board of Education,001,,Other Write-Ins,277,104,9,5,159
+Charles,Board of Education,002,NON,Jason Henry,6050,1935,1191,134,2790
+Charles,Board of Education,002,NON,Eileen G. Parks,6893,2471,1241,184,2997
+Charles,Board of Education,002,NON,"Joseph W. Sampson, Jr.",4308,1347,584,101,2276
+Charles,Board of Education,002,NON,Jamila Smith,8592,3056,1406,252,3878
+Charles,Board of Education,002,,Other Write-Ins,255,99,26,8,122
+Charles,Board of Education,003,NON,Christopher O. J. Alberts,5839,1857,1208,146,2628
+Charles,Board of Education,003,NON,Dottery A. Butler-Washington,8573,3404,1367,215,3587
+Charles,Board of Education,003,NON,Nicole M. Kreamer,6562,2497,1096,175,2794
+Charles,Board of Education,003,NON,Aqsa Siddique,4707,1575,517,154,2461
+Charles,Board of Education,003,,Other Write-Ins,150,58,20,1,71
+Charles,Board of Education,004,NON,Denise M. Joseph,11991,3942,1764,395,5890
+Charles,Board of Education,004,NON,"Michael ""Mike"" Lukas",9582,3223,1464,274,4621
+Charles,Board of Education,004,,Other Write-Ins,324,155,25,15,129
+Charles,Ballot Question 1,,,Yes,53201,17020,9248,2015,24918
+Charles,Ballot Question 1,,,No,13926,4290,1720,289,7627
+Charles,Ballot Question 2,,,Yes,47633,15578,8524,1757,21774
+Charles,Ballot Question 2,,,No,20458,6031,2520,572,11335
+Charles,Ballot Question 3,,,Yes,48036,15793,8401,1852,21990
+Charles,Ballot Question 3,,,No,20988,6050,2703,529,11706
+Dorchester,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,5139,1485,1157,206,2291
+Dorchester,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,7369,1677,617,115,4960
+Dorchester,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,183,36,32,10,105
+Dorchester,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,353,93,34,7,219
+Dorchester,Governor / Lt. Governor,,,Other Write-Ins,15,3,6,2,4
+Dorchester,Comptroller,,DEM,Brooke Elizabeth Lierman,5791,1633,1269,218,2671
+Dorchester,Comptroller,,REP,Sonya Dunn,7015,1610,557,119,4729
+Dorchester,Comptroller,,,Other Write-Ins,11,0,2,1,8
+Dorchester,Attorney General,,DEM,Anthony G. Brown,5804,1631,1281,227,2665
+Dorchester,Attorney General,,REP,"James B. Rutledge, III",7108,1638,572,114,4784
+Dorchester,Attorney General,,,Other Write-Ins,10,2,1,0,7
+Dorchester,U.S. Congress,01,DEM,Dan Schwartz,6123,1705,1316,226,2876
+Dorchester,U.S. Congress,01,REP,Andy Harris,6949,1600,560,115,4674
+Dorchester,U.S. Congress,01,UNA,Edward Shlikas,1,0,0,0,1
+Dorchester,U.S. Congress,01,,Other Write-Ins,22,1,2,0,19
+Dorchester,State Senator,37,DEM,Katie G. Clendaniel,5657,1593,1256,212,2596
+Dorchester,State Senator,37,REP,Johnny Mautz,7444,1716,614,126,4988
+Dorchester,State Senator,37,,Other Write-Ins,3,2,0,0,1
+Dorchester,House of Delegates,37A,DEM,Sheree Sample-Hughes,3774,970,618,119,2067
+Dorchester,House of Delegates,37A,,Other Write-Ins,126,18,11,3,94
+Dorchester,House of Delegates,37B,DEM,Edmund J. Barrett,2100,658,567,75,800
+Dorchester,House of Delegates,37B,DEM,Michele W. Johnson,2328,752,595,67,914
+Dorchester,House of Delegates,37B,REP,Chris Adams,4814,1149,437,61,3167
+Dorchester,House of Delegates,37B,REP,Tom Hutchinson,5388,1288,503,75,3522
+Dorchester,House of Delegates,37B,,Other Write-Ins,6,2,0,0,4
+Dorchester,County Council,001,DEM,"David Wayne Beverley, II",1154,336,253,48,517
+Dorchester,County Council,001,REP,"Robert Edwin Kramer, Jr.",1900,417,129,44,1310
+Dorchester,County Council,001,,Other Write-Ins,7,2,2,0,3
+Dorchester,County Council,002,DEM,Yvonne D. Penn,1383,437,240,29,677
+Dorchester,County Council,002,,Other Write-Ins,21,6,5,1,9
+Dorchester,County Council,003,DEM,Ricky C. Travers,1983,661,455,47,820
+Dorchester,County Council,003,REP,"Grady Wilson, Jr.",881,325,109,8,439
+Dorchester,County Council,003,,Other Write-Ins,2,2,0,0,0
+Dorchester,County Council,004,REP,Lenny Pfeffer,2015,364,174,33,1444
+Dorchester,County Council,004,,Other Write-Ins,83,12,9,2,60
+Dorchester,County Council,005,DEM,"Semuel Thompson, Jr.",750,144,170,42,394
+Dorchester,County Council,005,REP,Mike Detmer,2004,397,137,30,1440
+Dorchester,County Council,005,,Other Write-Ins,8,1,0,0,7
+Dorchester,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,9221,2375,1374,228,5244
+Dorchester,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,2034,508,148,51,1327
+Dorchester,State's Attorney,,REP,Kenneth E. Thalheimer,9427,2279,977,190,5981
+Dorchester,State's Attorney,,,Other Write-Ins,452,137,56,12,247
+Dorchester,Clerk Circuit Court,,REP,Amy J. Craig,10162,2514,1143,208,6297
+Dorchester,Clerk Circuit Court,,,Other Write-Ins,303,87,46,12,158
+Dorchester,Register of Wills,,DEM,Terry Dayton Wheatley,7158,2022,1404,235,3497
+Dorchester,Register of Wills,,REP,"Walter ""Dan"" Kurth",5659,1242,416,87,3914
+Dorchester,Register of Wills,,,Other Write-Ins,8,2,0,1,5
+Dorchester,Judge Orphans' Court,001,DEM,Jerome Junior Harris,3757,963,605,117,2072
+Dorchester,Judge Orphans' Court,001,,Other Write-Ins,112,16,11,1,84
+Dorchester,Judge Orphans' Court,002,DEM,Benjamin James Cullen,2135,692,580,67,796
+Dorchester,Judge Orphans' Court,002,DEM,Amy J. Sareen,2279,702,583,72,922
+Dorchester,Judge Orphans' Court,002,REP,Bernie Dryden,4190,1014,361,56,2759
+Dorchester,Judge Orphans' Court,002,REP,Don Murphy,5379,1287,463,72,3557
+Dorchester,Judge Orphans' Court,002,,Other Write-Ins,9,1,2,0,6
+Dorchester,Sheriff,,DEM,Christine LaMonica,5127,1458,1075,186,2408
+Dorchester,Sheriff,,REP,Mark K. Lewis,7762,1807,740,137,5078
+Dorchester,Sheriff,,,Other Write-Ins,26,3,0,1,22
+Dorchester,Board of Education,002,NON,Talibah Chikwendu,1105,363,181,24,537
+Dorchester,Board of Education,002,,Other Write-Ins,38,14,6,0,18
+Dorchester,Board of Education,004,NON,Sheri R. Hubbard,2136,390,231,37,1478
+Dorchester,Board of Education,004,,Other Write-Ins,26,1,2,0,23
+Dorchester,Ballot Question 1,,,Yes,8096,2073,1314,232,4477
+Dorchester,Ballot Question 1,,,No,3988,1011,376,73,2528
+Dorchester,Ballot Question 2,,,Yes,6831,1776,1182,209,3664
+Dorchester,Ballot Question 2,,,No,5088,1282,470,88,3248
+Dorchester,Ballot Question 3,,,Yes,5113,1398,1054,198,2463
+Dorchester,Ballot Question 3,,,No,7411,1788,625,102,4896
+Dorchester,Ballot Question A,,,Yes,8750,2234,1406,245,4865
+Dorchester,Ballot Question A,,,No,3318,841,300,61,2116
+Dorchester,Ballot Question B,,,Yes,8470,2217,1393,231,4629
+Dorchester,Ballot Question B,,,No,3514,840,309,76,2289
+Dorchester,Ballot Question C,,,Yes,8674,2249,1406,226,4793
+Dorchester,Ballot Question C,,,No,3290,814,291,79,2106
+Dorchester,Ballot Question D,,,Yes,10109,2636,1616,271,5586
+Dorchester,Ballot Question D,,,No,2067,485,127,38,1417
+Frederick,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,67111,17118,18784,2155,29054
+Frederick,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,44816,10446,4738,639,28993
+Frederick,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,2513,458,571,93,1391
+Frederick,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1867,326,362,78,1101
+Frederick,Governor / Lt. Governor,,,Other Write-Ins,221,53,51,4,113
+Frederick,Comptroller,,DEM,Brooke Elizabeth Lierman,69622,17605,19143,2247,30627
+Frederick,Comptroller,,REP,Sonya Dunn,44707,10427,4934,635,28711
+Frederick,Comptroller,,,Other Write-Ins,70,8,15,2,45
+Frederick,Attorney General,,DEM,Anthony G. Brown,70927,17833,19541,2312,31241
+Frederick,Attorney General,,REP,"James B. Rutledge, III",44883,10490,4874,631,28888
+Frederick,Attorney General,,,Other Write-Ins,78,9,16,2,51
+Frederick,U.S. Congress,06,DEM,April McClain Delaney,69818,17625,19354,2163,30676
+Frederick,U.S. Congress,06,REP,Robin Ficker,42536,10036,4367,593,27540
+Frederick,U.S. Congress,06,GRN,Moshe Y. Landman,3414,620,690,115,1989
+Frederick,U.S. Congress,06,,Other Write-Ins,251,45,77,3,126
+Frederick,State Senator,02,DEM,Eric Martin Van Buren,1962,623,487,50,802
+Frederick,State Senator,02,REP,Paul D. Corderman,3257,907,238,31,2081
+Frederick,State Senator,02,,Other Write-Ins,4,0,0,0,4
+Frederick,State Senator,03,DEM,Karen Lewis Young,36337,8895,9864,1227,16351
+Frederick,State Senator,03,REP,Shelley Aloi,12583,2897,1859,205,7622
+Frederick,State Senator,03,,Other Write-Ins,59,6,20,0,33
+Frederick,State Senator,04,DEM,Lara Westdorp,30870,8000,8674,763,13433
+Frederick,State Senator,04,REP,"William ""Bill"" Folden",28565,6704,2868,315,18678
+Frederick,State Senator,04,,Other Write-Ins,46,9,5,2,30
+Frederick,State Senator,05,DEM,Gary Foote,754,142,167,14,431
+Frederick,State Senator,05,REP,Justin Ready,790,110,66,7,607
+Frederick,State Senator,05,,Other Write-Ins,4,0,0,0,4
+Frederick,House of Delegates,02A,DEM,John D. Leonard,1786,578,467,45,696
+Frederick,House of Delegates,02A,DEM,Brandon Thompson,1708,552,447,40,669
+Frederick,House of Delegates,02A,REP,William Valentine,3234,915,263,30,2026
+Frederick,House of Delegates,02A,REP,William J. Wivell,3136,905,240,30,1961
+Frederick,House of Delegates,02A,,Other Write-Ins,2,0,1,0,1
+Frederick,House of Delegates,03,DEM,Kris Fair,34988,8636,9647,1112,15593
+Frederick,House of Delegates,03,DEM,Ken Kerr,34433,8528,9584,1047,15274
+Frederick,House of Delegates,03,DEM,Karen Simpson,34036,8441,9522,1039,15034
+Frederick,House of Delegates,03,REP,Angela McIntosh,13091,2979,1942,219,7951
+Frederick,House of Delegates,03,,Other Write-Ins,579,153,85,4,337
+Frederick,House of Delegates,04,DEM,Jerry Donald,29901,7864,8518,709,12810
+Frederick,House of Delegates,04,DEM,Andrew Duck,29106,7670,8328,695,12413
+Frederick,House of Delegates,04,DEM,Alleria Stanley,27888,7413,8022,671,11782
+Frederick,House of Delegates,04,REP,Jason E. Keckler,26530,6372,2631,271,17256
+Frederick,House of Delegates,04,REP,April Fleming Miller,27084,6501,2843,284,17456
+Frederick,House of Delegates,04,REP,Jesse T. Pippy,28015,6648,3020,306,18041
+Frederick,House of Delegates,04,,Other Write-Ins,87,17,18,3,49
+Frederick,House of Delegates,05,DEM,Dayana Bergman,720,140,164,13,403
+Frederick,House of Delegates,05,DEM,Alison Rudolph,725,138,164,13,410
+Frederick,House of Delegates,05,DEM,Courtney Alexa Welch,672,133,150,13,376
+Frederick,House of Delegates,05,REP,April R. Rose,739,106,62,8,563
+Frederick,House of Delegates,05,REP,Chris Tomlinson,750,106,64,7,573
+Frederick,House of Delegates,05,REP,Steve Whisler,716,105,60,7,544
+Frederick,House of Delegates,05,,Other Write-Ins,9,0,0,0,9
+Frederick,County Executive,,DEM,Jessica Fitzwater,68331,17252,18788,2138,30153
+Frederick,County Executive,,REP,William J. Holtzinger,46525,10842,5356,646,29681
+Frederick,County Executive,,,Other Write-Ins,250,62,53,2,133
+Frederick,County Council At Large,,DEM,Tiffany Grant,67125,17135,18693,2053,29244
+Frederick,County Council At Large,,DEM,Renee Knapp,63730,16257,17918,1850,27705
+Frederick,County Council At Large,,REP,Jack Felton,42625,10096,4694,581,27254
+Frederick,County Council At Large,,REP,Diane Fouche,42795,10403,5123,567,26702
+Frederick,County Council At Large,,,Other Write-Ins,225,37,70,4,114
+Frederick,County Council,001,DEM,Louisa Conklin,15617,4169,4121,416,6911
+Frederick,County Council,001,REP,Frank J. Hollewa,10415,2651,1139,107,6518
+Frederick,County Council,001,,Other Write-Ins,29,4,4,1,20
+Frederick,County Council,002,DEM,Jamie Shopland,13172,3668,3678,331,5495
+Frederick,County Council,002,REP,Dan Iampieri,10569,2525,1246,146,6652
+Frederick,County Council,002,,Other Write-Ins,25,5,1,0,19
+Frederick,County Council,003,DEM,Christian Benford,14669,3417,4156,453,6643
+Frederick,County Council,003,REP,Tammie Baugher,4858,1107,774,70,2907
+Frederick,County Council,003,,Other Write-Ins,24,3,5,0,16
+Frederick,County Council,004,DEM,Kavonte Duckett,16657,4007,4697,533,7420
+Frederick,County Council,004,REP,Chaz Packan,6383,1404,903,101,3975
+Frederick,County Council,004,,Other Write-Ins,26,1,13,1,11
+Frederick,County Council,005,DEM,Johnny Mercer,8992,2269,2352,196,4175
+Frederick,County Council,005,REP,Mason Carter,12804,2913,935,122,8834
+Frederick,County Council,005,,Other Write-Ins,19,4,6,0,9
+Frederick,Judge Circuit Court,Frederick County Circuit Court 06,JUD,Julia Ann Minner,84121,21130,17815,1930,43246
+Frederick,Judge Circuit Court,Frederick County Circuit Court 06,,Other Write-Ins,1241,268,155,29,789
+Frederick,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,77383,19493,17191,1710,38989
+Frederick,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,14219,3399,1721,368,8731
+Frederick,State's Attorney,,REP,Charlie Smith,70820,17082,11041,1331,41366
+Frederick,State's Attorney,,,Other Write-Ins,4927,1378,1006,135,2408
+Frederick,Clerk Circuit Court,,DEM,Megan LeRoux,65477,16646,17617,2082,29132
+Frederick,Clerk Circuit Court,,REP,Sandra K. Dalton,48318,11445,6199,651,30023
+Frederick,Clerk Circuit Court,,,Other Write-Ins,47,3,10,3,31
+Frederick,Register of Wills,,DEM,Chris Manners,64102,16363,17372,2043,28324
+Frederick,Register of Wills,,REP,Mary C. Rolle,48312,11489,6153,646,30024
+Frederick,Register of Wills,,,Other Write-Ins,47,3,9,1,34
+Frederick,Judge Orphans' Court,,DEM,Shuan Butcher,62940,16265,17516,1870,27289
+Frederick,Judge Orphans' Court,,DEM,Lois Jarman,62354,16157,17489,1835,26873
+Frederick,Judge Orphans' Court,,DEM,Susan Reeder Jessee,64287,16570,17882,1890,27945
+Frederick,Judge Orphans' Court,,REP,Rebecca Chmelik,40394,9803,4425,524,25642
+Frederick,Judge Orphans' Court,,REP,Karen Dacey,41304,10063,4694,533,26014
+Frederick,Judge Orphans' Court,,REP,Susan W. Wilson,42002,10153,4947,534,26368
+Frederick,Judge Orphans' Court,,,Other Write-Ins,142,26,26,1,89
+Frederick,Sheriff,,DEM,Karl Bickel,67164,16981,18352,2090,29741
+Frederick,Sheriff,,REP,Chuck Jenkins,45939,10805,5458,631,29045
+Frederick,Sheriff,,,Other Write-Ins,139,31,19,2,87
+Frederick,Board of Education,,NON,Casey Day,55892,14035,15065,1405,25387
+Frederick,Board of Education,,NON,Heather Fletcher,44252,11418,6000,865,25969
+Frederick,Board of Education,,NON,Rae Gallagher,52992,13483,14983,1279,23247
+Frederick,Board of Education,,NON,Shelley L. Potter,40683,10571,5514,766,23832
+Frederick,Board of Education,,NON,Dean Rose,51128,12996,14306,1181,22645
+Frederick,Board of Education,,NON,Geoffrey Seidel,32004,8539,3912,449,19104
+Frederick,Board of Education,,NON,Tyler Walker,34499,9018,4200,534,20747
+Frederick,Board of Education,,NON,"Chad King Wilson, Sr.",46560,11961,13701,1076,19822
+Frederick,Board of Education,,,Other Write-Ins,952,186,166,20,580
+Frederick,Ballot Question 1,,,Yes,79955,19299,18615,2333,39708
+Frederick,Ballot Question 1,,,No,29866,7785,4162,413,17506
+Frederick,Ballot Question 2,,,Yes,67572,16621,16880,1863,32208
+Frederick,Ballot Question 2,,,No,40408,10132,5583,802,23891
+Frederick,Ballot Question 3,,,Yes,61253,15386,15482,1876,28509
+Frederick,Ballot Question 3,,,No,48458,11796,6493,800,29369
+Frederick,Ballot Question A,,,Yes,91211,22700,18866,2207,47438
+Frederick,Ballot Question A,,,No,18884,4594,3752,394,10144
+Garrett,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,2539,738,773,91,937
+Garrett,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,8044,1917,630,129,5368
+Garrett,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,119,23,16,6,74
+Garrett,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,218,53,34,1,130
+Garrett,Governor / Lt. Governor,,,Other Write-Ins,12,1,4,0,7
+Garrett,Comptroller,,DEM,Brooke Elizabeth Lierman,2786,795,807,95,1089
+Garrett,Comptroller,,REP,Sonya Dunn,7948,1890,619,128,5311
+Garrett,Comptroller,,,Other Write-Ins,6,1,1,0,4
+Garrett,Attorney General,,DEM,Anthony G. Brown,2828,793,835,101,1099
+Garrett,Attorney General,,REP,"James B. Rutledge, III",8037,1932,618,129,5358
+Garrett,Attorney General,,,Other Write-Ins,10,2,2,0,6
+Garrett,U.S. Congress,06,DEM,April McClain Delaney,2835,815,828,93,1099
+Garrett,U.S. Congress,06,REP,Robin Ficker,7882,1883,603,124,5272
+Garrett,U.S. Congress,06,GRN,Moshe Y. Landman,172,38,29,10,95
+Garrett,U.S. Congress,06,,Other Write-Ins,23,4,3,0,16
+Garrett,State Senator,01,DEM,Ashley Emerick,2651,759,768,94,1030
+Garrett,State Senator,01,REP,Mike McKay,8253,1992,683,134,5444
+Garrett,State Senator,01,,Other Write-Ins,7,0,1,0,6
+Garrett,House of Delegates,01A,DEM,Jason M. Jobe,2363,660,704,86,913
+Garrett,House of Delegates,01A,REP,Dan Duggan,8482,2066,740,140,5536
+Garrett,House of Delegates,01A,,Other Write-Ins,22,8,4,1,9
+Garrett,County Commissioner,001,DEM,Jeff Hovis,2599,745,720,90,1044
+Garrett,County Commissioner,001,REP,S. Larry Tichnell,8146,1946,717,138,5345
+Garrett,County Commissioner,001,,Other Write-Ins,42,11,7,0,24
+Garrett,County Commissioner,002,REP,Paul C. Edwards,9005,2233,942,165,5665
+Garrett,County Commissioner,002,,Other Write-Ins,216,52,38,9,117
+Garrett,County Commissioner,003,DEM,Jesse deVore,2489,718,712,84,975
+Garrett,County Commissioner,003,REP,Ryan S. Savage,8174,1957,710,143,5364
+Garrett,County Commissioner,003,,Other Write-Ins,41,11,3,1,26
+Garrett,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,7453,1924,973,141,4415
+Garrett,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,1617,421,111,41,1044
+Garrett,State's Attorney,,REP,Christian Mash,9391,2319,972,164,5936
+Garrett,State's Attorney,,,Other Write-Ins,108,30,21,5,52
+Garrett,Clerk Circuit Court,,REP,Bill Bittinger,9419,2324,977,170,5948
+Garrett,Clerk Circuit Court,,,Other Write-Ins,91,26,16,5,44
+Garrett,Register of Wills,,REP,Rita L. Watson,9608,2363,1062,177,6006
+Garrett,Register of Wills,,,Other Write-Ins,77,29,14,4,30
+Garrett,Judge Orphans' Court,,REP,Michael Beard,7088,1841,729,125,4393
+Garrett,Judge Orphans' Court,,REP,Jeffrey D. Murphy,7056,1841,713,110,4392
+Garrett,Judge Orphans' Court,,REP,John Ross Sines,6928,1776,683,110,4359
+Garrett,Judge Orphans' Court,,,Other Write-Ins,150,50,29,6,65
+Garrett,Sheriff,,REP,Bryson Meyers,9536,2359,1020,171,5986
+Garrett,Sheriff,,,Other Write-Ins,89,23,13,3,50
+Garrett,Board of Education,001,NON,Sadie M. Liller,8046,2037,958,161,4890
+Garrett,Board of Education,001,,Other Write-Ins,111,24,13,2,72
+Garrett,Board of Education,002,NON,Rodney B. Glotfelty,8531,2174,1024,167,5166
+Garrett,Board of Education,002,,Other Write-Ins,88,20,8,1,59
+Garrett,Board of Education,003,,Other Write-Ins,536,128,51,12,345
+Garrett,Ballot Question 1,,,Yes,5605,1424,950,145,3086
+Garrett,Ballot Question 1,,,No,4474,1139,358,57,2920
+Garrett,Ballot Question 2,,,Yes,4728,1253,892,130,2453
+Garrett,Ballot Question 2,,,No,5385,1300,427,79,3579
+Garrett,Ballot Question 3,,,Yes,3192,839,741,111,1501
+Garrett,Ballot Question 3,,,No,7271,1822,583,101,4765
+Harford,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,46994,14898,9761,2280,20055
+Harford,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,59315,17079,5206,1104,35926
+Harford,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,2372,487,406,132,1347
+Harford,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,2241,455,348,125,1313
+Harford,Governor / Lt. Governor,,,Other Write-Ins,290,71,55,13,151
+Harford,Comptroller,,DEM,Brooke Elizabeth Lierman,52633,16231,10704,2508,23190
+Harford,Comptroller,,REP,Sonya Dunn,56911,16381,4914,1080,34536
+Harford,Comptroller,,,Other Write-Ins,105,18,11,4,72
+Harford,Attorney General,,DEM,Anthony G. Brown,52581,16139,10765,2544,23133
+Harford,Attorney General,,REP,"James B. Rutledge, III",58484,16897,5138,1095,35354
+Harford,Attorney General,,,Other Write-Ins,111,17,16,3,75
+Harford,U.S. Congress,01,DEM,Dan Schwartz,55672,16908,11164,2669,24931
+Harford,U.S. Congress,01,REP,Andy Harris,55664,16168,4823,983,33690
+Harford,U.S. Congress,01,UNA,Edward Shlikas,19,3,4,0,12
+Harford,U.S. Congress,01,,Other Write-Ins,189,40,18,6,125
+Harford,State Senator,07,DEM,Bill Geibler,7603,2220,1800,380,3203
+Harford,State Senator,07,REP,J. B. Jennings,12682,4002,1151,233,7296
+Harford,State Senator,07,,Other Write-Ins,23,3,2,1,17
+Harford,State Senator,34,DEM,Mary-Dulany James,31161,9878,5597,1433,14253
+Harford,State Senator,34,REP,Raj Goel,20397,6069,1908,456,11964
+Harford,State Senator,34,,Other Write-Ins,105,21,9,5,70
+Harford,State Senator,35,DEM,Neil Jennings,13029,3781,3091,577,5580
+Harford,State Senator,35,REP,Jason C. Gallion,25362,6957,2133,377,15895
+Harford,State Senator,35,,Other Write-Ins,34,8,2,1,23
+Harford,House of Delegates,07B,DEM,Candace Hart,7893,2287,1874,402,3330
+Harford,House of Delegates,07B,REP,Lauren Arikan,12304,3911,1071,206,7116
+Harford,House of Delegates,07B,,Other Write-Ins,18,3,3,1,11
+Harford,House of Delegates,34A,DEM,"Andre V. Johnson, Jr.",19789,6512,3108,870,9299
+Harford,House of Delegates,34A,DEM,Steve Johnson,15457,5359,2705,621,6772
+Harford,House of Delegates,34A,REP,Elliott Joseph Herneker,11146,3203,1066,232,6645
+Harford,House of Delegates,34A,,Other Write-Ins,258,68,21,7,162
+Harford,House of Delegates,34B,DEM,Anthony Lyon,9603,2958,2141,464,4040
+Harford,House of Delegates,34B,REP,Jake Taylor,9828,2969,1037,203,5619
+Harford,House of Delegates,34B,,Other Write-Ins,28,8,3,0,17
+Harford,House of Delegates,35A,DEM,Gregory V. Anderson,12096,3558,2966,542,5030
+Harford,House of Delegates,35A,DEM,"Michael A. Eckels, Jr.",11210,3273,2782,503,4652
+Harford,House of Delegates,35A,REP,Mike Griffith,23033,6395,1900,339,14399
+Harford,House of Delegates,35A,REP,Teresa Reilly,21012,6022,1886,288,12816
+Harford,House of Delegates,35A,,Other Write-Ins,64,12,6,2,44
+Harford,County Executive,,DEM,Barbara Osborn Kreamer,49373,15035,9627,2362,22349
+Harford,County Executive,,REP,Bob Cassilly,60314,17595,6044,1178,35497
+Harford,County Executive,,,Other Write-Ins,405,115,48,8,234
+Harford,Pres County Council,,DEM,Mike Ciufo,51404,15817,10229,2464,22894
+Harford,Pres County Council,,REP,Billy Boniface,59135,17075,5616,1103,35341
+Harford,Pres County Council,,,Other Write-Ins,228,57,19,9,143
+Harford,County Council,A,DEM,Nolanda Robert,9242,3004,1327,444,4467
+Harford,County Council,A,REP,Jeff Beck,5298,1499,466,106,3227
+Harford,County Council,A,,Other Write-Ins,16,3,1,1,11
+Harford,County Council,B,DEM,Isabela Dela Cruz,7029,1970,1596,355,3108
+Harford,County Council,B,REP,Stephanie Flasch,11685,3409,1166,220,6890
+Harford,County Council,B,,Other Write-Ins,21,3,3,1,14
+Harford,County Council,C,DEM,Jessica Ryley Hammond,8723,2669,2026,391,3637
+Harford,County Council,C,REP,Paula S. Etting,10702,3301,1113,198,6090
+Harford,County Council,C,,Other Write-Ins,15,2,1,0,12
+Harford,County Council,D,DEM,Jean Salvatore,5748,1637,1449,262,2400
+Harford,County Council,D,REP,"John B. Carl, Jr.",14865,4216,1081,206,9362
+Harford,County Council,D,,Other Write-Ins,20,4,1,2,13
+Harford,County Council,E,DEM,Hunter Baker,9083,2685,1789,405,4204
+Harford,County Council,E,REP,Douglas J. Phillips,8429,2264,715,152,5298
+Harford,County Council,E,,Other Write-Ins,14,6,0,1,7
+Harford,County Council,F,DEM,Tamie M. Wainwright,10961,3683,2082,477,4719
+Harford,County Council,F,REP,Glen Glass,8204,2497,873,155,4679
+Harford,County Council,F,,Other Write-Ins,23,3,3,1,16
+Harford,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,75132,22658,11401,2381,38692
+Harford,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,21768,6457,1924,644,12743
+Harford,State's Attorney,,REP,Alison M. Healey,80968,23498,8897,2054,46519
+Harford,State's Attorney,,,Other Write-Ins,4979,1707,691,208,2373
+Harford,Clerk Circuit Court,,DEM,Matthew J. Brown,48800,15034,9767,2331,21668
+Harford,Clerk Circuit Court,,REP,Michelle L. Karczeski,60523,17640,5759,1153,35971
+Harford,Clerk Circuit Court,,,Other Write-Ins,97,18,14,3,62
+Harford,Register of Wills,,DEM,Jo Wanda Strickland-Lucas,47264,14666,9378,2247,20973
+Harford,Register of Wills,,REP,Derek K. Hopkins,61362,17870,5985,1184,36323
+Harford,Register of Wills,,,Other Write-Ins,103,16,13,6,68
+Harford,Sheriff,,DEM,Terrence Rogers,47976,14798,9316,2328,21534
+Harford,Sheriff,,REP,Jeffrey R. Gahler,61928,17962,6370,1161,36435
+Harford,Sheriff,,,Other Write-Ins,387,107,36,13,231
+Harford,Board of Education,A,NON,Donna Blasdell,6552,1962,793,200,3597
+Harford,Board of Education,A,NON,Shernice Shermaine Mundell,5682,1866,666,246,2904
+Harford,Board of Education,A,,Other Write-Ins,151,53,12,5,81
+Harford,Board of Education,B,NON,Keri L. Geibler,9226,2615,1478,342,4791
+Harford,Board of Education,B,NON,Dominic J. Heath,4657,1325,562,103,2667
+Harford,Board of Education,B,,Other Write-Ins,312,107,22,3,180
+Harford,Board of Education,C,NON,Joe Fleckenstein,7228,2439,678,131,3980
+Harford,Board of Education,C,NON,Cathy Kowalewski,9806,2871,2073,371,4491
+Harford,Board of Education,C,,Other Write-Ins,132,27,11,3,91
+Harford,Board of Education,D,NON,Melissa Hahn,9951,2908,819,153,6071
+Harford,Board of Education,D,NON,Rachelle A. Johnson,6866,1895,1133,209,3629
+Harford,Board of Education,D,,Other Write-Ins,180,46,12,2,120
+Harford,Board of Education,E,NON,Aaron D. Boyle,7362,2036,1263,282,3781
+Harford,Board of Education,E,NON,Robert S. Wagner,7147,2121,732,142,4152
+Harford,Board of Education,E,,Other Write-Ins,208,62,24,7,115
+Harford,Board of Education,F,NON,"Joseph L. Alton, Jr.",8749,2774,1263,198,4514
+Harford,Board of Education,F,NON,Kawaniee Flowe,6928,2353,1046,278,3251
+Harford,Board of Education,F,,Other Write-Ins,164,55,8,6,95
+Harford,Ballot Question 1,,,Yes,70500,20417,11236,2703,36144
+Harford,Ballot Question 1,,,No,34067,10736,3433,658,19240
+Harford,Ballot Question 2,,,Yes,59109,17736,10248,2320,28805
+Harford,Ballot Question 2,,,No,46773,13854,4577,1101,27241
+Harford,Ballot Question 3,,,Yes,47506,14302,9179,2201,21824
+Harford,Ballot Question 3,,,No,61528,18193,5755,1327,36253
+Howard,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,99539,28758,23871,4463,42447
+Howard,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,33909,8264,4262,894,20489
+Howard,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,3804,796,824,200,1984
+Howard,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,2286,526,390,101,1269
+Howard,Governor / Lt. Governor,,,Other Write-Ins,422,103,110,12,197
+Howard,Comptroller,,DEM,Brooke Elizabeth Lierman,103806,29767,24531,4625,44883
+Howard,Comptroller,,REP,Sonya Dunn,34288,8384,4502,934,20468
+Howard,Comptroller,,,Other Write-Ins,158,25,23,7,103
+Howard,Attorney General,,DEM,Anthony G. Brown,105454,30121,25036,4733,45564
+Howard,Attorney General,,REP,"James B. Rutledge, III",34040,8344,4378,917,20401
+Howard,Attorney General,,,Other Write-Ins,186,29,40,7,110
+Howard,U.S. Congress,03,DEM,Sarah Elfreth,106526,30320,25443,4651,46112
+Howard,U.S. Congress,03,REP,Berney Flowers,32321,7963,3990,833,19535
+Howard,U.S. Congress,03,REP,Robert L. Coffman,20,3,8,3,6
+Howard,U.S. Congress,03,,Other Write-Ins,547,118,120,41,268
+Howard,State Senator,09,DEM,Katie Fry Hester,33733,9499,8858,1445,13931
+Howard,State Senator,09,REP,Ben Hightower,16093,4354,2041,362,9336
+Howard,State Senator,09,,Other Write-Ins,63,8,14,1,40
+Howard,State Senator,12,DEM,Clarence Lam,31052,9052,6971,1333,13696
+Howard,State Senator,12,,Other Write-Ins,723,152,53,18,500
+Howard,State Senator,13,DEM,Guy Guzzone,44653,12394,9460,1802,20997
+Howard,State Senator,13,,Other Write-Ins,1080,245,99,26,710
+Howard,House of Delegates,09A,DEM,Chao Wu,18120,5040,4937,770,7373
+Howard,House of Delegates,09A,DEM,Natalie Ziegler,17734,5137,4883,715,6999
+Howard,House of Delegates,09A,REP,Fitzgerald Mofor,10232,2814,1210,212,5996
+Howard,House of Delegates,09A,REP,Spencer Rhoda,9846,2743,1132,196,5775
+Howard,House of Delegates,09A,UNA,Saif Rehman,2268,538,488,102,1140
+Howard,House of Delegates,09A,,Other Write-Ins,57,12,6,1,38
+Howard,House of Delegates,09B,DEM,Courtney Watson,14578,4177,3589,580,6232
+Howard,House of Delegates,09B,,Other Write-Ins,435,118,55,9,253
+Howard,House of Delegates,12A,DEM,Jessica Feldmark,27283,8198,6480,1135,11470
+Howard,House of Delegates,12A,DEM,Terri Hill,24769,7655,6030,978,10106
+Howard,House of Delegates,12A,REP,Frank Glover,7200,1727,920,199,4354
+Howard,House of Delegates,12A,,Other Write-Ins,235,59,18,1,157
+Howard,House of Delegates,13,DEM,Amy Brooks,40467,11533,9043,1581,18310
+Howard,House of Delegates,13,DEM,Pam Lanman Guzzone,36143,10668,8495,1394,15586
+Howard,House of Delegates,13,DEM,Gabriel Maximilian Moreno,35933,10564,8357,1413,15599
+Howard,House of Delegates,13,REP,Mark Fisher,11214,2506,1494,316,6898
+Howard,House of Delegates,13,,Other Write-Ins,610,154,71,12,373
+Howard,County Executive,,DEM,Vanessa Atterbeary,102532,29380,23655,4368,45129
+Howard,County Executive,,GRN,Nater Kane,20875,4934,3485,678,11778
+Howard,County Executive,,,Other Write-Ins,2372,581,263,68,1460
+Howard,County Council,001,DEM,Kevin Chin,21147,5623,4887,874,9763
+Howard,County Council,001,,Other Write-Ins,659,161,63,12,423
+Howard,County Council,002,DEM,Jessica I. Nichols,22092,6531,4605,900,10056
+Howard,County Council,002,,Other Write-Ins,407,100,38,12,257
+Howard,County Council,003,DEM,Christiana Rigby,22623,6344,4468,908,10903
+Howard,County Council,003,,Other Write-Ins,516,104,47,17,348
+Howard,County Council,004,DEM,Janssen Evelyn,23989,7008,5879,961,10141
+Howard,County Council,004,,Other Write-Ins,592,144,73,18,357
+Howard,County Council,005,DEM,Cat Carter,17667,4996,4808,758,7105
+Howard,County Council,005,REP,Ryan P. O'Connor,13924,3627,1780,337,8180
+Howard,County Council,005,,Other Write-Ins,32,3,8,2,19
+Howard,Judge Circuit Court,Howard County Circuit Court 05,JUD,Maurice C. Frazier,104812,30000,22399,4139,48274
+Howard,Judge Circuit Court,Howard County Circuit Court 05,,Other Write-Ins,1827,434,161,48,1184
+Howard,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,100931,29184,22107,3858,45782
+Howard,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,15269,4001,1658,511,9099
+Howard,State's Attorney,,DEM,Rich Gibson,111331,31576,24683,4693,50379
+Howard,State's Attorney,,,Other Write-Ins,2524,591,203,60,1670
+Howard,Clerk Circuit Court,,DEM,Jen Terrasa,111178,31546,24605,4665,50362
+Howard,Clerk Circuit Court,,,Other Write-Ins,2248,512,179,52,1505
+Howard,Register of Wills,,DEM,Byron E. Macfarlane,111548,31714,24733,4638,50463
+Howard,Register of Wills,,,Other Write-Ins,2160,490,181,56,1433
+Howard,Sheriff,,DEM,Marcus Harris,111363,31630,24464,4632,50637
+Howard,Sheriff,,,Other Write-Ins,2240,509,187,65,1479
+Howard,Board of Education,,NON,Mark E. Covington,72837,21099,15958,2639,33141
+Howard,Board of Education,,NON,Linda Frascarella,50948,14723,10578,1882,23765
+Howard,Board of Education,,NON,Lanlan Xu,72588,20617,15708,2922,33341
+Howard,Board of Education,,,Other Write-Ins,1822,422,167,55,1178
+Howard,Ballot Question 1,,,Yes,102946,28621,22396,4497,47432
+Howard,Ballot Question 1,,,No,30705,8479,5200,849,16177
+Howard,Ballot Question 2,,,Yes,93251,26517,21361,3946,41427
+Howard,Ballot Question 2,,,No,39053,10389,5988,1286,21390
+Howard,Ballot Question 3,,,Yes,87538,25155,19684,3844,38855
+Howard,Ballot Question 3,,,No,47488,12492,7707,1477,25812
+Howard,Ballot Question A,,,Yes,65172,18609,16107,3010,27446
+Howard,Ballot Question A,,,No,71491,19195,12297,2306,37693
+Howard,Ballot Question B,,,Yes,79325,22865,17053,3735,35672
+Howard,Ballot Question B,,,No,55383,14525,10779,1496,28583
+Kent,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,4158,1484,1136,151,1387
+Kent,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,4403,966,377,86,2974
+Kent,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,159,33,22,6,98
+Kent,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,150,41,19,5,85
+Kent,Governor / Lt. Governor,,,Other Write-Ins,13,5,2,0,6
+Kent,Comptroller,,DEM,Brooke Elizabeth Lierman,4503,1589,1162,154,1598
+Kent,Comptroller,,REP,Sonya Dunn,4160,898,350,78,2834
+Kent,Comptroller,,,Other Write-Ins,4,0,1,0,3
+Kent,Attorney General,,DEM,Anthony G. Brown,4548,1591,1180,163,1614
+Kent,Attorney General,,REP,"James B. Rutledge, III",4210,911,354,80,2865
+Kent,Attorney General,,,Other Write-Ins,6,2,0,0,4
+Kent,U.S. Congress,01,DEM,Dan Schwartz,4816,1665,1218,161,1772
+Kent,U.S. Congress,01,REP,Andy Harris,4033,868,349,73,2743
+Kent,U.S. Congress,01,UNA,Edward Shlikas,7,2,0,0,5
+Kent,U.S. Congress,01,,Other Write-Ins,6,0,0,1,5
+Kent,State Senator,36,DEM,Nivek Johnson,4349,1541,1131,142,1535
+Kent,State Senator,36,REP,Steve Hershey,4423,983,397,85,2958
+Kent,State Senator,36,,Other Write-Ins,3,0,0,0,3
+Kent,House of Delegates,36,DEM,Nevin Crouse (Caroline County),3318,1255,857,105,1101
+Kent,House of Delegates,36,DEM,Michelle Ravert (Cecil County),3413,1269,883,108,1153
+Kent,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),3647,1345,930,107,1265
+Kent,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),3602,829,325,65,2383
+Kent,House of Delegates,36,REP,Jeff Ghrist (Caroline County),3299,771,287,47,2194
+Kent,House of Delegates,36,REP,Jay A. Jacobs (Kent County),5228,1205,625,110,3288
+Kent,House of Delegates,36,,Other Write-Ins,9,1,0,0,8
+Kent,County Commissioner,,DEM,Thad L. Bench,4003,1456,1029,107,1411
+Kent,County Commissioner,,DEM,John T. Carroll,4039,1437,1041,109,1452
+Kent,County Commissioner,,DEM,Sam Shoge,4352,1565,1077,131,1579
+Kent,County Commissioner,,REP,Ron Fithian,3717,831,366,72,2448
+Kent,County Commissioner,,REP,Albert Nickerson,3840,832,364,66,2578
+Kent,County Commissioner,,REP,John F. Price,3883,876,408,65,2534
+Kent,County Commissioner,,,Other Write-Ins,26,5,0,1,20
+Kent,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,6103,1858,1107,143,2995
+Kent,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,1212,301,104,33,774
+Kent,State's Attorney,,DEM,Bryan DiGregory,4251,1524,1121,131,1475
+Kent,State's Attorney,,REP,Matt Crouch,4520,995,397,81,3047
+Kent,State's Attorney,,,Other Write-Ins,1,0,0,0,1
+Kent,Clerk Circuit Court,,DEM,Sherise L. Kennard,6825,2092,1309,172,3252
+Kent,Clerk Circuit Court,,,Other Write-Ins,126,23,5,1,97
+Kent,Register of Wills,,DEM,Kristi Osborn,6915,2096,1311,167,3341
+Kent,Register of Wills,,,Other Write-Ins,100,18,4,0,78
+Kent,Judge Orphans' Court,,DEM,"Elroy G. Boyer, Jr.",5094,1703,1112,126,2153
+Kent,Judge Orphans' Court,,DEM,Allan W. Schauber,4969,1684,1084,126,2075
+Kent,Judge Orphans' Court,,REP,Joseph L. Holt,4888,1249,529,78,3032
+Kent,Judge Orphans' Court,,,Other Write-Ins,104,32,9,1,62
+Kent,Sheriff,,REP,"Dennis W. Hickman, Jr.",6226,1626,863,134,3603
+Kent,Sheriff,,,Other Write-Ins,140,54,28,4,54
+Kent,Board of Education,,NON,Cameron Brooks,3746,1189,724,93,1740
+Kent,Board of Education,,NON,Zeke Falcon,3496,1138,695,85,1578
+Kent,Board of Education,,NON,"""Trish"" McGee",6282,1890,1117,146,3129
+Kent,Board of Education,,NON,Frank B. Rhodes,915,283,53,13,566
+Kent,Board of Education,,,Other Write-Ins,118,27,31,3,57
+Kent,Ballot Question 1,,,Yes,5474,1635,1114,175,2550
+Kent,Ballot Question 1,,,No,2684,716,295,38,1635
+Kent,Ballot Question 2,,,Yes,4757,1523,1020,142,2072
+Kent,Ballot Question 2,,,No,3406,836,370,70,2130
+Kent,Ballot Question 3,,,Yes,3728,1256,917,126,1429
+Kent,Ballot Question 3,,,No,4849,1207,498,98,3046
+Montgomery,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,311044,76721,93483,12690,128150
+Montgomery,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,62211,13173,11122,2039,35877
+Montgomery,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,7043,1387,1973,329,3354
+Montgomery,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,5245,1174,1047,295,2729
+Montgomery,Governor / Lt. Governor,,,Other Write-Ins,911,193,246,38,434
+Montgomery,Comptroller,,DEM,Brooke Elizabeth Lierman,314335,77977,93323,12929,130106
+Montgomery,Comptroller,,REP,Sonya Dunn,66785,13914,12593,2254,38024
+Montgomery,Comptroller,,,Other Write-Ins,435,78,107,22,228
+Montgomery,Attorney General,,DEM,Anthony G. Brown,313589,77961,93266,12798,129564
+Montgomery,Attorney General,,REP,"James B. Rutledge, III",64974,13549,12091,2147,37187
+Montgomery,Attorney General,,,Other Write-Ins,444,72,121,20,231
+Montgomery,U.S. Congress,04,DEM,Glenn F. Ivey,9633,3274,1917,413,4029
+Montgomery,U.S. Congress,04,REP,George E. McDermott,1220,343,189,43,645
+Montgomery,U.S. Congress,04,GRN,Sam Husseini,414,74,79,30,231
+Montgomery,U.S. Congress,04,,Other Write-Ins,11,4,2,1,4
+Montgomery,U.S. Congress,06,DEM,April McClain Delaney,62506,15643,16857,2260,27746
+Montgomery,U.S. Congress,06,REP,Robin Ficker,14779,3341,2224,432,8782
+Montgomery,U.S. Congress,06,GRN,Moshe Y. Landman,2280,387,610,110,1173
+Montgomery,U.S. Congress,06,,Other Write-Ins,241,50,57,10,124
+Montgomery,U.S. Congress,08,DEM,Jamie Raskin,245947,59497,77725,9258,99467
+Montgomery,U.S. Congress,08,REP,Cheryl Riley,42947,8856,7991,1401,24699
+Montgomery,U.S. Congress,08,GRN,Nancy Wallace,5122,902,1276,283,2661
+Montgomery,U.S. Congress,08,,Other Write-Ins,550,111,144,25,270
+Montgomery,State Senator,09,DEM,Katie Fry Hester,3881,1080,955,99,1747
+Montgomery,State Senator,09,REP,Ben Hightower,1868,541,242,22,1063
+Montgomery,State Senator,09,,Other Write-Ins,10,4,1,0,5
+Montgomery,State Senator,14,DEM,Craig J. Zucker,41956,12271,10971,1281,17433
+Montgomery,State Senator,14,,Other Write-Ins,1424,397,148,27,852
+Montgomery,State Senator,15,DEM,Brian J. Feldman,41489,10617,11958,1356,17558
+Montgomery,State Senator,15,,Other Write-Ins,1609,371,172,44,1022
+Montgomery,State Senator,16,DEM,Sara N. Love,47924,9825,16894,1693,19512
+Montgomery,State Senator,16,,Other Write-Ins,1226,241,182,44,759
+Montgomery,State Senator,17,DEM,Cheryl C. Kagan,36280,8206,12676,1374,14024
+Montgomery,State Senator,17,REP,Helene Meister,6747,1338,1573,190,3646
+Montgomery,State Senator,17,,Other Write-Ins,135,37,28,9,61
+Montgomery,State Senator,18,DEM,Jeff Waldstreicher,40783,9792,11520,1376,18095
+Montgomery,State Senator,18,,Other Write-Ins,968,185,172,27,584
+Montgomery,State Senator,19,DEM,Ben Kramer,37702,9486,11293,1234,15689
+Montgomery,State Senator,19,,Other Write-Ins,1095,251,137,34,673
+Montgomery,State Senator,20,DEM,Will Smith,39929,10620,10411,1766,17132
+Montgomery,State Senator,20,,Other Write-Ins,491,101,76,19,295
+Montgomery,State Senator,39,DEM,Amar Mukunda,33249,7900,8209,1070,16070
+Montgomery,State Senator,39,,Other Write-Ins,1071,250,121,29,671
+Montgomery,House of Delegates,09A,DEM,Chao Wu,3486,970,891,87,1538
+Montgomery,House of Delegates,09A,DEM,Natalie Ziegler,3426,1019,879,80,1448
+Montgomery,House of Delegates,09A,REP,Fitzgerald Mofor,1740,508,226,22,984
+Montgomery,House of Delegates,09A,REP,Spencer Rhoda,1714,518,202,22,972
+Montgomery,House of Delegates,09A,UNA,Saif Rehman,238,52,73,3,110
+Montgomery,House of Delegates,09A,,Other Write-Ins,13,3,0,1,9
+Montgomery,House of Delegates,14,DEM,Anne R. Kaiser,38765,11582,10309,1171,15703
+Montgomery,House of Delegates,14,DEM,Bernice Mireku-North,35675,11042,9533,1014,14086
+Montgomery,House of Delegates,14,DEM,Matt Post,36251,11129,9710,1008,14404
+Montgomery,House of Delegates,14,,Other Write-Ins,2198,599,244,35,1320
+Montgomery,House of Delegates,15,DEM,Linda Foley,37675,9911,11104,1175,15485
+Montgomery,House of Delegates,15,DEM,David V. Fraser-Hidalgo,35399,9460,10609,1063,14267
+Montgomery,House of Delegates,15,DEM,Lily Qi,35792,9447,10859,1083,14403
+Montgomery,House of Delegates,15,REP,Peter Chan,12039,2640,2185,370,6844
+Montgomery,House of Delegates,15,,Other Write-Ins,712,189,82,26,415
+Montgomery,House of Delegates,16,DEM,Marc Korman,44662,9366,16206,1528,17562
+Montgomery,House of Delegates,16,DEM,Sarah Wolek,43738,9243,15857,1461,17177
+Montgomery,House of Delegates,16,DEM,Teresa Saavedra Woorman,41018,8772,14986,1383,15877
+Montgomery,House of Delegates,16,REP,Ann Guthrie Hingston,10755,1750,2708,342,5955
+Montgomery,House of Delegates,16,WCP,Bob White,3142,525,834,126,1657
+Montgomery,House of Delegates,16,,Other Write-Ins,568,125,86,20,337
+Montgomery,House of Delegates,17,DEM,Julie Palakovich Carr,35627,8090,12402,1306,13829
+Montgomery,House of Delegates,17,DEM,Ryan Spiegel,32317,7505,11423,1102,12287
+Montgomery,House of Delegates,17,DEM,Joe Vogel,31952,7413,11389,1086,12064
+Montgomery,House of Delegates,17,,Other Write-Ins,1225,318,203,34,670
+Montgomery,House of Delegates,18,DEM,Aaron M. Kaufman,37982,9288,10911,1262,16521
+Montgomery,House of Delegates,18,DEM,Emily Shetty,37674,9311,10842,1200,16321
+Montgomery,House of Delegates,18,DEM,Jared Solomon,36378,9053,10552,1140,15633
+Montgomery,House of Delegates,18,,Other Write-Ins,1275,260,213,33,769
+Montgomery,House of Delegates,19,DEM,Charlotte Crutchfield,34980,9007,10551,1134,14288
+Montgomery,House of Delegates,19,DEM,Vaughn Stewart,32996,8632,10101,989,13274
+Montgomery,House of Delegates,19,DEM,Christa Tichy,32488,8494,9903,980,13111
+Montgomery,House of Delegates,19,,Other Write-Ins,1723,395,202,57,1069
+Montgomery,House of Delegates,20,DEM,Lorig Charkoudian,36291,9861,9703,1496,15231
+Montgomery,House of Delegates,20,DEM,David Moon,36446,9972,9695,1502,15277
+Montgomery,House of Delegates,20,DEM,Jheanelle K. Wilkins,35809,9894,9498,1480,14937
+Montgomery,House of Delegates,20,,Other Write-Ins,805,181,119,36,469
+Montgomery,House of Delegates,39,DEM,Gabriel Acevero,30147,7331,7563,956,14297
+Montgomery,House of Delegates,39,DEM,Lesley J. Lopez,28765,7184,7397,848,13336
+Montgomery,House of Delegates,39,DEM,Greg Wims,28238,7100,7318,822,12998
+Montgomery,House of Delegates,39,,Other Write-Ins,1647,377,202,45,1023
+Montgomery,County Executive,,DEM,Will Jawando,298329,74092,88286,12151,123800
+Montgomery,County Executive,,REP,Esther Wells,78238,16730,16165,2504,42839
+Montgomery,County Executive,,,Other Write-Ins,1507,382,539,48,538
+Montgomery,County Council At Large,,DEM,Marc Elrich,276623,69178,81652,10876,114917
+Montgomery,County Council At Large,,DEM,Scott Evan Goldberg,280072,71621,85051,10137,113263
+Montgomery,County Council At Large,,DEM,Laurie-Anne Sayles,280575,71794,84608,10381,113792
+Montgomery,County Council At Large,,DEM,Karla Silvestre,277449,71139,83781,10193,112336
+Montgomery,County Council At Large,,REP,Sherwin Wells,81363,17818,16711,2550,44284
+Montgomery,County Council At Large,,,Other Write-Ins,7108,1850,1422,184,3652
+Montgomery,County Council,001,DEM,Julie Yang,52015,11965,18011,1885,20154
+Montgomery,County Council,001,REP,"Reardon ""Sully"" Sullivan",12855,2523,2926,441,6965
+Montgomery,County Council,001,,Other Write-Ins,124,33,45,4,42
+Montgomery,County Council,002,DEM,Marilyn Balcombe,44225,11040,10992,1418,20775
+Montgomery,County Council,002,REP,Arian Borghei,353,223,21,4,105
+Montgomery,County Council,002,OIN,Joseph Abdalla,20,16,0,0,4
+Montgomery,County Council,002,,Other Write-Ins,1308,254,153,38,863
+Montgomery,County Council,003,DEM,Jud Ashman,41883,9664,14056,1642,16521
+Montgomery,County Council,003,REP,Ricky Fai Mui,8009,1609,1795,241,4364
+Montgomery,County Council,003,,Other Write-Ins,149,43,47,6,53
+Montgomery,County Council,004,DEM,Kate Stewart,49767,12065,15010,2018,20674
+Montgomery,County Council,004,,Other Write-Ins,760,166,145,34,415
+Montgomery,County Council,005,DEM,Kristin Mink,42440,11868,11577,1623,17372
+Montgomery,County Council,005,REP,Josephine Salazar,7327,1707,1421,257,3942
+Montgomery,County Council,005,,Other Write-Ins,63,19,12,2,30
+Montgomery,County Council,006,DEM,Natali Fani-González,36611,9734,9413,1190,16274
+Montgomery,County Council,006,REP,Louella Tham,7436,1678,1362,181,4215
+Montgomery,County Council,006,,Other Write-Ins,181,50,55,9,67
+Montgomery,County Council,007,DEM,Dawn Luedtke,40513,10377,11572,1215,17349
+Montgomery,County Council,007,REP,Harold Maldonado,13887,3282,2140,271,8194
+Montgomery,County Council,007,,Other Write-Ins,104,15,30,2,57
+Montgomery,Judge Circuit Court,Montgomery County Circuit Court 06,JUD,Sharon V. Burrell,261413,68797,76010,9111,107495
+Montgomery,Judge Circuit Court,Montgomery County Circuit Court 06,JUD,Victor M. Del Pino,244848,64582,71759,8196,100311
+Montgomery,Judge Circuit Court,Montgomery County Circuit Court 06,JUD,James J. Dietrich,238609,63322,71093,7685,96509
+Montgomery,Judge Circuit Court,Montgomery County Circuit Court 06,JUD,Catherine H. McQueen,250857,66086,74156,8377,102238
+Montgomery,Judge Circuit Court,Montgomery County Circuit Court 06,,Other Write-Ins,5398,1151,924,235,3088
+Montgomery,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,283350,72408,80092,10375,120475
+Montgomery,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,32147,7089,5478,1432,18148
+Montgomery,State's Attorney,,DEM,John McCarthy,322949,79956,92441,12734,137818
+Montgomery,State's Attorney,,,Other Write-Ins,6715,1602,726,244,4143
+Montgomery,Clerk Circuit Court,,DEM,Karen Bushell,317957,78988,90925,12580,135464
+Montgomery,Clerk Circuit Court,,,Other Write-Ins,5800,1367,598,198,3637
+Montgomery,Register of Wills,,DEM,Barbara Ebel,303039,76244,89812,12050,124933
+Montgomery,Register of Wills,,REP,T. Dolores Reyes,63041,13364,11232,2022,36423
+Montgomery,Register of Wills,,,Other Write-Ins,657,173,158,28,298
+Montgomery,Sheriff,,DEM,Will Milam,317020,78873,90297,12514,135336
+Montgomery,Sheriff,,,Other Write-Ins,6450,1510,780,209,3951
+Montgomery,Board of Ed at Large,,NON,Brenda M. Diaz,153763,37691,39979,6240,69853
+Montgomery,Board of Ed at Large,,NON,Omar Lazo,165980,41926,46451,6018,71585
+Montgomery,Board of Ed at Large,,,Other Write-Ins,2204,436,314,105,1349
+Montgomery,Board of Education,001,NON,Grace Rivera-Oven,270532,68044,73180,10506,118802
+Montgomery,Board of Education,001,,Other Write-Ins,6552,1648,884,221,3799
+Montgomery,Board of Education,003,NON,Sally A. McCarthy,198037,49993,58362,6875,82807
+Montgomery,Board of Education,003,NON,"Cassandra ""Cassi"" Sung",90812,21254,22897,4101,42560
+Montgomery,Board of Education,003,,Other Write-Ins,4966,1363,499,178,2926
+Montgomery,Board of Education,005,NON,Elma-Lorraine Diggs,267167,66899,73455,10373,116440
+Montgomery,Board of Education,005,,Other Write-Ins,5830,1459,712,212,3447
+Montgomery,Ballot Question 1,,,Yes,285846,70889,78850,11546,124561
+Montgomery,Ballot Question 1,,,No,69450,16773,17338,1937,33402
+Montgomery,Ballot Question 2,,,Yes,281083,68791,81702,11046,119544
+Montgomery,Ballot Question 2,,,No,78118,18691,17760,2703,38964
+Montgomery,Ballot Question 3,,,Yes,268947,66780,75754,10890,115523
+Montgomery,Ballot Question 3,,,No,96874,22637,23241,3108,47888
+Prince George's,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,275478,88042,60797,17336,109303
+Prince George's,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,20648,4790,3352,991,11515
+Prince George's,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,5877,1412,1064,460,2941
+Prince George's,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,5539,1747,644,372,2776
+Prince George's,Governor / Lt. Governor,,,Other Write-Ins,834,213,137,58,426
+Prince George's,Comptroller,,DEM,Brooke Elizabeth Lierman,281816,90021,60988,17822,112985
+Prince George's,Comptroller,,REP,Sonya Dunn,22962,5451,3820,1156,12535
+Prince George's,Comptroller,,,Other Write-Ins,341,90,52,26,173
+Prince George's,Attorney General,,DEM,Anthony G. Brown,283910,90693,61603,17911,113703
+Prince George's,Attorney General,,REP,"James B. Rutledge, III",20092,4674,3343,968,11107
+Prince George's,Attorney General,,,Other Write-Ins,319,87,53,23,156
+Prince George's,U.S. Congress,04,DEM,Glenn F. Ivey,176685,51716,38673,11503,74793
+Prince George's,U.S. Congress,04,REP,George E. McDermott,11162,2326,1723,586,6527
+Prince George's,U.S. Congress,04,GRN,Sam Husseini,9299,2005,1648,680,4966
+Prince George's,U.S. Congress,04,,Other Write-Ins,332,85,58,20,169
+Prince George's,U.S. Congress,05,DEM,Adrian Boafo,95709,35869,21357,4069,34414
+Prince George's,U.S. Congress,05,REP,Chris Chaffee,8949,2619,1518,310,4502
+Prince George's,U.S. Congress,05,OTH,Mildred Marie Hall,0,0,0,0,0
+Prince George's,U.S. Congress,05,,Other Write-Ins,1290,518,326,42,404
+Prince George's,U.S. Congress,08,DEM,Jamie Raskin,3,1,0,1,1
+Prince George's,U.S. Congress,08,REP,Cheryl Riley,0,0,0,0,0
+Prince George's,U.S. Congress,08,GRN,Nancy Wallace,0,0,0,0,0
+Prince George's,U.S. Congress,08,,Other Write-Ins,0,0,0,0,0
+Prince George's,State Senator,21,DEM,Jim Rosapepe,24742,7098,5015,2102,10527
+Prince George's,State Senator,21,REP,Lee Havis,3271,708,472,166,1925
+Prince George's,State Senator,21,,Other Write-Ins,70,15,12,2,41
+Prince George's,State Senator,22,DEM,Alonzo T. Washington,30692,8062,6525,1600,14505
+Prince George's,State Senator,22,REP,Jim Wass,2363,433,395,109,1426
+Prince George's,State Senator,22,,Other Write-Ins,85,23,13,9,40
+Prince George's,State Senator,23,DEM,Ron Watson,52441,19468,11413,2022,19538
+Prince George's,State Senator,23,REP,James A. T. Amah,5137,1333,830,156,2818
+Prince George's,State Senator,23,,Other Write-Ins,310,136,65,17,92
+Prince George's,State Senator,24,DEM,Tiffany Alston,42993,13378,9945,1849,17821
+Prince George's,State Senator,24,,Other Write-Ins,519,165,113,21,220
+Prince George's,State Senator,25,DEM,Nick Charles,46536,16176,10392,1950,18018
+Prince George's,State Senator,25,,Other Write-Ins,338,120,43,12,163
+Prince George's,State Senator,26,DEM,C. Anthony Muse,42496,13793,10152,1744,16807
+Prince George's,State Senator,26,,Other Write-Ins,458,149,69,19,221
+Prince George's,State Senator,27,DEM,Kevin M. Harris,15466,6328,3101,548,5489
+Prince George's,State Senator,27,REP,Al Larsen,1162,434,164,32,532
+Prince George's,State Senator,27,,Other Write-Ins,28,16,5,1,6
+Prince George's,State Senator,47,DEM,Malcolm Augustine,23338,5786,4476,1589,11487
+Prince George's,State Senator,47,,Other Write-Ins,277,71,33,13,160
+Prince George's,House of Delegates,21,DEM,Ben Barnes,22721,6642,4673,1827,9579
+Prince George's,House of Delegates,21,DEM,Mary A. Lehman,20682,6288,4467,1517,8410
+Prince George's,House of Delegates,21,DEM,Joseline A. Peña-Melnyk,20999,6330,4480,1525,8664
+Prince George's,House of Delegates,21,,Other Write-Ins,566,132,86,26,322
+Prince George's,House of Delegates,22,DEM,Tracy Gant,27451,7457,5856,1426,12712
+Prince George's,House of Delegates,22,DEM,Ashanti Martinez,24815,6971,5490,1164,11190
+Prince George's,House of Delegates,22,DEM,Molly McKee-Seabrook,23620,6738,5475,1071,10336
+Prince George's,House of Delegates,22,,Other Write-Ins,546,121,95,29,301
+Prince George's,House of Delegates,23,DEM,"Marvin E. Holmes, Jr.",47857,18179,10644,1808,17226
+Prince George's,House of Delegates,23,DEM,Keenon James,45167,17319,10194,1712,15942
+Prince George's,House of Delegates,23,DEM,Kym Taylor,46247,17715,10429,1715,16388
+Prince George's,House of Delegates,23,REP,Michael Riker,5329,1412,949,147,2821
+Prince George's,House of Delegates,23,REP,Kimberly Simmons Robinson,5336,1499,965,147,2725
+Prince George's,House of Delegates,23,UNA,Lisa Russell,0,0,0,0,0
+Prince George's,House of Delegates,23,,Other Write-Ins,1009,534,107,25,343
+Prince George's,House of Delegates,24,DEM,Derrick L. Coley,37243,11956,9038,1534,14715
+Prince George's,House of Delegates,24,DEM,Andrea Fletcher Harrison,35909,11762,8941,1434,13772
+Prince George's,House of Delegates,24,DEM,LaTasha R. Ward,36190,11799,8860,1456,14075
+Prince George's,House of Delegates,24,,Other Write-Ins,661,221,108,34,298
+Prince George's,House of Delegates,25,DEM,Kent Roberson,39406,14258,9247,1588,14313
+Prince George's,House of Delegates,25,DEM,Denise Roberts,41117,14753,9421,1660,15283
+Prince George's,House of Delegates,25,DEM,Karen Toles,37467,13910,9071,1420,13066
+Prince George's,House of Delegates,25,,Other Write-Ins,629,225,96,22,286
+Prince George's,House of Delegates,26,DEM,Veronica Turner,39141,13055,9742,1548,14796
+Prince George's,House of Delegates,26,DEM,Kriselda Valderrama,35305,11993,9246,1331,12735
+Prince George's,House of Delegates,26,DEM,Jamila J. Woods,37202,12467,9448,1425,13862
+Prince George's,House of Delegates,26,REP,JoAnn Y. Fisher,2617,637,508,94,1378
+Prince George's,House of Delegates,26,REP,Ike Puzon,2314,586,406,90,1232
+Prince George's,House of Delegates,26,,Other Write-Ins,220,88,24,8,100
+Prince George's,House of Delegates,27A,DEM,"Darrell C. Odom, Sr.",6564,2671,1223,174,2496
+Prince George's,House of Delegates,27A,REP,Jim Crawford,318,127,48,12,131
+Prince George's,House of Delegates,27A,,Other Write-Ins,22,12,4,1,5
+Prince George's,House of Delegates,27B,DEM,"Jeffrie E. Long, Jr.",8711,3587,1870,302,2952
+Prince George's,House of Delegates,27B,REP,Dan L. Thomas,831,318,109,21,383
+Prince George's,House of Delegates,27B,,Other Write-Ins,13,7,1,0,5
+Prince George's,House of Delegates,47A,DEM,Diana M. Fennell,15822,4073,3125,999,7625
+Prince George's,House of Delegates,47A,DEM,Robert Julian Ivey,13910,3890,2959,814,6247
+Prince George's,House of Delegates,47A,REP,"Fred M. Price, Jr.",1403,279,212,78,834
+Prince George's,House of Delegates,47A,,Other Write-Ins,127,38,27,5,57
+Prince George's,House of Delegates,47B,DEM,Deni Taveras,5532,1282,962,445,2843
+Prince George's,House of Delegates,47B,,Other Write-Ins,75,23,12,6,34
+Prince George's,County Executive,,DEM,Aisha Braveboy,234845,71601,52595,14721,95928
+Prince George's,County Executive,,UNA,Moisette Tonya Sweat,40092,16447,6003,1822,15820
+Prince George's,County Executive,,,Other Write-Ins,4936,1402,915,159,2460
+Prince George's,County Council At Large,,DEM,Sydney Harrison,246965,80995,52634,14451,98885
+Prince George's,County Council At Large,,DEM,Jolene Ivey,238053,80324,54757,12808,90164
+Prince George's,County Council At Large,,,Other Write-Ins,4293,1327,796,154,2016
+Prince George's,County Council,001,DEM,Michelle García,27621,8304,5257,1857,12203
+Prince George's,County Council,001,,Other Write-Ins,332,99,49,12,172
+Prince George's,County Council,002,DEM,Victor Ramirez,16724,4070,3377,1218,8059
+Prince George's,County Council,002,,Other Write-Ins,250,49,53,10,138
+Prince George's,County Council,003,DEM,Eric C. Olson,20667,5559,4000,1296,9812
+Prince George's,County Council,003,,Other Write-Ins,212,51,23,9,129
+Prince George's,County Council,004,DEM,Tim Adams,37704,12595,7777,1650,15682
+Prince George's,County Council,004,,Other Write-Ins,1001,358,186,33,424
+Prince George's,County Council,005,DEM,Shayla D. Adams-Stafford,27538,8013,6113,1411,12001
+Prince George's,County Council,005,,Other Write-Ins,289,76,39,18,156
+Prince George's,County Council,006,DEM,Danielle I. Hunter,44616,16470,10506,1829,15811
+Prince George's,County Council,006,REP,Jonathan White,2164,651,463,86,964
+Prince George's,County Council,006,,Other Write-Ins,188,83,41,8,56
+Prince George's,County Council,007,DEM,Krystal Oriadha,23181,6578,4749,1207,10647
+Prince George's,County Council,007,,Other Write-Ins,518,206,71,17,224
+Prince George's,County Council,008,DEM,"Edward Burroughs, III",30131,9383,7457,1244,12047
+Prince George's,County Council,008,,Other Write-Ins,389,133,54,13,189
+Prince George's,County Council,009,DEM,Tamara Davis Brown,45494,17711,9516,1607,16660
+Prince George's,County Council,009,REP,Jesse A. Peed,3073,926,491,94,1562
+Prince George's,County Council,009,,Other Write-Ins,116,59,23,4,30
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,LaKeecia Allen,217745,76069,45242,11778,84656
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,Scott M. Carrington,185543,67211,40966,9346,68020
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,Ada Elizabeth Clark-Edwards,196304,70140,42571,10164,73429
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,Stacey Cobb Smith,200598,71608,43071,10395,75524
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,Althea Stewart Jones,199843,71683,42977,10283,74900
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,Donnaka Varner Lewis,189866,68661,41361,9629,70215
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,Michael Ray Pearson,183411,66562,40413,9225,67211
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,"Joseph C. Ruddy, III",173837,63721,38511,8626,62979
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,JUD,Todd Steuart,171734,63090,38495,8467,61682
+Prince George's,Judge Circuit Court,Prince George's County Circuit Court 07,,Other Write-Ins,4929,1272,795,284,2578
+Prince George's,MD Supreme Court,04,JUD,Peter Killough - Yes,232316,75907,51892,13319,91198
+Prince George's,MD Supreme Court,04,JUD,Peter Killough - No,36406,10814,3435,2872,19285
+Prince George's,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,230326,75493,50627,13258,90948
+Prince George's,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,35263,10442,3940,2758,18123
+Prince George's,State's Attorney,,DEM,Tara Jackson,281455,90630,59591,16807,114427
+Prince George's,State's Attorney,,,Other Write-Ins,2367,617,366,118,1266
+Prince George's,Clerk Circuit Court,,DEM,Qiana Johnson,274684,88616,57491,16353,112224
+Prince George's,Clerk Circuit Court,,,Other Write-Ins,3176,1010,684,120,1362
+Prince George's,Register of Wills,,DEM,Jocelyn Route,275907,89088,58154,16328,112337
+Prince George's,Register of Wills,,,Other Write-Ins,2151,637,378,97,1039
+Prince George's,Judge Orphans' Court,,DEM,Wendy Alise Cartwright,250516,83578,54717,14070,98151
+Prince George's,Judge Orphans' Court,,DEM,Jason A. DeLoach,228862,78181,51476,12344,86861
+Prince George's,Judge Orphans' Court,,DEM,Athena Malloy Groves,236719,80333,52391,12934,91061
+Prince George's,Judge Orphans' Court,,,Other Write-Ins,2391,593,321,120,1357
+Prince George's,Sheriff,,DEM,John D. B. Carr,276742,89229,57441,16548,113524
+Prince George's,Sheriff,,UNA,Dave Grogan,1509,563,133,55,758
+Prince George's,Sheriff,,,Other Write-Ins,2477,662,585,104,1126
+Prince George's,Board of Education,002,NON,Terence J. Clegg,11704,3438,1945,681,5640
+Prince George's,Board of Education,002,NON,Caroline Decaire-Goldin,8479,1948,1920,541,4070
+Prince George's,Board of Education,002,,Other Write-Ins,141,27,24,10,80
+Prince George's,Board of Education,003,NON,Juan Arango-Millan,10390,2711,1669,790,5220
+Prince George's,Board of Education,003,NON,Jamie McGonnigal,7675,1668,1939,452,3616
+Prince George's,Board of Education,003,,Other Write-Ins,89,19,13,5,52
+Prince George's,Board of Education,006,NON,Tyra Janet Bennett,17100,5215,3783,788,7314
+Prince George's,Board of Education,006,NON,Ashley Kearney,14440,4651,3594,558,5637
+Prince George's,Board of Education,006,,Other Write-Ins,170,51,26,5,88
+Prince George's,Board of Education,009,NON,Erica K. Bennett,23008,8662,4862,799,8685
+Prince George's,Board of Education,009,NON,Chandrai CJ Jackson-Saunders,19036,7781,3544,655,7056
+Prince George's,Board of Education,009,,Other Write-Ins,273,92,36,10,135
+Prince George's,Ballot Question 1,,,Yes,260366,83656,54518,16115,106077
+Prince George's,Ballot Question 1,,,No,29684,8463,6329,1575,13317
+Prince George's,Ballot Question 2,,,Yes,236062,77314,50451,14121,94176
+Prince George's,Ballot Question 2,,,No,51541,14779,9045,3177,24540
+Prince George's,Ballot Question 3,,,Yes,249683,80523,53076,15212,100872
+Prince George's,Ballot Question 3,,,No,49379,13999,9193,3083,23104
+Prince George's,Ballot Question A,,,Yes,220559,72250,48699,12603,87007
+Prince George's,Ballot Question A,,,No,74540,21020,13609,4577,35334
+Prince George's,Ballot Question B,,,Yes,219283,70338,46184,12739,90022
+Prince George's,Ballot Question B,,,No,67887,21740,13419,3748,28980
+Prince George's,Ballot Question C,,,Yes,238662,78456,51615,13358,95233
+Prince George's,Ballot Question C,,,No,44390,12696,7126,2873,21695
+Prince George's,Ballot Question D,,,Yes,226649,72407,46830,13833,93579
+Prince George's,Ballot Question D,,,No,65998,20457,14687,3153,27701
+Prince George's,Ballot Question E,,,Yes,258742,83320,54906,15115,105401
+Prince George's,Ballot Question E,,,No,35042,9957,6923,1923,16239
+Prince George's,Ballot Question F,,,Yes,238907,78458,50268,13793,96388
+Prince George's,Ballot Question F,,,No,45272,13018,8126,2455,21673
+Prince George's,Ballot Question G,,,Yes,252397,82162,53771,14468,101996
+Prince George's,Ballot Question G,,,No,33368,9614,5472,1866,16416
+Prince George's,Ballot Question H,,,Yes,215716,71537,46524,12392,85263
+Prince George's,Ballot Question H,,,No,69105,19907,12734,3936,32528
+Prince George's,Ballot Question I,,,Yes,257107,82655,54658,15058,104736
+Prince George's,Ballot Question I,,,No,39565,11190,7996,2180,18199
+Prince George's,Ballot Question J,,,Yes,260385,83658,55847,15122,105758
+Prince George's,Ballot Question J,,,No,35246,9939,6578,2016,16713
+Queen Anne's,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,8503,2920,2173,284,3126
+Queen Anne's,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,15291,4837,1247,290,8917
+Queen Anne's,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,481,123,77,9,272
+Queen Anne's,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,407,105,56,12,234
+Queen Anne's,Governor / Lt. Governor,,,Other Write-Ins,59,13,11,0,35
+Queen Anne's,Comptroller,,DEM,Brooke Elizabeth Lierman,9466,3158,2318,306,3684
+Queen Anne's,Comptroller,,REP,Sonya Dunn,14739,4700,1212,272,8555
+Queen Anne's,Comptroller,,,Other Write-Ins,12,6,0,0,6
+Queen Anne's,Attorney General,,DEM,Anthony G. Brown,9562,3159,2372,313,3718
+Queen Anne's,Attorney General,,REP,"James B. Rutledge, III",14868,4743,1186,277,8662
+Queen Anne's,Attorney General,,,Other Write-Ins,16,7,0,1,8
+Queen Anne's,U.S. Congress,01,DEM,Dan Schwartz,10383,3405,2442,324,4212
+Queen Anne's,U.S. Congress,01,REP,Andy Harris,14151,4558,1131,267,8195
+Queen Anne's,U.S. Congress,01,UNA,Edward Shlikas,12,3,1,1,7
+Queen Anne's,U.S. Congress,01,,Other Write-Ins,38,15,2,0,21
+Queen Anne's,State Senator,36,DEM,Nivek Johnson,8892,2959,2163,289,3481
+Queen Anne's,State Senator,36,REP,Steve Hershey,15315,4912,1330,281,8792
+Queen Anne's,State Senator,36,,Other Write-Ins,15,2,2,0,11
+Queen Anne's,House of Delegates,36,DEM,Nevin Crouse (Caroline County),7346,2479,1857,235,2775
+Queen Anne's,House of Delegates,36,DEM,Michelle Ravert (Cecil County),7151,2430,1851,227,2643
+Queen Anne's,House of Delegates,36,DEM,Crystal Woodward (Queen Anne's County),9502,3144,2255,300,3803
+Queen Anne's,House of Delegates,36,REP,Steve Arentz (Queen Anne's County),15340,4934,1371,283,8752
+Queen Anne's,House of Delegates,36,REP,Jeff Ghrist (Caroline County),12067,4049,1042,190,6786
+Queen Anne's,House of Delegates,36,REP,Jay A. Jacobs (Kent County),12574,4101,1127,214,7132
+Queen Anne's,House of Delegates,36,,Other Write-Ins,37,11,0,0,26
+Queen Anne's,County Commissioner At Large,,DEM,Liz Filter,9262,3074,2211,290,3687
+Queen Anne's,County Commissioner At Large,,REP,Jim Moran,15056,4822,1310,271,8653
+Queen Anne's,County Commissioner At Large,,,Other Write-Ins,29,14,1,0,14
+Queen Anne's,County Commissioner,001,REP,Jack Wilson,17572,5600,1704,341,9927
+Queen Anne's,County Commissioner,001,,Other Write-Ins,589,211,102,13,263
+Queen Anne's,County Commissioner,002,DEM,Andrea Alduino,9139,3058,2148,285,3648
+Queen Anne's,County Commissioner,002,REP,Patrick McLaughlin,14708,4723,1226,248,8511
+Queen Anne's,County Commissioner,002,,Other Write-Ins,16,8,1,0,7
+Queen Anne's,County Commissioner,003,REP,Barry Donadio,14216,4572,1258,259,8127
+Queen Anne's,County Commissioner,003,UNA,"Lamont D. Wright, Sr.",7587,2541,1510,197,3339
+Queen Anne's,County Commissioner,003,,Other Write-Ins,118,55,11,0,52
+Queen Anne's,County Commissioner,004,REP,Chris Corchiarino,17336,5539,1623,332,9842
+Queen Anne's,County Commissioner,004,,Other Write-Ins,507,198,82,9,218
+Queen Anne's,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,15976,5334,2197,351,8094
+Queen Anne's,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,3499,1154,319,92,1934
+Queen Anne's,State's Attorney,,REP,Lance G. Richardson,18499,5985,1869,356,10289
+Queen Anne's,State's Attorney,,,Other Write-Ins,411,155,61,8,187
+Queen Anne's,Clerk Circuit Court,,REP,Katherine Beane Hager,18027,5795,1785,346,10101
+Queen Anne's,Clerk Circuit Court,,,Other Write-Ins,367,139,60,7,161
+Queen Anne's,Register of Wills,,REP,Laura Nan Cook,18122,5843,1864,341,10074
+Queen Anne's,Register of Wills,,,Other Write-Ins,364,131,58,8,167
+Queen Anne's,Judge Orphans' Court,,DEM,Don McKeough,7746,2677,1938,240,2891
+Queen Anne's,Judge Orphans' Court,,DEM,Barry A. Schwartz,8341,2849,2019,257,3216
+Queen Anne's,Judge Orphans' Court,,DEM,Jeff H. Starling,7638,2643,1953,233,2809
+Queen Anne's,Judge Orphans' Court,,REP,Kimberly Jean Cascia,13465,4475,1232,223,7535
+Queen Anne's,Judge Orphans' Court,,REP,"John T. McQueeney, Jr.",12981,4311,1082,216,7372
+Queen Anne's,Judge Orphans' Court,,REP,Laurie J. Plemons,12241,4090,1059,203,6889
+Queen Anne's,Judge Orphans' Court,,,Other Write-Ins,31,11,1,0,19
+Queen Anne's,Sheriff,,REP,Gary Hofmann,19477,6238,2191,399,10649
+Queen Anne's,Sheriff,,,Other Write-Ins,439,145,69,7,218
+Queen Anne's,Board of Ed at Large,,NON,Linda Kohler,9678,3210,1614,225,4629
+Queen Anne's,Board of Ed at Large,,NON,"Mark Wade, Jr.",8173,2567,795,153,4658
+Queen Anne's,Board of Ed at Large,,,Other Write-Ins,180,68,15,7,90
+Queen Anne's,Board of Education,001,NON,Shannon Long Bent,9404,3015,1596,216,4577
+Queen Anne's,Board of Education,001,NON,Chris Blanton,7540,2484,616,143,4297
+Queen Anne's,Board of Education,001,,Other Write-Ins,157,55,20,4,78
+Queen Anne's,Ballot Question 1,,,Yes,14261,4479,2477,406,6899
+Queen Anne's,Ballot Question 1,,,No,9069,3150,813,144,4962
+Queen Anne's,Ballot Question 2,,,Yes,11648,3689,2258,333,5368
+Queen Anne's,Ballot Question 2,,,No,11323,3823,993,208,6299
+Queen Anne's,Ballot Question 3,,,Yes,8135,2713,1828,285,3309
+Queen Anne's,Ballot Question 3,,,No,15766,5134,1380,277,8975
+Saint Mary's,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,17412,5920,4386,648,6458
+Saint Mary's,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,22923,7651,2062,399,12811
+Saint Mary's,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,910,241,174,56,439
+Saint Mary's,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1075,345,164,48,518
+Saint Mary's,Governor / Lt. Governor,,,Other Write-Ins,68,17,14,0,37
+Saint Mary's,Comptroller,,DEM,Brooke Elizabeth Lierman,19139,6430,4643,707,7359
+Saint Mary's,Comptroller,,REP,Sonya Dunn,22313,7528,2011,400,12374
+Saint Mary's,Comptroller,,,Other Write-Ins,34,9,6,0,19
+Saint Mary's,Attorney General,,DEM,Anthony G. Brown,19527,6504,4761,735,7527
+Saint Mary's,Attorney General,,REP,"James B. Rutledge, III",22617,7639,2041,402,12535
+Saint Mary's,Attorney General,,,Other Write-Ins,38,8,6,0,24
+Saint Mary's,U.S. Congress,05,DEM,Adrian Boafo,19015,6337,4644,682,7352
+Saint Mary's,U.S. Congress,05,REP,Chris Chaffee,22822,7723,2077,404,12618
+Saint Mary's,U.S. Congress,05,OTH,Mildred Marie Hall,17,4,5,1,7
+Saint Mary's,U.S. Congress,05,,Other Write-Ins,175,56,59,0,60
+Saint Mary's,State Senator,29,DEM,Chuck Borges,18642,6252,4493,667,7230
+Saint Mary's,State Senator,29,REP,Jack Bailey,23599,7938,2316,415,12930
+Saint Mary's,State Senator,29,,Other Write-Ins,38,8,4,1,25
+Saint Mary's,House of Delegates,29A,DEM,Jennifer Lynn Clancy,6324,2130,1636,187,2371
+Saint Mary's,House of Delegates,29A,REP,Matt Morgan,11709,4201,1025,193,6290
+Saint Mary's,House of Delegates,29A,,Other Write-Ins,7,4,0,0,3
+Saint Mary's,House of Delegates,29B,DEM,Adrianne M. Mathis,7973,2766,1687,301,3219
+Saint Mary's,House of Delegates,29B,REP,BJ Hall,5379,1660,555,100,3064
+Saint Mary's,House of Delegates,29B,,Other Write-Ins,14,5,3,0,6
+Saint Mary's,House of Delegates,29C,DEM,Shaara Watts,4094,1323,1118,111,1542
+Saint Mary's,House of Delegates,29C,REP,Todd B. Morgan,6657,2097,781,93,3686
+Saint Mary's,House of Delegates,29C,,Other Write-Ins,28,7,6,0,15
+Saint Mary's,Pres County Commission,,DEM,AnnMarie Abell,19217,6461,4607,662,7487
+Saint Mary's,Pres County Commission,,REP,Roy H. Alvey,22868,7723,2181,402,12562
+Saint Mary's,Pres County Commission,,,Other Write-Ins,34,4,4,0,26
+Saint Mary's,County Commissioner,001,DEM,Sheila Milburn,17911,6040,4311,653,6907
+Saint Mary's,County Commissioner,001,REP,Eric Scott Colvin,24105,8103,2446,415,13141
+Saint Mary's,County Commissioner,001,,Other Write-Ins,23,5,4,0,14
+Saint Mary's,County Commissioner,002,DEM,Brandon Russell,19928,6662,4686,678,7902
+Saint Mary's,County Commissioner,002,REP,Tom Phelan,22044,7474,2088,388,12094
+Saint Mary's,County Commissioner,002,,Other Write-Ins,21,7,2,0,12
+Saint Mary's,County Commissioner,003,DEM,Joshua Kyte,17351,5876,4214,590,6671
+Saint Mary's,County Commissioner,003,REP,John O'Connor,18322,6148,1686,346,10142
+Saint Mary's,County Commissioner,003,UNA,"Mike Alderson, Jr.",6225,2082,848,124,3171
+Saint Mary's,County Commissioner,003,,Other Write-Ins,30,13,4,0,13
+Saint Mary's,County Commissioner,004,DEM,Ryan B. Daniels,19776,6611,4631,660,7874
+Saint Mary's,County Commissioner,004,REP,Scott R. Ostrow,21990,7448,2098,391,12053
+Saint Mary's,County Commissioner,004,REP,Darryl Randall,69,29,11,0,29
+Saint Mary's,County Commissioner,004,,Other Write-Ins,33,6,5,0,22
+Saint Mary's,Judge Circuit Court,Saint Mary's County Circuit Court 07,JUD,Kevin R. Hill,31679,10794,4858,716,15311
+Saint Mary's,Judge Circuit Court,Saint Mary's County Circuit Court 07,,Other Write-Ins,500,168,55,17,260
+Saint Mary's,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,29157,10062,4710,649,13736
+Saint Mary's,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,5801,1990,565,178,3068
+Saint Mary's,Treasurer,,REP,Christy Kelly,31363,10667,3945,644,16107
+Saint Mary's,Treasurer,,,Other Write-Ins,1079,397,176,40,466
+Saint Mary's,State's Attorney,,REP,Jaymi Sterling,32335,11025,4190,648,16472
+Saint Mary's,State's Attorney,,,Other Write-Ins,1028,343,169,48,468
+Saint Mary's,Clerk Circuit Court,,REP,Debbie Mills Burch,31377,10699,3890,632,16156
+Saint Mary's,Clerk Circuit Court,,,Other Write-Ins,847,303,157,40,347
+Saint Mary's,Register of Wills,,REP,Phyllis A. Superior,31047,10612,3846,622,15967
+Saint Mary's,Register of Wills,,,Other Write-Ins,830,280,157,40,353
+Saint Mary's,Judge Orphans' Court,,DEM,Curtis J. King,18822,6440,4436,617,7329
+Saint Mary's,Judge Orphans' Court,,REP,"Albert ""Allie"" Babcock",18827,6904,2174,280,9469
+Saint Mary's,Judge Orphans' Court,,REP,Bill Mattingly,22302,8044,2553,307,11398
+Saint Mary's,Judge Orphans' Court,,REP,Michael R. White,17717,6612,2018,242,8845
+Saint Mary's,Judge Orphans' Court,,,Other Write-Ins,461,203,77,9,172
+Saint Mary's,Sheriff,,DEM,Carl Sturgis,15551,5209,3643,589,6110
+Saint Mary's,Sheriff,,REP,Steve A. Hall,26179,8844,3012,461,13862
+Saint Mary's,Sheriff,,,Other Write-Ins,55,13,5,1,36
+Saint Mary's,Board of Education,001,NON,Dorothy Andrews,14840,5305,1966,318,7251
+Saint Mary's,Board of Education,001,NON,Liz Cooper,18319,5998,3190,439,8692
+Saint Mary's,Board of Education,001,,Other Write-Ins,323,94,30,11,188
+Saint Mary's,Board of Education,003,NON,Kim D. Summers,29929,10206,4305,632,14786
+Saint Mary's,Board of Education,003,,Other Write-Ins,441,139,67,27,208
+Saint Mary's,Ballot Question 1,,,Yes,26131,8427,4945,828,11931
+Saint Mary's,Ballot Question 1,,,No,14472,5233,1410,259,7570
+Saint Mary's,Ballot Question 2,,,Yes,21267,7065,4341,647,9214
+Saint Mary's,Ballot Question 2,,,No,18918,6487,1952,417,10062
+Saint Mary's,Ballot Question 3,,,Yes,17505,5847,3820,627,7211
+Saint Mary's,Ballot Question 3,,,No,23155,7913,2361,436,12445
+Somerset,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,2979,712,519,348,1400
+Somerset,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,4351,1193,382,88,2688
+Somerset,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,87,23,7,5,52
+Somerset,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,178,35,21,12,110
+Somerset,Governor / Lt. Governor,,,Other Write-Ins,6,4,0,0,2
+Somerset,Comptroller,,DEM,Brooke Elizabeth Lierman,3265,766,568,355,1576
+Somerset,Comptroller,,REP,Sonya Dunn,4196,1160,356,91,2589
+Somerset,Comptroller,,,Other Write-Ins,4,2,0,1,1
+Somerset,Attorney General,,DEM,Anthony G. Brown,3280,769,572,363,1576
+Somerset,Attorney General,,REP,"James B. Rutledge, III",4250,1185,351,93,2621
+Somerset,Attorney General,,,Other Write-Ins,3,2,1,0,0
+Somerset,U.S. Congress,01,DEM,Dan Schwartz,3141,786,561,167,1627
+Somerset,U.S. Congress,01,REP,Andy Harris,4261,1177,379,91,2614
+Somerset,U.S. Congress,01,UNA,Edward Shlikas,4,0,1,0,3
+Somerset,U.S. Congress,01,,Other Write-Ins,4,1,0,0,3
+Somerset,State Senator,38,DEM,Lino V. Cressotti,2703,687,497,134,1385
+Somerset,State Senator,38,REP,Mary Beth Carozza,4673,1277,440,109,2847
+Somerset,State Senator,38,,Other Write-Ins,5,2,0,0,3
+Somerset,House of Delegates,38A,DEM,Shelley Johnson,2969,740,532,142,1555
+Somerset,House of Delegates,38A,REP,"C. L. Marshall, III",4402,1223,399,95,2685
+Somerset,House of Delegates,38A,,Other Write-Ins,2,0,0,1,1
+Somerset,County Commissioner,001,DEM,"Craig N. Mathies, Sr.",798,194,96,36,472
+Somerset,County Commissioner,001,,Other Write-Ins,33,6,1,0,26
+Somerset,County Commissioner,002,REP,Darryl K. Webster,735,219,68,15,433
+Somerset,County Commissioner,002,,Other Write-Ins,50,15,6,1,28
+Somerset,County Commissioner,003,REP,Eldon S. Willing,1301,329,133,32,807
+Somerset,County Commissioner,003,,Other Write-Ins,67,15,9,1,42
+Somerset,County Commissioner,004,REP,Bryant C. Owens,1651,463,167,30,991
+Somerset,County Commissioner,004,,Other Write-Ins,37,11,8,0,18
+Somerset,County Commissioner,005,DEM,Randy Laird,756,179,119,19,439
+Somerset,County Commissioner,005,REP,Ricky Thomas,708,194,57,19,438
+Somerset,County Commissioner,005,,Other Write-Ins,1,0,0,0,1
+Somerset,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,5047,1337,624,265,2821
+Somerset,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,1428,341,105,101,881
+Somerset,State's Attorney,,REP,Wess Garner,5572,1492,536,157,3387
+Somerset,State's Attorney,,,Other Write-Ins,180,37,28,8,107
+Somerset,Clerk Circuit Court,,REP,"Charles T. Horner, Sr.",5733,1545,578,165,3445
+Somerset,Clerk Circuit Court,,,Other Write-Ins,163,37,24,6,96
+Somerset,Register of Wills,,REP,Keith B. Ward,5641,1516,555,158,3412
+Somerset,Register of Wills,,,Other Write-Ins,137,29,22,6,80
+Somerset,Judge Orphans' Court,,REP,Kathleen L. Crossan,4013,1163,390,106,2354
+Somerset,Judge Orphans' Court,,REP,Libby Hall,4078,1187,386,100,2405
+Somerset,Judge Orphans' Court,,REP,Stephen Willing,4385,1264,407,115,2599
+Somerset,Judge Orphans' Court,,,Other Write-Ins,283,60,59,12,152
+Somerset,Sheriff,,REP,Ronald Howard,5621,1521,567,160,3373
+Somerset,Sheriff,,,Other Write-Ins,177,37,25,8,107
+Somerset,Board of Education,001,NON,Valentina Downing,525,122,61,16,326
+Somerset,Board of Education,001,NON,Sharyn Yuloff,350,96,35,12,207
+Somerset,Board of Education,001,,Other Write-Ins,8,1,1,1,5
+Somerset,Board of Education,003,NON,"James White, Jr.",757,226,99,23,409
+Somerset,Board of Education,003,NON,Samantha D. Windsor,736,164,81,19,472
+Somerset,Board of Education,003,,Other Write-Ins,20,4,2,1,13
+Somerset,Board of Education,005,NON,Vanessa F. Jones,498,114,57,12,315
+Somerset,Board of Education,005,NON,Ron Purnell,807,225,87,22,473
+Somerset,Board of Education,005,,Other Write-Ins,6,0,2,0,4
+Somerset,Ballot Question 1,,,Yes,4371,1079,585,335,2372
+Somerset,Ballot Question 1,,,No,2579,725,247,73,1534
+Somerset,Ballot Question 2,,,Yes,3615,903,513,293,1906
+Somerset,Ballot Question 2,,,No,3292,894,294,119,1985
+Somerset,Ballot Question 3,,,Yes,2980,720,489,285,1486
+Somerset,Ballot Question 3,,,No,4225,1140,350,138,2597
+Talbot,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,8908,3374,2523,253,2758
+Talbot,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,9106,3307,979,128,4692
+Talbot,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,266,72,51,5,138
+Talbot,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,238,77,34,5,122
+Talbot,Governor / Lt. Governor,,,Other Write-Ins,49,23,11,1,14
+Talbot,Comptroller,,DEM,Brooke Elizabeth Lierman,9366,3532,2581,266,2987
+Talbot,Comptroller,,REP,Sonya Dunn,8846,3213,955,118,4560
+Talbot,Comptroller,,,Other Write-Ins,10,3,2,0,5
+Talbot,Attorney General,,DEM,Anthony G. Brown,9494,3530,2649,272,3043
+Talbot,Attorney General,,REP,"James B. Rutledge, III",8950,3274,979,120,4577
+Talbot,Attorney General,,,Other Write-Ins,10,3,1,0,6
+Talbot,U.S. Congress,01,DEM,Dan Schwartz,10203,3735,2772,276,3420
+Talbot,U.S. Congress,01,REP,Andy Harris,8408,3139,899,115,4255
+Talbot,U.S. Congress,01,UNA,Edward Shlikas,1,0,0,0,1
+Talbot,U.S. Congress,01,,Other Write-Ins,24,7,2,0,15
+Talbot,State Senator,37,DEM,Katie G. Clendaniel,8258,3112,2323,246,2577
+Talbot,State Senator,37,REP,Johnny Mautz,10395,3769,1323,144,5159
+Talbot,State Senator,37,,Other Write-Ins,3,0,1,0,2
+Talbot,House of Delegates,37B,DEM,Edmund J. Barrett,8170,3087,2361,225,2497
+Talbot,House of Delegates,37B,DEM,Michele W. Johnson,8674,3263,2454,233,2724
+Talbot,House of Delegates,37B,REP,Chris Adams,8612,3231,993,106,4282
+Talbot,House of Delegates,37B,REP,Tom Hutchinson,9106,3374,1075,116,4541
+Talbot,House of Delegates,37B,,Other Write-Ins,8,2,3,0,3
+Talbot,County Council,,DEM,Michael Bibb,8032,3029,2287,217,2499
+Talbot,County Council,,DEM,Susan E. Delean-Botkin,8758,3268,2474,240,2776
+Talbot,County Council,,DEM,Marvin Foster,8283,3148,2326,213,2596
+Talbot,County Council,,DEM,Pete Lesher,9526,3623,2624,230,3049
+Talbot,County Council,,DEM,Brian R. Naranjo,8209,3107,2356,204,2542
+Talbot,County Council,,REP,"Chuck F. Callahan, III",8990,3344,1089,118,4439
+Talbot,County Council,,REP,Frank Gunsallus,8232,3006,939,109,4178
+Talbot,County Council,,REP,Christian MacKendrick,7836,2944,891,94,3907
+Talbot,County Council,,REP,Dave Stepp,8477,3208,954,99,4216
+Talbot,County Council,,REP,Wade Strickland,8333,3144,939,102,4148
+Talbot,County Council,,,Other Write-Ins,72,32,12,3,25
+Talbot,Judge Circuit Court,Talbot County Circuit Court 02,JUD,Philip T. Cronan,14292,5332,2657,280,6023
+Talbot,Judge Circuit Court,Talbot County Circuit Court 02,,Other Write-Ins,140,42,19,3,76
+Talbot,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,13196,4969,2596,270,5361
+Talbot,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,1925,714,222,34,955
+Talbot,State's Attorney,,REP,Joseph Coale,12799,4779,1867,206,5947
+Talbot,State's Attorney,,,Other Write-Ins,411,161,81,10,159
+Talbot,Clerk Circuit Court,,REP,Kathi Dulin Duvall,13315,4974,2001,213,6127
+Talbot,Clerk Circuit Court,,,Other Write-Ins,289,115,52,10,112
+Talbot,Register of Wills,,DEM,"Patricia ""Patti"" E. Campen",13723,5134,2945,295,5349
+Talbot,Register of Wills,,,Other Write-Ins,248,74,18,3,153
+Talbot,Judge Orphans' Court,,DEM,Philip Carey Foster,8506,3157,2235,243,2871
+Talbot,Judge Orphans' Court,,REP,Michelle Ewing,9430,3637,1226,127,4440
+Talbot,Judge Orphans' Court,,REP,Elizabeth A. Ferguson,9309,3564,1253,124,4368
+Talbot,Judge Orphans' Court,,REP,Carol van Erven,8985,3510,1176,117,4182
+Talbot,Judge Orphans' Court,,,Other Write-Ins,174,71,24,4,75
+Talbot,Sheriff,,REP,Joe Gamble,13487,4988,2126,234,6139
+Talbot,Sheriff,,,Other Write-Ins,381,163,78,7,133
+Talbot,Board of Education,001,NON,Xavier A. Rahim,901,381,132,22,366
+Talbot,Board of Education,001,,Other Write-Ins,27,12,0,1,14
+Talbot,Board of Education,003,NON,Amy R. Dodson,1436,621,377,24,414
+Talbot,Board of Education,003,NON,Anne F. Rosen,946,471,146,6,323
+Talbot,Board of Education,003,,Other Write-Ins,18,5,3,1,9
+Talbot,Board of Education,004,NON,Mike Butler,1625,552,151,10,912
+Talbot,Board of Education,004,NON,Emily L. Jackson,755,237,142,18,358
+Talbot,Board of Education,004,,Other Write-Ins,8,2,0,0,6
+Talbot,Board of Education,007,NON,Lisa Hayes,1259,307,167,20,765
+Talbot,Board of Education,007,NON,Kate Taylor Logan,1087,309,284,20,474
+Talbot,Board of Education,007,,Other Write-Ins,11,4,3,0,4
+Talbot,Ballot Question 1,,,Yes,10721,3815,2475,247,4184
+Talbot,Ballot Question 1,,,No,6423,2600,798,95,2930
+Talbot,Ballot Question 2,,,Yes,9570,3456,2334,236,3544
+Talbot,Ballot Question 2,,,No,7646,2950,966,118,3612
+Talbot,Ballot Question 3,,,Yes,7567,2811,2014,211,2531
+Talbot,Ballot Question 3,,,No,10543,3918,1379,158,5088
+Washington,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,20779,5438,5919,732,8690
+Washington,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,27383,7148,2728,408,17099
+Washington,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,1010,209,212,27,562
+Washington,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,1019,197,210,51,561
+Washington,Governor / Lt. Governor,,,Other Write-Ins,76,16,19,1,40
+Washington,Comptroller,,DEM,Brooke Elizabeth Lierman,22427,5774,6199,781,9673
+Washington,Comptroller,,REP,Sonya Dunn,26718,7001,2686,397,16634
+Washington,Comptroller,,,Other Write-Ins,36,10,5,2,19
+Washington,Attorney General,,DEM,Anthony G. Brown,22605,5806,6282,805,9712
+Washington,Attorney General,,REP,"James B. Rutledge, III",27282,7112,2795,403,16972
+Washington,Attorney General,,,Other Write-Ins,38,9,6,2,21
+Washington,U.S. Congress,06,DEM,April McClain Delaney,22164,5695,6223,763,9483
+Washington,U.S. Congress,06,REP,Robin Ficker,26236,6865,2576,377,16418
+Washington,U.S. Congress,06,GRN,Moshe Y. Landman,1372,305,249,43,775
+Washington,U.S. Congress,06,,Other Write-Ins,145,35,37,5,68
+Washington,State Senator,01,DEM,Ashley Emerick,4086,1137,1178,108,1663
+Washington,State Senator,01,REP,Mike McKay,8544,2374,824,113,5233
+Washington,State Senator,01,,Other Write-Ins,14,1,1,1,11
+Washington,State Senator,02,DEM,Eric Martin Van Buren,17221,4311,4590,629,7691
+Washington,State Senator,02,REP,Paul D. Corderman,19955,5099,2391,274,12191
+Washington,State Senator,02,,Other Write-Ins,41,16,9,0,16
+Washington,House of Delegates,01C,DEM,Seth Funk,4122,1145,1179,112,1686
+Washington,House of Delegates,01C,REP,Terry Baker,8478,2354,845,111,5168
+Washington,House of Delegates,01C,,Other Write-Ins,11,2,1,0,8
+Washington,House of Delegates,02A,DEM,John D. Leonard,10946,2685,3243,301,4717
+Washington,House of Delegates,02A,DEM,Brandon Thompson,10945,2682,3205,301,4757
+Washington,House of Delegates,02A,REP,William Valentine,14518,3570,1443,173,9332
+Washington,House of Delegates,02A,REP,William J. Wivell,14878,3664,1613,167,9434
+Washington,House of Delegates,02A,,Other Write-Ins,40,15,7,0,18
+Washington,House of Delegates,02B,DEM,Matthew J. Schindler,6532,1780,1579,283,2890
+Washington,House of Delegates,02B,REP,Brenda J. Thiam,3385,1012,449,74,1850
+Washington,House of Delegates,02B,,Other Write-Ins,22,9,2,0,11
+Washington,County Commissioner,,DEM,Jonathan Fish,18892,4856,5241,646,8149
+Washington,County Commissioner,,DEM,"Les McIntosh, Sr.",19307,5029,5276,664,8338
+Washington,County Commissioner,,DEM,Teri Pailen,15990,3942,4677,580,6791
+Washington,County Commissioner,,DEM,Lara A. Shepherd,21202,5486,5798,688,9230
+Washington,County Commissioner,,DEM,Dave Williams,19378,5030,5570,635,8143
+Washington,County Commissioner,,REP,John F. Barr,20867,5610,2545,309,12403
+Washington,County Commissioner,,REP,Charles Burkett,23542,6305,2455,334,14448
+Washington,County Commissioner,,REP,Jeffrey A. Cline,22075,5890,2588,325,13272
+Washington,County Commissioner,,REP,Randy Leatherman,24533,6550,2719,339,14925
+Washington,County Commissioner,,REP,Dan Young,24077,6434,2477,326,14840
+Washington,County Commissioner,,UNA,Taj Smith,10130,2783,1976,242,5129
+Washington,County Commissioner,,,Other Write-Ins,591,127,32,8,424
+Washington,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,34225,9128,6480,717,17900
+Washington,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,7164,1744,752,212,4456
+Washington,Treasurer,,REP,John McElroy,35205,9143,4732,639,20691
+Washington,Treasurer,,,Other Write-Ins,1424,390,304,49,681
+Washington,State's Attorney,,REP,Gina M. Cirincion,34997,9106,4823,636,20432
+Washington,State's Attorney,,,Other Write-Ins,1452,402,276,47,727
+Washington,Clerk Circuit Court,,REP,Kevin R. Tucker,35200,9185,4751,609,20655
+Washington,Clerk Circuit Court,,,Other Write-Ins,1149,327,226,40,556
+Washington,Register of Wills,,REP,Lacy M. Flook,35006,9126,4756,608,20516
+Washington,Register of Wills,,,Other Write-Ins,1172,342,242,39,549
+Washington,Judge Orphans' Court,,DEM,Mark P. Brugh,19445,5115,5484,665,8181
+Washington,Judge Orphans' Court,,DEM,Melinda S. Malott,21957,5704,6030,720,9503
+Washington,Judge Orphans' Court,,DEM,Shawn Perry,19306,5066,5314,666,8260
+Washington,Judge Orphans' Court,,REP,Paul D. Banister,23672,6305,2434,314,14619
+Washington,Judge Orphans' Court,,REP,Debra Breeding,24004,6383,2516,341,14764
+Washington,Judge Orphans' Court,,REP,Jim Nipps,23158,6286,2415,293,14164
+Washington,Judge Orphans' Court,,,Other Write-Ins,60,21,8,2,29
+Washington,Sheriff,,DEM,Junior P. McLeod,19991,5184,5324,699,8784
+Washington,Sheriff,,REP,Brian K. Albert,27783,7296,3195,388,16904
+Washington,Sheriff,,,Other Write-Ins,76,18,18,2,38
+Washington,Board of Education,,NON,Pieter Bickford,23245,6176,5406,449,11214
+Washington,Board of Education,,NON,Darrell E. Evans,16567,4701,2170,311,9385
+Washington,Board of Education,,NON,Mike Guessford,21430,5814,3007,400,12209
+Washington,Board of Education,,NON,Robin A. Merchant-Spickler,21278,5430,4884,479,10485
+Washington,Board of Education,,NON,Linda Murray,23472,6001,5194,561,11716
+Washington,Board of Education,,,Other Write-Ins,614,163,91,16,344
+Washington,Ballot Question 1,,,Yes,31924,8030,6722,859,16313
+Washington,Ballot Question 1,,,No,14362,3991,1628,217,8526
+Washington,Ballot Question 2,,,Yes,26491,6775,5954,721,13041
+Washington,Ballot Question 2,,,No,19547,5173,2307,353,11714
+Washington,Ballot Question 3,,,Yes,22072,5738,5593,721,10020
+Washington,Ballot Question 3,,,No,25769,6711,2750,370,15938
+Wicomico,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,16286,4902,3434,1060,6890
+Wicomico,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,16400,4244,1515,361,10280
+Wicomico,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,642,146,97,35,364
+Wicomico,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,848,194,110,40,504
+Wicomico,Governor / Lt. Governor,,,Other Write-Ins,54,14,9,3,28
+Wicomico,Comptroller,,DEM,Brooke Elizabeth Lierman,17863,5284,3643,1126,7810
+Wicomico,Comptroller,,REP,Sonya Dunn,15939,4124,1442,338,10035
+Wicomico,Comptroller,,,Other Write-Ins,21,6,2,2,11
+Wicomico,Attorney General,,DEM,Anthony G. Brown,18025,5314,3691,1156,7864
+Wicomico,Attorney General,,REP,"James B. Rutledge, III",16197,4204,1479,346,10168
+Wicomico,Attorney General,,,Other Write-Ins,21,5,2,2,12
+Wicomico,U.S. Congress,01,DEM,Dan Schwartz,18367,5467,3748,919,8233
+Wicomico,U.S. Congress,01,REP,Andy Harris,15770,4079,1489,323,9879
+Wicomico,U.S. Congress,01,UNA,Edward Shlikas,7,1,1,0,5
+Wicomico,U.S. Congress,01,,Other Write-Ins,63,23,7,0,33
+Wicomico,State Senator,37,DEM,Katie G. Clendaniel,7435,2237,1556,293,3349
+Wicomico,State Senator,37,REP,Johnny Mautz,6621,1656,566,136,4263
+Wicomico,State Senator,37,,Other Write-Ins,7,3,0,0,4
+Wicomico,State Senator,38,DEM,Lino V. Cressotti,8815,2635,1809,415,3956
+Wicomico,State Senator,38,REP,Mary Beth Carozza,10966,3029,1223,184,6530
+Wicomico,State Senator,38,,Other Write-Ins,13,1,2,0,10
+Wicomico,House of Delegates,37A,DEM,Sheree Sample-Hughes,5621,1705,931,205,2780
+Wicomico,House of Delegates,37A,,Other Write-Ins,223,51,5,2,165
+Wicomico,House of Delegates,37B,DEM,Edmund J. Barrett,2452,724,658,99,971
+Wicomico,House of Delegates,37B,DEM,Michele W. Johnson,2536,728,684,102,1022
+Wicomico,House of Delegates,37B,REP,Chris Adams,4010,1020,326,63,2601
+Wicomico,House of Delegates,37B,REP,Tom Hutchinson,3670,952,292,49,2377
+Wicomico,House of Delegates,37B,,Other Write-Ins,10,3,0,0,7
+Wicomico,House of Delegates,38A,DEM,Shelley Johnson,639,199,168,30,242
+Wicomico,House of Delegates,38A,REP,"C. L. Marshall, III",1087,349,102,19,617
+Wicomico,House of Delegates,38A,,Other Write-Ins,2,0,0,0,2
+Wicomico,House of Delegates,38B,DEM,Josh Hastings,8189,2611,1645,361,3572
+Wicomico,House of Delegates,38B,REP,Barry S. Beauchamp,5309,1558,649,85,3017
+Wicomico,House of Delegates,38B,,Other Write-Ins,14,3,3,1,7
+Wicomico,House of Delegates,38C,REP,Wayne A. Hartman,3698,755,279,60,2604
+Wicomico,House of Delegates,38C,,Other Write-Ins,110,24,17,4,65
+Wicomico,County Executive,,DEM,Ernest Davis,18251,5568,3665,852,8166
+Wicomico,County Executive,,REP,Julie M. Giordano,15485,3919,1485,312,9769
+Wicomico,County Executive,,,Other Write-Ins,51,13,5,1,32
+Wicomico,County Council,001,DEM,Shanie P. Shields,3409,1079,619,116,1595
+Wicomico,County Council,001,,Other Write-Ins,112,31,6,1,74
+Wicomico,County Council,002,DEM,Jim Adkins,2709,721,611,103,1274
+Wicomico,County Council,002,REP,James Winn,3670,805,275,59,2531
+Wicomico,County Council,002,,Other Write-Ins,4,1,0,1,2
+Wicomico,County Council,003,DEM,Habacuc Petion,1834,584,262,65,923
+Wicomico,County Council,003,REP,Tony Hilligoss,523,178,58,9,278
+Wicomico,County Council,003,,Other Write-Ins,4,1,0,0,3
+Wicomico,County Council,004,DEM,Erin Patterson,2713,965,620,110,1018
+Wicomico,County Council,004,REP,"Bobby Lee Leath, Jr.",2089,758,289,34,1008
+Wicomico,County Council,004,,Other Write-Ins,5,3,0,0,2
+Wicomico,County Council,005,DEM,Aaron C. Sadberry,2415,696,468,95,1156
+Wicomico,County Council,005,REP,Joe White,2785,803,300,57,1625
+Wicomico,County Council,005,,Other Write-Ins,6,0,1,0,5
+Wicomico,County Council,006,DEM,Sarah Ashley,2050,508,452,84,1006
+Wicomico,County Council,006,REP,"Michael ""Hooch"" Houck",3940,816,256,58,2810
+Wicomico,County Council,006,,Other Write-Ins,8,1,2,1,4
+Wicomico,County Council,007,DEM,Megan Outten,2284,660,530,109,985
+Wicomico,County Council,007,REP,Ross Evans,1655,467,175,19,994
+Wicomico,County Council,007,UNA,Joe Venosa,817,269,145,29,374
+Wicomico,County Council,007,,Other Write-Ins,4,1,0,0,3
+Wicomico,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,24215,6943,3818,813,12641
+Wicomico,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,5274,1466,450,177,3181
+Wicomico,State's Attorney,,REP,Jamie Dykes,24865,6858,3098,668,14241
+Wicomico,State's Attorney,,,Other Write-Ins,1411,467,208,62,674
+Wicomico,Clerk Circuit Court,,DEM,"James ""Bo"" McAllister",25717,7423,4272,953,13069
+Wicomico,Clerk Circuit Court,,,Other Write-Ins,824,174,34,13,603
+Wicomico,Register of Wills,,REP,Karen A. Lemon,25124,6962,3220,671,14271
+Wicomico,Register of Wills,,,Other Write-Ins,1111,372,157,54,528
+Wicomico,Judge Orphans' Court,,DEM,Melissa Pollitt Bright,17835,5536,3641,759,7899
+Wicomico,Judge Orphans' Court,,DEM,"Michael A. Hammond, Sr.",14626,4591,3119,622,6294
+Wicomico,Judge Orphans' Court,,DEM,Demetria Marshall,14120,4360,3024,641,6095
+Wicomico,Judge Orphans' Court,,REP,Jim Jester,14498,3974,1382,260,8882
+Wicomico,Judge Orphans' Court,,REP,John Sharpe,13871,3780,1331,259,8501
+Wicomico,Judge Orphans' Court,,,Other Write-Ins,269,71,12,3,183
+Wicomico,Sheriff,,DEM,Lana Foley,15854,4778,3150,767,7159
+Wicomico,Sheriff,,REP,Mike Lewis,17673,4611,1957,375,10730
+Wicomico,Sheriff,,,Other Write-Ins,129,57,11,4,57
+Wicomico,Board of Education,001,NON,Joyce Farrare,387,197,67,5,118
+Wicomico,Board of Education,001,,Other Write-Ins,326,93,50,10,173
+Wicomico,Board of Education,002,NON,Gene Malone,4616,1137,594,103,2782
+Wicomico,Board of Education,002,,Other Write-Ins,135,49,11,3,72
+Wicomico,Board of Education,003,NON,"Emanuel Fletcher, III",1274,421,163,41,649
+Wicomico,Board of Education,003,NON,"Howard F. Travers, Jr.",601,184,76,14,327
+Wicomico,Board of Education,003,,Other Write-Ins,49,15,1,1,32
+Wicomico,Board of Education,004,NON,Susan W. Beauchamp,2822,1017,471,78,1256
+Wicomico,Board of Education,004,NON,Seth C. Roberts,1099,414,217,36,432
+Wicomico,Board of Education,004,,Other Write-Ins,77,39,12,2,24
+Wicomico,Board of Education,005,NON,Stewart Soper,3495,980,471,100,1944
+Wicomico,Board of Education,005,,Other Write-Ins,151,55,9,5,82
+Wicomico,Board of Education,006,NON,Hanson W. Egerland,936,194,117,24,601
+Wicomico,Board of Education,006,NON,Bonnie H. Ennis,3724,823,452,87,2362
+Wicomico,Board of Education,006,,Other Write-Ins,62,18,7,1,36
+Wicomico,Board of Education,007,NON,Kenisha LeCole,1513,437,262,69,745
+Wicomico,Board of Education,007,NON,David Plotts,2448,756,416,60,1216
+Wicomico,Board of Education,007,,Other Write-Ins,42,17,8,0,17
+Wicomico,Ballot Question 1,,,Yes,22384,6097,3671,1145,11471
+Wicomico,Ballot Question 1,,,No,9696,2909,1010,244,5533
+Wicomico,Ballot Question 2,,,Yes,18963,5297,3372,970,9324
+Wicomico,Ballot Question 2,,,No,13141,3771,1307,411,7652
+Wicomico,Ballot Question 3,,,Yes,15476,4364,3026,930,7156
+Wicomico,Ballot Question 3,,,No,17423,4836,1659,455,10473
+Wicomico,Ballot Question A,,,Yes,25044,6970,4153,885,13036
+Wicomico,Ballot Question A,,,No,7447,2243,681,186,4337
+Wicomico,Ballot Question B,,,Yes,20420,5838,3506,757,10319
+Wicomico,Ballot Question B,,,No,11178,3210,1091,281,6596
+Wicomico,Ballot Question C,,,Yes,20125,5607,3353,752,10413
+Wicomico,Ballot Question C,,,No,11081,3328,1175,272,6306
+Wicomico,Ballot Question D,,,Yes,24108,6780,3975,827,12526
+Wicomico,Ballot Question D,,,No,7261,2225,579,199,4258
+Worcester,Governor / Lt. Governor,,DEM,Wes Moore and Aruna Miller,9190,1952,2417,472,4349
+Worcester,Governor / Lt. Governor,,REP,Dan Cox and Rob Krop,14566,2947,1501,380,9738
+Worcester,Governor / Lt. Governor,,GRN,Andy Ellis and Owen Silverman Andrews,392,53,61,17,261
+Worcester,Governor / Lt. Governor,,WCP,Cathy White and Cathy Permut,467,96,60,20,291
+Worcester,Governor / Lt. Governor,,,Other Write-Ins,30,8,8,0,14
+Worcester,Comptroller,,DEM,Brooke Elizabeth Lierman,10243,2144,2562,509,5028
+Worcester,Comptroller,,REP,Sonya Dunn,14004,2864,1418,365,9357
+Worcester,Comptroller,,,Other Write-Ins,14,2,1,0,11
+Worcester,Attorney General,,DEM,Anthony G. Brown,10300,2150,2590,506,5054
+Worcester,Attorney General,,REP,"James B. Rutledge, III",14224,2904,1471,377,9472
+Worcester,Attorney General,,,Other Write-Ins,10,1,1,0,8
+Worcester,U.S. Congress,01,DEM,Dan Schwartz,10732,2239,2626,523,5344
+Worcester,U.S. Congress,01,REP,Andy Harris,13980,2820,1482,362,9316
+Worcester,U.S. Congress,01,UNA,Edward Shlikas,5,0,0,0,5
+Worcester,U.S. Congress,01,,Other Write-Ins,30,9,5,1,15
+Worcester,State Senator,38,DEM,Lino V. Cressotti,8549,1806,2180,431,4132
+Worcester,State Senator,38,REP,Mary Beth Carozza,16109,3260,1898,435,10516
+Worcester,State Senator,38,,Other Write-Ins,15,5,1,0,9
+Worcester,House of Delegates,38A,DEM,Shelley Johnson,3540,481,727,178,2154
+Worcester,House of Delegates,38A,REP,"C. L. Marshall, III",4241,516,416,96,3213
+Worcester,House of Delegates,38A,,Other Write-Ins,6,1,0,0,5
+Worcester,House of Delegates,38C,REP,Wayne A. Hartman,12439,2933,1569,355,7582
+Worcester,House of Delegates,38C,,Other Write-Ins,385,124,69,19,173
+Worcester,County Commissioner,001,REP,Caryn Abbott,2113,164,238,56,1655
+Worcester,County Commissioner,001,,Other Write-Ins,162,21,26,5,110
+Worcester,County Commissioner,002,DEM,Roxie V. Dennis,1999,280,270,80,1369
+Worcester,County Commissioner,002,,Other Write-Ins,68,11,6,0,51
+Worcester,County Commissioner,003,REP,Eric Fiori,3093,743,367,81,1902
+Worcester,County Commissioner,003,,Other Write-Ins,82,28,9,1,44
+Worcester,County Commissioner,004,REP,Steve Green,2791,438,299,72,1982
+Worcester,County Commissioner,004,,Other Write-Ins,82,21,10,3,48
+Worcester,County Commissioner,005,DEM,Vicky A. Wallace,1688,464,543,72,609
+Worcester,County Commissioner,005,REP,Joe Schanno,2290,570,287,54,1379
+Worcester,County Commissioner,005,,Other Write-Ins,5,1,0,0,4
+Worcester,County Commissioner,006,REP,Lou H. Taylor,3092,751,404,75,1862
+Worcester,County Commissioner,006,,Other Write-Ins,116,25,24,4,63
+Worcester,County Commissioner,007,REP,Joseph M. Mitrecic,2606,656,394,88,1468
+Worcester,County Commissioner,007,,Other Write-Ins,83,22,20,5,36
+Worcester,Judge Circuit Court,Worcester County Circuit Court 01,JUD,Kristina Watkowski,17716,3626,2639,577,10874
+Worcester,Judge Circuit Court,Worcester County Circuit Court 01,,Other Write-Ins,251,58,26,6,161
+Worcester,Appeals Judge MD at Lrg,,JUD,Dan Friedman - Yes,17134,3568,2765,565,10236
+Worcester,Appeals Judge MD at Lrg,,JUD,Dan Friedman - No,3156,708,288,99,2061
+Worcester,State's Attorney,,REP,Kris Heiser,18152,3663,2251,542,11696
+Worcester,State's Attorney,,,Other Write-Ins,556,146,77,23,310
+Worcester,Clerk Circuit Court,,REP,Susan Richardson Braniecki,18362,3727,2281,544,11810
+Worcester,Clerk Circuit Court,,,Other Write-Ins,436,103,65,17,251
+Worcester,Register of Wills,,REP,Terri Delaney Westcott,18281,3723,2284,543,11731
+Worcester,Register of Wills,,,Other Write-Ins,385,95,63,16,211
+Worcester,Judge Orphans' Court,,DEM,Martin A. Radinsky,10144,2161,2500,485,4998
+Worcester,Judge Orphans' Court,,REP,Mary F. Burgess,13066,2775,1590,348,8353
+Worcester,Judge Orphans' Court,,REP,Cheryl K. Jacobs,11873,2606,1601,325,7341
+Worcester,Judge Orphans' Court,,REP,"John Simms, III",11709,2505,1363,285,7556
+Worcester,Judge Orphans' Court,,,Other Write-Ins,179,53,25,1,100
+Worcester,Sheriff,,REP,Matt Crisafulli,18381,3711,2362,571,11737
+Worcester,Sheriff,,,Other Write-Ins,430,107,67,21,235
+Worcester,Board of Education,001,NON,Caroline H. Bloxom,1326,111,222,40,953
+Worcester,Board of Education,001,NON,Glen Ennis,1481,130,176,49,1126
+Worcester,Board of Education,001,,Other Write-Ins,6,1,0,0,5
+Worcester,Board of Education,004,NON,"Frederick D. Grant, Sr.",2517,404,305,68,1740
+Worcester,Board of Education,004,,Other Write-Ins,49,9,6,0,34
+Worcester,Board of Education,006,NON,Kathy Cater,1616,418,293,54,851
+Worcester,Board of Education,006,NON,Jackie Cutlip,1906,452,219,42,1193
+Worcester,Board of Education,006,,Other Write-Ins,14,3,1,1,9
+Worcester,Board of Education,007,NON,Todd A. Ferrante,2435,637,425,94,1279
+Worcester,Board of Education,007,,Other Write-Ins,37,9,10,0,18
+Worcester,Ballot Question 1,,,Yes,14111,2816,2678,588,8029
+Worcester,Ballot Question 1,,,No,8670,1958,974,211,5527
+Worcester,Ballot Question 2,,,Yes,11893,2422,2468,497,6506
+Worcester,Ballot Question 2,,,No,10648,2318,1113,287,6930
+Worcester,Ballot Question 3,,,Yes,9111,1904,2100,429,4678
+Worcester,Ballot Question 3,,,No,14449,2971,1535,393,9550

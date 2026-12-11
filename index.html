@@ -11,17 +11,59 @@
 </head>
 
 <body>
-    <div class="container"> <!-- Centers content and sets max width -->
+    <!-- The scrolling text -->
+    <div class="scrolling-container">
         <h1>Assignment 3</h1>
-        <div id="vis"></div>
+        <div class="sticky-chart">
+            <svg id="vis" viewBox="0 0 640 440"></svg>
+        </div>
+        <div class="steps" id="steps">
+            <div class="step on" data-view="map">
+                <h2>Start with the ballot map</h2>
+                <p>Counties are laid out geographically. The color shows majority, but does it show the full picture?.
+                </p>
+            </div>
+            <div class="step" data-view="pca">
+                <h2>Apply PCA</h2>
+                <p>Same counties, but positioned by their voting patterns using PCA to squash the data into two
+                    dimensions.</p>
+            </div>
+            <div class="step" data-view="ring">
+                <h2>Add an overlay</h2>
+                <p>Larger rings highlight counties with very high turnout or population density. This addes more
+                    information.
+                </p>
+            </div>
+        </div>
     </div>
 
-    <!-- Load D3.js -->
+    <!-- Navigation Bar -->
+    <div class="nav-bar">
+        <button id="btn-prev" class="nav-btn">Back</button>
+        <div class="dots" id="dots">
+            <!-- dots in js -->
+        </div>
+        <button id="btn-next" class="nav-btn">Next</button>
+    </div>
+
+    <!-- Clickable chart -->
+    <div class="click-section">
+        <!-- <h2>Click to explore</h2> -->
+        <div class="click-chart-container">
+            <svg id="vis2" viewBox="0 0 640 440"></svg>
+        </div>
+        <p id="text2" class="click-box">Click the chart (or this text) to begin.</p>
+    </div>
+
+
+
+    <!-- Load D3.js /  Libraries -->
     <script src="https://d3js.org/d3.v7.min.js"></script>
     <script src="https://d3js.org/d3-scale-chromatic.v1.min.js"></script>
     <script src="https://d3js.org/d3-geo-projection.v2.min.js"></script>
     <script src="https://unpkg.com/topojson-client@3"></script>
     <script src="https://unpkg.com/d3-simple-slider"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/numeric/1.2.6/numeric.min.js"></script>
     <script src="js/script.js"></script>
 </body>
 
