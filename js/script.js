@@ -12,6 +12,14 @@ const STATE_ID = {
     "SD": "46", "TN": "47", "TX": "48", "UT": "49", "VT": "50", "VA": "51", "WA": "53", "WV": "54", "WI": "55", "WY": "56"
 };
 
+const STATE_FULL = {
+    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "FL": "Florida", "GA": "Georgia",
+    "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland",
+    "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey",
+    "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina",
+    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming"
+};
+
 const chartWidth = 640, chartHeight = 440;
 const padding = 30;
 const duration = 800;
@@ -174,7 +182,7 @@ async function getData(stateCode) {
     const result = stateFeatures.map(f => {
         const key = cleanName(f.properties.name);
         const d = byName.get(key);
-        const totals = countyVotes.get(key) || { DEM: 0, REP: 0 }
+        const totals = countyVotes.get(key) || { DEM: 0, REP: 0 };
         return {
             ...f,
             name: f.properties.name,
@@ -194,7 +202,12 @@ function makeChart(sel, states, stateCode) {
     const svg = d3.select(sel);
     svg.selectAll("*").remove();
 
-    const projection = d3.geoAlbersUsa().fitSize([chartWidth, chartHeight], { type: "FeatureCollection", features: states });
+    const projection = d3
+        .geoAlbersUsa()
+        .fitExtent([[0, 28], [chartWidth, chartHeight]], {
+            type: "FeatureCollection",
+            features: states
+        });
     const path = d3.geoPath().projection(projection);
 
     const maxAbsPc1 = d3.max(states, d => Math.abs(d.pc1)) || 0.1;
@@ -213,7 +226,7 @@ function makeChart(sel, states, stateCode) {
     const caption = svg.append("text").attr("class", "caption").attr("x", chartWidth / 2).attr("y", 16);
 
     // map tooltip
-    const tooltipId = `${sel.slice(1)}-county-tooltip`
+    const tooltipId = `${sel.slice(1)}-county-tooltip`;
     const tooltip = d3.select("body")
         .selectAll(`#${tooltipId}`)
         .data([null])
@@ -231,16 +244,22 @@ function makeChart(sel, states, stateCode) {
         .style("border-radius", "4px")
         .style("white-space", "pre-line");
 
+    const lowOpacity = 0.25;
+    let activeView = "map";
+    let countyOpacity = 0;
+    let scatterOpacity = 0;
+    let ringsOpacity = 0;
+
     const countyPaths = gMap.selectAll("path").data(states).join("path")
         .attr("class", "county").attr("d", path).attr("fill", d => color(d.pc1))
         .attr("stroke", "#0b0f12").attr("stroke-width", 0.5).attr("opacity", 1);
 
-    // d3 tooltip code
+    // County map hover events
     countyPaths
         .on("mouseenter", (event, d) => {
-            tooltip
-                .style("opacity", 1)
-                .text(`${d.name}\nDEM: ${d.demVotes.toLocaleString()}\nREP: ${d.repVotes.toLocaleString()}`);
+            d3.select(event.currentTarget).attr("opacity", 1);
+            tooltip.style("opacity", 1)
+                .text(`${d.name}\nPC1: ${d.pc1.toFixed(3)}\nDEM: ${d.demVotes.toLocaleString()}\nREP: ${d.repVotes.toLocaleString()}`);
         })
         .on("mousemove", event => {
             const node = tooltip.node();
@@ -249,7 +268,10 @@ function makeChart(sel, states, stateCode) {
 
             tooltip.style("left", `${left}px`).style("top", `${top}px`);
         })
-        .on("mouseleave", () => tooltip.style("opacity", 0));
+        .on("mouseleave", event => {
+            d3.select(event.currentTarget).attr("opacity", countyOpacity);
+            tooltip.style("opacity", 0);
+        });
 
     const positionTooltip = event => {
         const node = tooltip.node();
@@ -257,11 +279,6 @@ function makeChart(sel, states, stateCode) {
         const top = Math.max(8, Math.min(event.clientY + 14, window.innerHeight - node.offsetHeight - 8));
         tooltip.style("left", `${left}px`).style("top", `${top}px`);
     };
-
-    const lowOpacity = 0.25;
-    let activeView = "map";
-    let scatterOpacity = 0;
-    let ringsOpacity = 0;
 
     const bindTooltip = (selection, content, highlightOnHover = false) => selection
         .on("mouseenter", (event, d) => {
@@ -308,8 +325,8 @@ function makeChart(sel, states, stateCode) {
     gAxes.append("text").attr("transform", "rotate(-90)").attr("x", -chartHeight / 2).attr("y", 14).attr("text-anchor", "middle").attr("class", "axis-label").text("PC2 (secondary contrast)");
 
     const views = {
-        map: { axes: 0, rings: 0, caption: `${stateCode} — PC1 ` },
-        pca: { axes: 1, rings: 0, caption: "Counties in PC space" },
+        map: { axes: 0, rings: 0, caption: `${STATE_FULL[stateCode]} - PC1 ` },
+        pca: { axes: 1, rings: 0, caption: `${stateCode} counties in PC space` },
         ring: { axes: 1, rings: 1, caption: "Rings = magnitude of PC1 " },
     };
 
@@ -321,6 +338,7 @@ function makeChart(sel, states, stateCode) {
         activeView = name;
         const mapOpacity = v.axes ? 0 : 1;
         const dotOpacity = v.axes ? 1 : 0;
+        countyOpacity = mapOpacity ? lowOpacity : 0;
         gMap.style("pointer-events", mapOpacity ? "auto" : "none");
         gScatter.style("pointer-events", dotOpacity ? "auto" : "none");
         gScatterRings.style("pointer-events", v.rings ? "auto" : "none");
@@ -329,7 +347,7 @@ function makeChart(sel, states, stateCode) {
         ringsOpacity = v.rings ? lowOpacity : 0;
 
         if (isInit) {
-            gMap.selectAll("path").attr("opacity", mapOpacity);
+            gMap.selectAll("path").attr("opacity", countyOpacity);
             gScatter
                 .selectAll("circle")
                 .attr("opacity", scatterOpacity);
@@ -343,7 +361,7 @@ function makeChart(sel, states, stateCode) {
         }
 
         const t = d3.transition().duration(duration);
-        gMap.selectAll("path").transition(t).attr("opacity", mapOpacity);
+        gMap.selectAll("path").transition(t).attr("opacity", countyOpacity);
         gScatter
             .selectAll("circle")
             .transition(t)
@@ -422,21 +440,21 @@ async function loadState(stateCode) {
             text.style.opacity = 0;
             setTimeout(() => {
                 const label = clickOrder[ci] === "map" ? "Map View" : clickOrder[ci] === "pca" ? "PCA View" : "High-Margin Rings";
-                text.textContent = `${stateCode} — ${label} (click to toggle)`;
+                text.textContent = `${STATE_FULL[stateCode]} - ${label} (click to toggle)`;
                 text.style.opacity = 1;
             }, 250);
         };
 
         document.getElementById("vis2").onclick = advance;
         text.onclick = advance;
-        text.textContent = `Click the chart to explore ${stateCode}`;
+        text.textContent = `Click the chart to explore ${STATE_FULL[stateCode]}`;
         text.style.color = "#e8edf1";
 
     } catch (error) {
-        console.error(`Error loading ${stateCode}:`, error);
+        console.error(`Error loading ${STATE_FULL[stateCode]}:`, error);
         const text = document.getElementById("text2");
         if (text) {
-            text.textContent = `Data for ${stateCode} not found or malformed.`;
+            text.textContent = `Data for ${STATE_FULL[stateCode]} not found or malformed.`;
             text.style.color = "#ff4b72";
         }
     }

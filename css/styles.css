@@ -8,8 +8,6 @@ body {
     padding: 0;
 }
 
-
-
 /* --- Layout --- */
 .scrolling-container {
     display: grid;
@@ -26,6 +24,7 @@ body {
     text-align: center;
     font-size: 42px;
     margin: 0 0 20px 0;
+    color: #706f6f;
 }
 
 .sticky-chart {
@@ -78,8 +77,6 @@ body {
     font-size: 22px;
     line-height: 1.5;
 }
-
-
 
 /* --- Navigation Bar --- */
 
@@ -137,9 +134,6 @@ body {
     background: #ff4b72;
 }
 
-
-
-
 /* --- Click Section Layout --- */
 .click-section {
     max-width: 1000px;
@@ -192,14 +186,14 @@ body {
 }
 
 .caption {
-    fill: #e8edf1;
+    fill: #0b0f12;
     font-size: 16px;
     text-anchor: middle;
     font-weight: bold;
 }
 
 .axis-label {
-    fill: #92a1ae;
+    fill: #0b0f12;
     font-size: 14px;
     text-anchor: middle;
 }

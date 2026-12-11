@@ -63,7 +63,7 @@
 
     <!-- Clickable chart -->
     <div class="click-section">
-        <h2>Click to explore</h2>
+        <!-- <h2>Click to explore</h2> -->
         <div class="click-chart-container">
             <svg id="vis2" viewBox="0 0 640 440"></svg>
         </div>
@@ -78,14 +78,18 @@
         <p>
             Our visualization uses county-level election results from the
             November 3, 2026 General Election. The data comes from
-            <a href="https://github.com/openelections/openelections-data-md" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/openelections" target="_blank" rel="noopener noreferrer">
                 OpenElections
-            </a>, an open-source project that collects and standardizes
-            election results from across the United States.
+            </a>,
+            an open source project that collects and standardizes election
+            results from across the United States. Each state maintains its
+            own GitHub repository, so we gathered election data from the
+            individual repositories for the ten states included in our
+            visualization.
         </p>
 
         <p>
-            The dataset contains election results organized by county,
+            The datasets contain election results organized by county,
             political party, and office. For this project, we focus on
             Democratic and Republican vote totals across different election
             races. We calculate each party's share of the combined
@@ -101,15 +105,78 @@
             differences between counties.
         </p>
 
-        <h3>Data Source</h3>
+
+        <h3>Data Sources</h3>
         <p>
-            <a href="https://github.com/openelections/openelections-data-md/blob/main/2026/20261103__md__general__county.csv"
-                target="_blank" rel="noopener noreferrer">
-                OpenElections – Maryland 2026 General Election County Results
-            </a>
+            The election data was collected from the individual
+            OpenElections GitHub repositories for the ten states included
+            in our visualization:
         </p>
+
+        <ul>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-md" target="_blank"
+                    rel="noopener noreferrer">
+                    Maryland (MD)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-al" target="_blank"
+                    rel="noopener noreferrer">
+                    Alabama (AL)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-az" target="_blank"
+                    rel="noopener noreferrer">
+                    Arizona (AZ)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-mn" target="_blank"
+                    rel="noopener noreferrer">
+                    Minnesota (MN)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-ms" target="_blank"
+                    rel="noopener noreferrer">
+                    Mississippi (MS)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-ok" target="_blank"
+                    rel="noopener noreferrer">
+                    Oklahoma (OK)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-sc" target="_blank"
+                    rel="noopener noreferrer">
+                    South Carolina (SC)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-sd" target="_blank"
+                    rel="noopener noreferrer">
+                    South Dakota (SD)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-tx" target="_blank"
+                    rel="noopener noreferrer">
+                    Texas (TX)
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/openelections/openelections-data-wy" target="_blank"
+                    rel="noopener noreferrer">
+                    Wyoming (WY)
+                </a>
+            </li>
+        </ul>
+
     </div>
-    
 
     <!-- Load D3.js /  Libraries -->
     <script src="https://d3js.org/d3.v7.min.js"></script>
