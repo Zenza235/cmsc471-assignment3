@@ -1,0 +1,350 @@
+// Reference: https://www.jmlr.org/papers/volume11/journee10a/journee10a.pdf
+// https://theory.stanford.edu/~tim/s15/l/l8.pdf
+// Main PCA Refrence: https://www.geeksforgeeks.org/data-analysis/principal-component-analysis-pca/
+
+const STATE_LIST = ["MD"];
+
+const STATE_ID = {
+    "AL": "01", "AK": "02", "AZ": "04", "AR": "05", "CA": "06", "CO": "08", "CT": "09", "DE": "10", "FL": "12", "GA": "13",
+    "HI": "15", "ID": "16", "IL": "17", "IN": "18", "IA": "19", "KS": "20", "KY": "21", "LA": "22", "ME": "23", "MD": "24",
+    "MA": "25", "MI": "26", "MN": "27", "MS": "28", "MO": "29", "MT": "30", "NE": "31", "NV": "32", "NH": "33", "NJ": "34",
+    "NM": "35", "NY": "36", "NC": "37", "ND": "38", "OH": "39", "OK": "40", "OR": "41", "PA": "42", "RI": "44", "SC": "45",
+    "SD": "46", "TN": "47", "TX": "48", "UT": "49", "VT": "50", "VA": "51", "WA": "53", "WV": "54", "WI": "55", "WY": "56"
+};
+
+const chartWidth = 640, chartHeight = 440;
+const padding = 30;
+const duration = 800;
+
+let currentState = "MD";
+let usMapData = null;
+let usCountiesGeog = null;
+let currentVis = null;
+
+
+// PCA USING NUMERIC.JS
+
+function pcaTopK(X, k = 2) {
+    const n = X.length;
+    const m = X[0].length;
+
+    // GeeksforGeeks Step 2: Covariance Matrix (C = X^T * X / (n-1))
+    // numeric.dot handles the entire matrix multiplication at once
+    const Xt = numeric.transpose(X);
+    const C = numeric.dot(Xt, X);
+
+    // Divide by (n-1)
+    for (let i = 0; i < m; i++) {
+        for (let j = 0; j < m; j++) C[i][j] /= (n - 1);
+    }
+
+    // GeeksforGeeks Step 3: Find Principal Components
+    // numeric.eig computes all eigenvalues and eigenvectors
+    const eig = numeric.eig(C);
+
+    // Extract eigenvalues and eigenvectors
+    const values = eig.lambda.x;
+    const vectors = eig.E.x;
+
+    // Sort eigenvalues in descending order
+    const indices = Array.from(Array(values.length).keys())
+        .sort((a, b) => values[b] - values[a]);
+
+    const components = [];
+    for (let i = 0; i < k; i++) {
+        const idx = indices[i];
+        // Extract the eigenvector column for the top k eigenvalues
+        components.push(vectors.map(row => row[idx]));
+    }
+
+    // GeeksforGeeks Step 4: Project Data (Scores = X * Components)
+    const componentsT = numeric.transpose(components); // shape: (k, m)
+    const scores = numeric.dot(X, componentsT); // shape: (n, k)
+
+    return { components, scores };
+}
+
+
+// DATA CLEAN & PULLING
+
+function cleanName(name) {
+    if (!name) return "";
+    return name.toUpperCase()
+        .replace(/SAINT /g, "ST ")
+        .replace(/[^A-Z0-9]/g, "")
+        .replace(/COUNTY$/, "");
+}
+
+async function getData(stateCode) {
+    if (!usMapData) usMapData = await d3.json("https://cdn.jsdelivr.net/npm/us-atlas@3/counties-10m.json");
+    if (!usCountiesGeog) usCountiesGeog = topojson.feature(usMapData, usMapData.objects.counties).features;
+
+    const raw = await d3.csv(`./data/${stateCode.toLowerCase()}.csv`);
+    if (!raw.length) throw new Error(`CSV is empty or not found.`);
+
+    const countyMap = new Map();
+    let officeTotals = { DEM: {}, REP: {} };
+
+    raw.forEach(row => {
+        const party = row.party;
+        if (party !== "DEM" && party !== "REP") return;
+        if (!row.county || !row.office) return;
+
+        const cName = cleanName(row.county);
+        const office = row.office;
+        const votes = +row.votes;
+
+        if (!officeTotals[party][office]) officeTotals[party][office] = 0;
+        officeTotals[party][office] += votes;
+
+        if (!countyMap.has(cName)) countyMap.set(cName, {});
+        const cData = countyMap.get(cName);
+
+        if (!cData[office]) cData[office] = { DEM: 0, REP: 0, total: 0 };
+        cData[office][party] += votes;
+        cData[office].total += votes;
+    });
+
+    const offices = [...new Set(raw.map(r => r.office))].filter(Boolean);
+    const features = [];
+
+    offices.forEach(office => {
+        const demVotes = officeTotals.DEM[office] || 0;
+        const repVotes = officeTotals.REP[office] || 0;
+
+        if (demVotes > 0 || repVotes > 0) {
+            features.push({ office, party: "DEM" });
+            features.push({ office, party: "REP" });
+        }
+    });
+
+    const countyNames = [...countyMap.keys()];
+    const matrixX = countyNames.map(cName => {
+        const cData = countyMap.get(cName);
+        return features.map(({ office, party }) => {
+            const race = cData[office];
+            if (!race || race.total === 0) return 0;
+            return race[party] / race.total;
+        });
+    });
+
+    // GeeksforGeeks Step 1: Standardize the Data (Mean-Centering)
+    const featu_len = features.length;
+    const colMean = new Array(featu_len).fill(0);
+    matrixX.forEach(row => row.forEach((x, j) => { colMean[j] += x; }));
+    for (let j = 0; j < featu_len; j++) colMean[j] /= matrixX.length;
+    const Xc = matrixX.map(row => row.map((x, j) => x - colMean[j]));
+
+    const { scores } = pcaTopK(Xc, 2);
+
+    const byName = new Map();
+    countyNames.forEach((name, i) => {
+        byName.set(name, { pc1: scores[i][0], pc2: scores[i][1] });
+    });
+
+    const stateFeatures = usCountiesGeog.filter(f => f.id.startsWith(STATE_ID[stateCode]));
+
+    return stateFeatures.map(f => {
+        const key = cleanName(f.properties.name);
+        const d = byName.get(key);
+        return {
+            ...f,
+            name: f.properties.name,
+            pc1: d ? d.pc1 : 0,
+            pc2: d ? d.pc2 : 0,
+        };
+    });
+}
+
+// D3 RENDERING
+
+function makeChart(sel, states, stateCode) {
+    const svg = d3.select(sel);
+    svg.selectAll("*").remove();
+
+    const projection = d3.geoAlbersUsa().fitSize([chartWidth, chartHeight], { type: "FeatureCollection", features: states });
+    const path = d3.geoPath().projection(projection);
+
+    const maxAbsPc1 = d3.max(states, d => Math.abs(d.pc1)) || 0.1;
+    const maxAbsPc2 = d3.max(states, d => Math.abs(d.pc2)) || 0.1;
+
+    const px = d3.scaleLinear([-maxAbsPc1, maxAbsPc1], [padding + 40, chartWidth - padding - 40]);
+    const py = d3.scaleLinear([-maxAbsPc2, maxAbsPc2], [chartHeight - padding - 20, padding + 20]);
+    const pr = d3.scaleSqrt([0, maxAbsPc1], [5, 20]);
+
+    const color = d3.scaleSequential(d3.interpolateRdBu).domain([maxAbsPc1, -maxAbsPc1]);
+
+    const gMap = svg.append("g");
+    const gScatter = svg.append("g");
+    const gScatterRings = svg.append("g");
+    const gAxes = svg.append("g").attr("opacity", 0);
+    const caption = svg.append("text").attr("class", "caption").attr("x", chartWidth / 2).attr("y", 16);
+
+    gMap.selectAll("path").data(states).join("path")
+        .attr("class", "county").attr("d", path).attr("fill", d => color(d.pc1))
+        .attr("stroke", "#0b0f12").attr("stroke-width", 0.5).attr("opacity", 1);
+
+    gScatter.selectAll("circle").data(states).join("circle")
+        .attr("cx", d => px(d.pc1)).attr("cy", d => py(d.pc2)).attr("r", 6)
+        .attr("fill", d => color(d.pc1)).attr("stroke", "#0b0f12").attr("opacity", 0);
+
+    gScatterRings.selectAll("circle").data(states).join("circle")
+        .attr("cx", d => px(d.pc1)).attr("cy", d => py(d.pc2))
+        .attr("fill", "none").attr("stroke", "crimson").attr("stroke-width", 1.5).attr("r", 0).attr("opacity", 0);
+
+    const xAxis = d3.axisBottom(px).ticks(5).tickSizeOuter(0);
+    const yAxis = d3.axisLeft(py).ticks(5).tickSizeOuter(0);
+
+    gAxes.append("g").attr("class", "x-axis").attr("transform", `translate(0,${chartHeight - padding - 20})`).call(xAxis);
+    gAxes.append("g").attr("class", "y-axis").attr("transform", `translate(${padding + 40},0)`).call(yAxis);
+    gAxes.append("text").attr("x", chartWidth / 2).attr("y", chartHeight - 6).attr("text-anchor", "middle").attr("class", "axis-label").text("PC1 (partisan lean)");
+    gAxes.append("text").attr("transform", "rotate(-90)").attr("x", -chartHeight / 2).attr("y", 14).attr("text-anchor", "middle").attr("class", "axis-label").text("PC2 (secondary contrast)");
+
+    const views = {
+        map: { axes: 0, rings: 0, caption: `${stateCode} — PC1 ` },
+        pca: { axes: 1, rings: 0, caption: "Counties in PC space" },
+        ring: { axes: 1, rings: 1, caption: "Rings = magnitude of PC1 " },
+    };
+
+    function update(name, isInit = false) {
+        const v = views[name];
+        const mapOpacity = v.axes ? 0 : 1;
+        const dotOpacity = v.axes ? 1 : 0;
+
+        if (isInit) {
+            gMap.selectAll("path").attr("opacity", mapOpacity);
+            gScatter.selectAll("circle").attr("opacity", dotOpacity);
+            gAxes.attr("opacity", v.axes);
+            gScatterRings.selectAll("circle").attr("r", d => v.rings ? pr(Math.abs(d.pc1)) : 0).attr("opacity", v.rings);
+            caption.text(v.caption);
+            return;
+        }
+
+        const t = d3.transition().duration(duration);
+        gMap.selectAll("path").transition(t).attr("opacity", mapOpacity);
+        gScatter.selectAll("circle").transition(t).attr("opacity", dotOpacity);
+        gAxes.transition(t).attr("opacity", v.axes);
+        gScatterRings.selectAll("circle").transition(t).attr("r", d => v.rings ? pr(Math.abs(d.pc1)) : 0).attr("opacity", v.rings);
+        caption.transition().duration(200).attr("opacity", 0)
+            .on("end", () => caption.text(v.caption).transition().duration(200).attr("opacity", 1));
+    }
+
+    update("map", true);
+    return { update };
+}
+
+
+//
+
+async function loadState(stateCode) {
+    try {
+        const states = await getData(stateCode);
+
+        const newScroll = makeChart("#vis", states, stateCode);
+        const newClick = makeChart("#vis2", states, stateCode);
+
+        currentVis = { scroll: newScroll, click: newClick };
+
+        const steps = [...document.querySelectorAll("div.step")];
+        window.currentObserver?.disconnect();
+        if (window.currentScrollHandler) {
+            window.removeEventListener("scroll", window.currentScrollHandler);
+            window.removeEventListener("resize", window.currentScrollHandler);
+        }
+
+        const pickCurrStep = () => {
+            const viewportMid = window.innerHeight / 2;
+            let best = null;
+            let bestDist = Infinity;
+            for (const s of steps) {
+                const r = s.getBoundingClientRect();
+                const dist = Math.abs((r.top + r.height / 2) - viewportMid);
+                if (dist < bestDist) { bestDist = dist; best = s; }
+            }
+            return best;
+        };
+
+        let lastView = null;
+
+        const applyCurrStep = () => {
+            const active = pickCurrStep();
+            if (!active) return;
+            steps.forEach(s => s.classList.toggle("on", s === active));
+            const view = active.dataset.view;
+            if (view && view !== lastView && view in { map: 1, pca: 1, ring: 1 }) {
+                lastView = view;
+                currentVis.scroll.update(view);
+            }
+        };
+
+        const onScroll = () => applyCurrStep();
+        window.currentScrollHandler = onScroll;
+        window.addEventListener("scroll", onScroll, { passive: true });
+        window.addEventListener("resize", onScroll);
+        applyCurrStep();
+
+        const clickOrder = ["pca", "ring", "map"];
+        let ci = -1;
+        const text = document.getElementById("text2");
+
+        const advance = () => {
+            ci = (ci + 1) % clickOrder.length;
+            currentVis.click.update(clickOrder[ci]);
+            text.style.opacity = 0;
+            setTimeout(() => {
+                const label = clickOrder[ci] === "map" ? "Map View" : clickOrder[ci] === "pca" ? "PCA View" : "High-Margin Rings";
+                text.textContent = `${stateCode} — ${label} (click to toggle)`;
+                text.style.opacity = 1;
+            }, 250);
+        };
+
+        document.getElementById("vis2").onclick = advance;
+        text.onclick = advance;
+        text.textContent = `Click the chart to explore ${stateCode}`;
+        text.style.color = "#e8edf1";
+
+    } catch (error) {
+        console.error(`Error loading ${stateCode}:`, error);
+        const text = document.getElementById("text2");
+        if (text) {
+            text.textContent = `Data for ${stateCode} not found or malformed.`;
+            text.style.color = "#ff4b72";
+        }
+    }
+}
+
+async function init() {
+    const dotsContainer = document.getElementById("dots");
+    dotsContainer.innerHTML = "";
+    let stateIdx = STATE_LIST.indexOf(currentState);
+    const btnPrev = document.getElementById("btn-prev");
+    const btnNext = document.getElementById("btn-next");
+
+    const syncNav = () => {
+        document.querySelectorAll(".dot").forEach((d, i) => d.classList.toggle("active", i === stateIdx));
+        btnPrev.disabled = stateIdx === 0;
+        btnNext.disabled = stateIdx === STATE_LIST.length - 1;
+    };
+
+    const changeStateTo = async (idx) => {
+        stateIdx = Math.max(0, Math.min(STATE_LIST.length - 1, idx));
+        currentState = STATE_LIST[stateIdx];
+        syncNav();
+        await loadState(currentState);
+    };
+
+    STATE_LIST.forEach(state => {
+        const dot = document.createElement("div");
+        dot.className = `dot${state === currentState ? " active" : ""}`;
+        dot.dataset.state = state;
+        dot.onclick = () => changeStateTo(STATE_LIST.indexOf(state));
+        dotsContainer.appendChild(dot);
+    });
+
+    btnPrev.onclick = () => changeStateTo(stateIdx - 1);
+    btnNext.onclick = () => changeStateTo(stateIdx + 1);
+    syncNav();
+    await loadState(currentState);
+}
+
+document.addEventListener("DOMContentLoaded", init);
