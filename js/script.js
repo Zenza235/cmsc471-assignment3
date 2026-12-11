@@ -37,7 +37,7 @@ function pcaTopK(X, k = 2) {
     for (let i = 0; i < m; i++) {
         for (let j = 0; j < m; j++) C[i][j] /= (n - 1);
     }
-    
+
     // two-component iterative solve
     const components = [];
     for (let component = 0; component < Math.min(k, m); component++) {
@@ -103,7 +103,7 @@ async function getData(stateCode) {
         const cName = cleanName(row.county);
         const office = row.office;
         const votes = +row.votes;
-        
+
         const totals = countyVotes.get(cName) || { DEM: 0, REP: 0 };
         totals[party] += votes;
         countyVotes.set(cName, totals);
@@ -151,6 +151,19 @@ async function getData(stateCode) {
 
     const { scores } = pcaTopK(Xc, 2);
 
+    let demAlignment = 0;
+    countyNames.forEach((name, i) => {
+        const totals = countyVotes.get(name);
+        const totalVotes = totals.DEM + totals.REP;
+        if (totalVotes > 0) {
+            const demShare = totals.DEM / totalVotes;
+            demAlignment += scores[i][0] * (demShare - 0.5);
+        }
+    });
+
+    const sign = demAlignment >= 0 ? 1 : -1;
+    scores.forEach(s => { s[0] *= sign; });
+
     const byName = new Map();
     countyNames.forEach((name, i) => {
         byName.set(name, { pc1: scores[i][0], pc2: scores[i][1] });
@@ -191,7 +204,7 @@ function makeChart(sel, states, stateCode) {
     const py = d3.scaleLinear([-maxAbsPc2, maxAbsPc2], [chartHeight - padding - 20, padding + 20]);
     const pr = d3.scaleSqrt([0, maxAbsPc1], [5, 20]);
 
-    const color = d3.scaleSequential(d3.interpolateRdBu).domain([maxAbsPc1, -maxAbsPc1]);
+    const color = d3.scaleSequential(d3.interpolateRdBu).domain([-maxAbsPc1, maxAbsPc1]);
 
     const gMap = svg.append("g");
     const gScatter = svg.append("g");
@@ -224,19 +237,19 @@ function makeChart(sel, states, stateCode) {
 
     // d3 tooltip code
     countyPaths
-    .on("mouseenter", (event, d) => {
-        tooltip
-            .style("opacity", 1)
-            .text(`${d.name}\nDEM: ${d.demVotes.toLocaleString()}\nREP: ${d.repVotes.toLocaleString()}`);
-    })
-    .on("mousemove", event => {
-        const node = tooltip.node();
-        const left = Math.max(8, Math.min(event.clientX + 14, window.innerWidth - node.offsetWidth - 8));
-        const top = Math.max(8, Math.min(event.clientY + 14, window.innerHeight - node.offsetHeight - 8));
+        .on("mouseenter", (event, d) => {
+            tooltip
+                .style("opacity", 1)
+                .text(`${d.name}\nDEM: ${d.demVotes.toLocaleString()}\nREP: ${d.repVotes.toLocaleString()}`);
+        })
+        .on("mousemove", event => {
+            const node = tooltip.node();
+            const left = Math.max(8, Math.min(event.clientX + 14, window.innerWidth - node.offsetWidth - 8));
+            const top = Math.max(8, Math.min(event.clientY + 14, window.innerHeight - node.offsetHeight - 8));
 
-        tooltip.style("left", `${left}px`).style("top", `${top}px`);
-    })
-    .on("mouseleave", () => tooltip.style("opacity", 0));
+            tooltip.style("left", `${left}px`).style("top", `${top}px`);
+        })
+        .on("mouseleave", () => tooltip.style("opacity", 0));
 
     const positionTooltip = event => {
         const node = tooltip.node();
@@ -251,16 +264,16 @@ function makeChart(sel, states, stateCode) {
     let ringsOpacity = 0;
 
     const bindTooltip = (selection, content, highlightOnHover = false) => selection
-    .on("mouseenter", (event, d) => {
-        tooltip.style("opacity", 1).text(content(d));
-        highlightCounty(d, true);
-        positionTooltip(event);
-    })
-    .on("mousemove", positionTooltip)
-    .on("mouseleave", (event, d) => {
-        tooltip.style("opacity", 0);
-        highlightCounty(d, false);
-    });
+        .on("mouseenter", (event, d) => {
+            tooltip.style("opacity", 1).text(content(d));
+            highlightCounty(d, true);
+            positionTooltip(event);
+        })
+        .on("mousemove", positionTooltip)
+        .on("mouseleave", (event, d) => {
+            tooltip.style("opacity", 0);
+            highlightCounty(d, false);
+        });
 
     const scatterPoints = gScatter.selectAll("circle").data(states).join("circle")
         .attr("cx", d => px(d.pc1)).attr("cy", d => py(d.pc2)).attr("r", 6)

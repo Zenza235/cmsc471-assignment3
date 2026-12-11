@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment 3</title>
+    <title>Beyond Blue and Red: What Election Maps Hide</title>
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
@@ -13,25 +13,40 @@
 <body>
     <!-- The scrolling text -->
     <div class="scrolling-container">
-        <h1>Assignment 3</h1>
+        <h1>Beyond Blue and Red: What Election Maps Hide</h1>
         <div class="sticky-chart">
             <svg id="vis" viewBox="0 0 640 440"></svg>
         </div>
         <div class="steps" id="steps">
             <div class="step on" data-view="map">
                 <h2>Start with the ballot map</h2>
-                <p>Counties are laid out geographically. The color shows majority, but does it show the full picture?.
+                <p>Traditional election maps use colors to show which political party received more votes in each
+                    county. While these maps provide a useful overview of election results, they don't always reveal the
+                    similarities and differences between counties. Two counties may support the same party but have very
+                    different voting patterns. By looking beyond which party wins each county, we can explore additional
+                    patterns in election results that a traditional map may not immediately reveal.
                 </p>
             </div>
             <div class="step" data-view="pca">
-                <h2>Apply PCA</h2>
-                <p>Same counties, but positioned by their voting patterns using PCA to squash the data into two
-                    dimensions.</p>
+                <h2>Looking Beyond Geography With PCA</h2>
+                <p>
+                    Principal Component Analysis (PCA) is a statistical technique that reduces complex datasets with
+                    many variables into fewer dimensions while preserving as much variation in the data as possible.
+                    Each county is represented by its voting patterns across different election races. PCA transforms
+                    these patterns into two principal components, PC1 and PC2. Each point represents a county, and
+                    counties positioned closer together have more similar voting patterns in the original dataset.
+                    This allows us to compare counties based on their election results rather than their geographic
+                    locations.
+                </p>
             </div>
             <div class="step" data-view="ring">
-                <h2>Add an overlay</h2>
-                <p>Larger rings highlight counties with very high turnout or population density. This addes more
-                    information.
+                <h2>Understanding the High Margin Rings</h2>
+                <p>
+                    The size of each ring represents the absolute magnitude of its PC1 score.
+                    This provides another way to examine the distribution of counties along the first principal
+                    component. Larger rings indicate counties with PC1 scores farther from zero, while smaller rings
+                    indicate scores closer to zero.
+                    Together, the points and rings help highlight differences in voting patterns across counties.
                 </p>
             </div>
         </div>
@@ -56,6 +71,45 @@
     </div>
 
 
+    <!-- About the Data -->
+    <div class="data-section">
+        <h2>About the Data</h2>
+
+        <p>
+            Our visualization uses county-level election results from the
+            November 3, 2026 General Election. The data comes from
+            <a href="https://github.com/openelections/openelections-data-md" target="_blank" rel="noopener noreferrer">
+                OpenElections
+            </a>, an open-source project that collects and standardizes
+            election results from across the United States.
+        </p>
+
+        <p>
+            The dataset contains election results organized by county,
+            political party, and office. For this project, we focus on
+            Democratic and Republican vote totals across different election
+            races. We calculate each party's share of the combined
+            Democratic and Republican votes for each race, allowing us to
+            compare voting patterns across counties.
+        </p>
+
+        <p>
+            Before applying Principal Component Analysis (PCA), we center
+            the data by subtracting the mean of each variable. PCA then
+            reduces the multiple voting variables into two principal
+            components, allowing us to visualize similarities and
+            differences between counties.
+        </p>
+
+        <h3>Data Source</h3>
+        <p>
+            <a href="https://github.com/openelections/openelections-data-md/blob/main/2026/20261103__md__general__county.csv"
+                target="_blank" rel="noopener noreferrer">
+                OpenElections – Maryland 2026 General Election County Results
+            </a>
+        </p>
+    </div>
+    
 
     <!-- Load D3.js /  Libraries -->
     <script src="https://d3js.org/d3.v7.min.js"></script>
