@@ -93,6 +93,8 @@ async function getData(stateCode) {
     const countyMap = new Map();
     let officeTotals = { DEM: {}, REP: {} };
 
+    const countyVotes = new Map();
+
     raw.forEach(row => {
         const party = row.party;
         if (party !== "DEM" && party !== "REP") return;
@@ -101,6 +103,10 @@ async function getData(stateCode) {
         const cName = cleanName(row.county);
         const office = row.office;
         const votes = +row.votes;
+        
+        const totals = countyVotes.get(cName) || { DEM: 0, REP: 0 };
+        totals[party] += votes;
+        countyVotes.set(cName, totals);
 
         if (!officeTotals[party][office]) officeTotals[party][office] = 0;
         officeTotals[party][office] += votes;
@@ -152,16 +158,21 @@ async function getData(stateCode) {
 
     const stateFeatures = usCountiesGeog.filter(f => f.id.startsWith(STATE_ID[stateCode]));
 
-    return stateFeatures.map(f => {
+    const result = stateFeatures.map(f => {
         const key = cleanName(f.properties.name);
         const d = byName.get(key);
+        const totals = countyVotes.get(key) || { DEM: 0, REP: 0 }
         return {
             ...f,
             name: f.properties.name,
+            demVotes: totals.DEM,
+            repVotes: totals.REP,
             pc1: d ? d.pc1 : 0,
             pc2: d ? d.pc2 : 0,
         };
     });
+    console.log(result);
+    return result;
 }
 
 // D3 RENDERING
@@ -188,23 +199,98 @@ function makeChart(sel, states, stateCode) {
     const gAxes = svg.append("g").attr("opacity", 0);
     const caption = svg.append("text").attr("class", "caption").attr("x", chartWidth / 2).attr("y", 16);
 
-    gMap.selectAll("path").data(states).join("path")
+    // map tooltip
+    const tooltipId = `${sel.slice(1)}-county-tooltip`
+    const tooltip = d3.select("body")
+        .selectAll(`#${tooltipId}`)
+        .data([null])
+        .join("div")
+        .attr("id", tooltipId)
+        .attr("class", "county-tooltip")
+        .style("position", "fixed")
+        .style("pointer-events", "none")
+        .style("z-index", 1000)
+        .style("opacity", 0)
+        .style("padding", "8px 10px")
+        .style("background", "#111")
+        .style("color", "#fff")
+        .style("border", "1px solid #777")
+        .style("border-radius", "4px")
+        .style("white-space", "pre-line");
+
+    const countyPaths = gMap.selectAll("path").data(states).join("path")
         .attr("class", "county").attr("d", path).attr("fill", d => color(d.pc1))
         .attr("stroke", "#0b0f12").attr("stroke-width", 0.5).attr("opacity", 1);
 
-    gScatter.selectAll("circle").data(states).join("circle")
+    // d3 tooltip code
+    countyPaths
+    .on("mouseenter", (event, d) => {
+        tooltip
+            .style("opacity", 1)
+            .text(`${d.name}\nDEM: ${d.demVotes.toLocaleString()}\nREP: ${d.repVotes.toLocaleString()}`);
+    })
+    .on("mousemove", event => {
+        const node = tooltip.node();
+        const left = Math.max(8, Math.min(event.clientX + 14, window.innerWidth - node.offsetWidth - 8));
+        const top = Math.max(8, Math.min(event.clientY + 14, window.innerHeight - node.offsetHeight - 8));
+
+        tooltip.style("left", `${left}px`).style("top", `${top}px`);
+    })
+    .on("mouseleave", () => tooltip.style("opacity", 0));
+
+    const positionTooltip = event => {
+        const node = tooltip.node();
+        const left = Math.max(8, Math.min(event.clientX + 14, window.innerWidth - node.offsetWidth - 8));
+        const top = Math.max(8, Math.min(event.clientY + 14, window.innerHeight - node.offsetHeight - 8));
+        tooltip.style("left", `${left}px`).style("top", `${top}px`);
+    };
+
+    const lowOpacity = 0.25;
+    let activeView = "map";
+    let scatterOpacity = 0;
+    let ringsOpacity = 0;
+
+    const bindTooltip = (selection, content, highlightOnHover = false) => selection
+    .on("mouseenter", (event, d) => {
+        tooltip.style("opacity", 1).text(content(d));
+        highlightCounty(d, true);
+        positionTooltip(event);
+    })
+    .on("mousemove", positionTooltip)
+    .on("mouseleave", (event, d) => {
+        tooltip.style("opacity", 0);
+        highlightCounty(d, false);
+    });
+
+    const scatterPoints = gScatter.selectAll("circle").data(states).join("circle")
         .attr("cx", d => px(d.pc1)).attr("cy", d => py(d.pc2)).attr("r", 6)
         .attr("fill", d => color(d.pc1)).attr("stroke", "#0b0f12").attr("opacity", 0);
+    bindTooltip(
+        scatterPoints,
+        d => `${d.name}\nPC1: ${d.pc1.toFixed(3)}\nPC2: ${d.pc2.toFixed(3)}`
+    );
 
-    gScatterRings.selectAll("circle").data(states).join("circle")
+    const ringPoints = gScatterRings.selectAll("circle").data(states).join("circle")
         .attr("cx", d => px(d.pc1)).attr("cy", d => py(d.pc2))
         .attr("fill", "none").attr("stroke", "crimson").attr("stroke-width", 1.5).attr("r", 0).attr("opacity", 0);
+
+    const highlightCounty = (county, active) => {
+        const ringActive = active && activeView === "ring";
+        scatterPoints.filter(d => d.name === county.name)
+            .attr("opacity", active ? 1 : scatterOpacity);
+        ringPoints.filter(d => d.name === county.name)
+            .attr("opacity", ringActive ? 1 : ringsOpacity)
+            .attr("r", activeView === "ring"
+                ? ringActive ? Math.max(pr(Math.abs(county.pc1)), 8) : pr(Math.abs(county.pc1))
+                : 0)
+            .attr("stroke-width", ringActive ? 3 : 1.5);
+    };
 
     const xAxis = d3.axisBottom(px).ticks(5).tickSizeOuter(0);
     const yAxis = d3.axisLeft(py).ticks(5).tickSizeOuter(0);
 
-    gAxes.append("g").attr("class", "x-axis").attr("transform", `translate(0,${chartHeight - padding - 20})`).call(xAxis);
-    gAxes.append("g").attr("class", "y-axis").attr("transform", `translate(${padding + 40},0)`).call(yAxis);
+    gAxes.append("g").attr("class", "x-axis").attr("transform", `translate(0,${py(0)})`).call(xAxis);
+    gAxes.append("g").attr("class", "y-axis").attr("transform", `translate(${px(0)},0)`).call(yAxis);
     gAxes.append("text").attr("x", chartWidth / 2).attr("y", chartHeight - 6).attr("text-anchor", "middle").attr("class", "axis-label").text("PC1 (partisan lean)");
     gAxes.append("text").attr("transform", "rotate(-90)").attr("x", -chartHeight / 2).attr("y", 14).attr("text-anchor", "middle").attr("class", "axis-label").text("PC2 (secondary contrast)");
 
@@ -215,24 +301,46 @@ function makeChart(sel, states, stateCode) {
     };
 
     function update(name, isInit = false) {
+        // hide tooltips (only the ones for the relevant chart will be shown)
+        d3.selectAll(".county-tooltip").style("opacity", 0);
+
         const v = views[name];
+        activeView = name;
         const mapOpacity = v.axes ? 0 : 1;
         const dotOpacity = v.axes ? 1 : 0;
+        gMap.style("pointer-events", mapOpacity ? "auto" : "none");
+        gScatter.style("pointer-events", dotOpacity ? "auto" : "none");
+        gScatterRings.style("pointer-events", v.rings ? "auto" : "none");
+
+        scatterOpacity = dotOpacity ? lowOpacity : 0;
+        ringsOpacity = v.rings ? lowOpacity : 0;
 
         if (isInit) {
             gMap.selectAll("path").attr("opacity", mapOpacity);
-            gScatter.selectAll("circle").attr("opacity", dotOpacity);
+            gScatter
+                .selectAll("circle")
+                .attr("opacity", scatterOpacity);
             gAxes.attr("opacity", v.axes);
-            gScatterRings.selectAll("circle").attr("r", d => v.rings ? pr(Math.abs(d.pc1)) : 0).attr("opacity", v.rings);
+            gScatterRings
+                .selectAll("circle")
+                .attr("r", d => v.rings ? pr(Math.abs(d.pc1)) : 0)
+                .attr("opacity", ringsOpacity);
             caption.text(v.caption);
             return;
         }
 
         const t = d3.transition().duration(duration);
         gMap.selectAll("path").transition(t).attr("opacity", mapOpacity);
-        gScatter.selectAll("circle").transition(t).attr("opacity", dotOpacity);
+        gScatter
+            .selectAll("circle")
+            .transition(t)
+            .attr("opacity", scatterOpacity);
         gAxes.transition(t).attr("opacity", v.axes);
-        gScatterRings.selectAll("circle").transition(t).attr("r", d => v.rings ? pr(Math.abs(d.pc1)) : 0).attr("opacity", v.rings);
+        gScatterRings
+            .selectAll("circle")
+            .transition(t)
+            .attr("r", d => v.rings ? pr(Math.abs(d.pc1)) : 0)
+            .attr("opacity", ringsOpacity);
         caption.transition().duration(200).attr("opacity", 0)
             .on("end", () => caption.text(v.caption).transition().duration(200).attr("opacity", 1));
     }
