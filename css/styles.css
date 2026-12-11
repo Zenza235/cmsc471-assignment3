@@ -8,8 +8,6 @@ body {
     padding: 0;
 }
 
-
-
 /* --- Layout --- */
 .scrolling-container {
     display: grid;
@@ -71,8 +69,6 @@ body {
     line-height: 1.5;
 }
 
-
-
 /* --- Navigation Bar --- */
 
 .nav-bar {
@@ -129,9 +125,6 @@ body {
     background: #ff4b72;
 }
 
-
-
-
 /* --- Click Section Layout --- */
 .click-section {
     max-width: 1000px;
@@ -184,14 +177,14 @@ body {
 }
 
 .caption {
-    fill: #e8edf1;
+    fill: #0b0f12;
     font-size: 16px;
     text-anchor: middle;
     font-weight: bold;
 }
 
 .axis-label {
-    fill: #92a1ae;
+    fill: #0b0f12;
     font-size: 14px;
     text-anchor: middle;
 }
